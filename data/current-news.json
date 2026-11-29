@@ -1,9 +1,272 @@
 {
-  "refreshedAt": "2026-11-28T10:32:11.259Z",
+  "refreshedAt": "2026-11-29T10:31:45.002Z",
   "edition": "github-scheduled-source-check",
   "items": [
     {
-      "id": "newsapi-india-0-0-141rmz5",
+      "id": "newsapi-india-0-0-gj9car",
+      "headline": "IndiGo drops 10 international destinations in 2026: India's largest airline is cutting overseas flights; here’s why",
+      "summary": "IndiGo has withdrawn from 10 international destinations due to airspace restrictions, aircraft leasing issues and possibly weak demand, shrinking its overseas network.&nbsp;",
+      "date": "2026-11-28T09:00:13.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/indigo-drops-10-international-destinations-in-2026-indias-largest-airline-is-cutting-overseas-flights-here-s-why-11795856134529.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet",
+        "business",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-1e3bwvu",
+      "headline": "Travel Insurance for Thailand: Do You Need It, Entry Requirements and Cost",
+      "summary": "Former CJI BR Gavai has questioned the Collegium's approach to judicial appointments and transfers, alleging that merit and diversity have taken a back seat in the selection of judges to higher courts",
+      "date": "2026-11-28T08:20:52.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/content/specials/travel-insurance-for-thailand-do-you-need-it-entry-requirements-and-cost-126112700525_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-1x26h3i",
+      "headline": "Delhi AQI remains 'poor' at 252; six stations record 'very poor' air",
+      "summary": "Delhi's overall AQI stood at 252 at 9 am on Saturday, up from 226 a day earlier. CRRI Mathura Road recorded the highest station-level reading at 333, while Lodhi Road had the cleanest air",
+      "date": "2026-11-28T04:57:49.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/delhi-aqi-remains-poor-at-252-six-stations-record-very-poor-air-126112800176_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-3-1w7d0g",
+      "headline": "Two American Airlines planes clip wings while taxiing at Washington airport",
+      "summary": "Both aircraft returned to their respective gates and were taken out of service for inspection by American Airlines' maintenance team. No injuries were reported",
+      "date": "2026-11-28T04:52:13.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/two-american-airlines-planes-clip-wings-while-taxiing-at-washington-airport-126112800105_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet",
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-4-rm3v2p",
+      "headline": "IndiGo resumes Jeddah, Madinah flights; extends Riyadh, Dammam curbs",
+      "summary": "The airline said select flights to and from Jeddah and Madinah have resumed, while services to Riyadh and Dammam will remain suspended until December 7, 2026",
+      "date": "2026-11-28T01:56:43.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/indigo-resumes-jeddah-madinah-flights-extends-riyadh-dammam-curbs-126112800074_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-qqwraq",
+      "headline": "Nvidia's Blackwell chips found at China data centre linked to Alice Huang",
+      "summary": "Regulatory filings reveal that Nvidia's advanced Blackwell chips were installed at a Shanghai data centre linked to Alice Huang and Megaspeed despite US export restrictions",
+      "date": "2026-11-27T18:26:08.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/nvidia-s-blackwell-chips-found-at-china-data-centre-linked-to-alice-huang-126112701497_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-fokz9i",
+      "headline": "Belonging: The story of an unknown Italian who became a known Indian",
+      "summary": "Belonging is not a discovery of India in the mould of her grandfather-in-law, but a readable autobiography of an unknown Italian who became a known Indian",
+      "date": "2026-11-27T17:13:42.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/book/belonging-the-story-of-an-unknown-italian-who-became-a-known-indian-126112701446_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-127d072",
+      "headline": "Kothari Industrial, Thiagarajar College to set up drone training and R&D centres in Madurai",
+      "summary": "The partnership will combine industrial expertise and engineering capabilities to expand certified drone training and indigenous UAV research across Tamil Nadu.",
+      "date": "2026-11-27T15:57:23.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/education/kothari-industrial-thiagarajar-college-to-set-up-drone-training-and-rd-centres-in-madurai/article71751946.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-9ai1xl",
+      "headline": "Adani Group eyes airline investments months after ruling out airline entry",
+      "summary": "The diversified Adani group, which runs multiple airports across the country, has requested the government to allow it to invest in the airline sector, a top official said on Friday. Group chief finance officer Jugeshinder Robbie Singh told ...",
+      "date": "2026-11-27T15:48:06.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/adani-group-seeks-govt-approval-to-invest-in-airline-sector-says-cfo-126112701065_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-9-1b6494v",
+      "headline": "Adani Group to list airport business in FY28; plans $140 billion capex over five years",
+      "summary": "The group has requested that the government allow it to fund a company seeking to venture directly into aviation, said Jugeshinder (Robbie) Singh, Group CFO",
+      "date": "2026-11-27T14:14:56.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/companies/adani-group-to-list-airport-business-in-fy28-plans-140-billion-capex-over-five-years/article71751162.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-in3ijr",
+      "headline": "Kimpton India foray to bring Luxury with a Wink",
+      "summary": "Kimpton Jaipur previews luxury with a wink in Bangkok’s Maa-Lai, blending local charm, playful design, and inclusive, city-loving experiences.",
+      "date": "2026-11-27T14:03:10.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/kimpton-india-foray-to-bring-luxury-with-a-wink/article71750909.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-11-xoykbc",
+      "headline": "Adani group seeks government nod to invest in India’s airline sector",
+      "summary": "Adani group seeks government approval to invest in airlines, citing India's potential for 60 crore flyers and the need to expand daily flights to 30,000.",
+      "date": "2026-11-27T13:41:27.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/adani-group-seeks-government-nod-to-invest-in-indias-airline-sector/article71751024.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-t0byyn",
+      "headline": "IndiGo stock gains altitude; oil, geopolitics and rupee remain key risks",
+      "summary": "Easing fuel prices and a stronger rupee could support a sequential margin recovery for IndiGo, but geopolitical tensions, elevated costs, and aircraft delivery delays remain risks",
+      "date": "2026-11-27T13:41:13.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/indigo-stock-gains-altitude-oil-geopolitics-and-rupee-remain-key-risks-126112701137_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "safety",
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-13-1ooeamm",
+      "headline": "Air India urges pilots to improve fuel efficiency amid cost-saving push",
+      "summary": "Air India urges A320 pilots to cut costs by boosting fuel efficiency through ground ops, planning, and flight practices amid a ₹6,000-crore savings push.",
+      "date": "2026-11-27T12:48:06.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-urges-pilots-to-improve-fuel-efficiency-amid-cost-saving-push/article71750621.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-14-7dl8gc",
+      "headline": "WhatsApp announces in-app eSIM service to help travellers stay connected abroad",
+      "summary": "WhatsApp will let users buy and install international travel eSIMs in-app, helping travellers avoid local SIM cards and costly roaming charges abroad.",
+      "date": "2026-11-27T12:35:00.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/info-tech/social-media/whatsapp-announces-in-app-esim-service-to-help-travellers-stay-connected-abroad/article71750666.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-15-1qwpu6w",
+      "headline": "Casio launches new G-Shock pilot watch with unusual Kevlar, nylon and metal strap, priced at £920 in the UK",
+      "summary": "Casio has launched a new G-Shock Gravitymaster pilot watch with a strap combining Kevlar, nylon and metal. The GWR-B3000SC-1A also features solar charging, Bluetooth and radio-controlled timekeeping. It is priced at £920 in the UK.",
+      "date": "2026-11-27T11:53:31.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/casio-launches-new-g-shock-pilot-watch-with-unusual-kevlar-nylon-and-metal-strap-priced-at-920-in-the-uk-11795779674147.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-16-141rmz5",
       "headline": "Air India upgrades partnership with KM Malta to codeshare agreement",
       "summary": "Air India has upgraded its partnership with Malta's national airline KM Malta to a codeshare agreement. Both airlines had an interline partnership. From December 1, Air India will place its 'AI' designator code on KM Malta Airlines-operated services between M…",
       "date": "2026-11-27T09:15:52.000Z",
@@ -20,7 +283,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-x2ec24",
+      "id": "newsapi-india-0-17-x2ec24",
       "headline": "SpiceJet’s cash crunch could impact Indian flyers—India should pay attention to regulation",
       "summary": "The airline has been unable to operate a large share of its scheduled journeys, yet aviation authorities have allowed it to continue taking new bookings—even as flyers grappled with disruptions and delayed refunds. Policymakers should rethink the system that …",
       "date": "2026-11-27T09:03:57.000Z",
@@ -37,7 +300,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-2-1mi3yhe",
+      "id": "newsapi-india-0-18-1mi3yhe",
       "headline": "Delhi HC rejects Tata Projects plea to stop Noida airport operator from encashing ₹329 crore bank guarantees",
       "summary": "The court said the money involved could be recovered later if Tata Projects succeeds in proving that the encashment was wrong.",
       "date": "2026-11-27T07:01:28.000Z",
@@ -53,7 +316,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-1sybout",
+      "id": "newsapi-india-0-19-1sybout",
       "headline": "WhatsApp to let users buy travel eSIMs in app; Jio, Verizon among partners",
       "summary": "WhatsApp unveils in-app data eSIM purchase for international travel with partners like Jio and Verizon, enabling continued use on the same number abroad.",
       "date": "2026-11-27T05:31:09.000Z",
@@ -69,7 +332,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-4-1vuj7zb",
+      "id": "newsapi-india-0-20-1vuj7zb",
       "headline": "WhatsApp partners with Jio, Verizon, more to bring travel eSIM data plans",
       "summary": "WhatsApp is planning to let users discover, purchase and install travel eSIM data plans directly through its app. The service will be rolled out in select markets, with Reliance Jio among partners",
       "date": "2026-11-27T05:19:52.000Z",
@@ -85,7 +348,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-5-zzjs72",
+      "id": "newsapi-india-0-21-zzjs72",
       "headline": "Overseas travel insurance: What it pays for and what it doesn't",
       "summary": "A week's travel insurance for the US can cost ₹800-2,400, protecting against large medical bills, but exclusions and claim conditions matter",
       "date": "2026-11-27T04:51:41.000Z",
@@ -101,7 +364,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-6-1wo3h3z",
+      "id": "newsapi-india-0-22-1wo3h3z",
       "headline": "India Inc margins may fall 50-75 bps, revenue growth at 18-20% in Q3: Icra",
       "summary": "India Inc's Q3 Growth Outlook: Rising input costs could weigh on operating profit margins, while price increases, festive spending and government capital expenditure are expected to support revenue growth",
       "date": "2026-11-27T04:24:13.000Z",
@@ -117,7 +380,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-7-gjay89",
+      "id": "newsapi-india-0-23-gjay89",
       "headline": "Uttar Pradesh Civil Aviation Promotion Policy, 2017: Incentives, connectivity and implementation",
       "summary": "UP Civil Aviation Promotion Policy 2017: The policy was framed alongside the Government of India's National Civil Aviation Policy, 2016 and Regional Connectivity Scheme, or RCS-UDAN",
       "date": "2026-11-27T03:30:05.000Z",
@@ -133,7 +396,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-8-3axm0h",
+      "id": "newsapi-india-0-24-3axm0h",
       "headline": "SpiceJet disruptions show why aviation competition needs accountability",
       "summary": "The recent aberrations related to SpiceJet reflect the airline's indifference in a deeply consumer-facing industry",
       "date": "2026-11-26T15:38:52.000Z",
@@ -149,7 +412,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-9-19qkqi5",
+      "id": "newsapi-india-0-25-19qkqi5",
       "headline": "Adani, Embraer work on JV structure; shareholding a sticking point",
       "summary": "Plant location and initial order requirement also under discussion; Dholera among locations being considered, sources say",
       "date": "2026-11-26T14:16:55.000Z",
@@ -165,7 +428,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-10-1l7z0wf",
+      "id": "newsapi-india-0-26-1l7z0wf",
       "headline": "Navi Mumbai International Airport crosses 4 million passengers in under 11 months: 10 numbers that matter",
       "summary": "Besides expanding its passenger operations, NMIA is strengthening its cargo network, connecting major international trade hubs and handling a growing volume of imports and exports.",
       "date": "2026-11-26T12:42:54.000Z",
@@ -182,7 +445,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-11-fka975",
+      "id": "newsapi-india-0-27-fka975",
       "headline": "Built Before Launch, Oversubscribed 2X in 48 Hours: Sā Makes a Remarkable Debut in Indore",
       "summary": "Indore, 25 November 2026: In an industry where real estate projects are often launched long before development is completed, Sā - The House of Shubhashish has taken a different approach with its debut",
       "date": "2026-11-26T11:54:55.000Z",
@@ -198,7 +461,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-12-1p15jzf",
+      "id": "newsapi-india-0-28-1p15jzf",
       "headline": "Jet Airways grounded in 2019, now payment of ₹480 crore PF, gratuity dues with interest ordered by NCLAT: What we know",
       "summary": "NCLAT directed Jet Airways’ liquidator to pay eligible employees their pending provident fund and gratuity dues, with interest, within 14 days. The payments are estimated at ₹480 crore. It suspended flight operations in April 2019.",
       "date": "2026-11-26T11:51:20.000Z",
@@ -215,7 +478,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-13-182y4rv",
+      "id": "newsapi-india-0-29-182y4rv",
       "headline": "Infra projects see cost overrun of ₹3.28 trillion in October: MoSPI",
       "summary": "Infrastructure projects worth over ₹150 crore each recorded a cumulative cost overrun of ₹3.28 lakh crore in October, with revised costs rising to ₹38.11 lakh crore, MoSPI said.",
       "date": "2026-11-26T11:50:38.000Z",
@@ -231,7 +494,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-14-qlncd1",
+      "id": "newsapi-india-0-30-qlncd1",
       "headline": "India Inc revenue growth seen at 18-20% in Q3, margins to shrink: ICRA",
       "summary": "ICRA forecasts India Inc’s Q3 revenue growth at 18-20% with margins easing 50-75 bps amid inflation and cost pressures.",
       "date": "2026-11-26T09:54:51.000Z",
@@ -247,7 +510,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-15-19m4gjg",
+      "id": "newsapi-india-0-31-19m4gjg",
       "headline": "IndiGo up 22% in a month; Anand Rathi sees macro tailwinds aiding recovery",
       "summary": "IndiGo share price: Anand Rathi has maintained a 'Buy' rating on IndiGo stock and raised the target price to ₹6,600 from ₹5,550. The target implies an upside of nearly 16 per cent from the previous close of ₹5,720.",
       "date": "2026-11-26T09:44:58.000Z",
@@ -263,7 +526,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-16-u64zhz",
+      "id": "newsapi-india-0-32-u64zhz",
       "headline": "LOC against CJP's Saurav Das, discrepancies in passport: Centre tells HC",
       "summary": "The Centre on Thursday informed the Delhi High Court that a Look Out Circular has been issued against CJP co-convener Saurav Das, who was stopped at the airport from travelling to the United Kingdom. The submission was made before Justice Amit Mahajan, who is…",
       "date": "2026-11-26T09:08:23.000Z",
@@ -279,7 +542,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-17-flw3j0",
+      "id": "newsapi-india-0-33-flw3j0",
       "headline": "Could a humans-only policy become a competitive edge for companies in the AI age?",
       "summary": "With the proliferation of artificial intelligence (AI), the customer service experience has become more impersonal. A human-attended response system designed for the needs of users and not business efficiency could serve as a differentiator. Here's how.",
       "date": "2026-11-26T08:30:57.000Z",
@@ -296,7 +559,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-18-10pfoxs",
+      "id": "newsapi-india-0-34-10pfoxs",
       "headline": "Four Indian deep-tech startups selected for Israel Aerospace Industries’ NeuSPHERE programme",
       "summary": "Four Indian deep-tech startups—Aganitha Space, Nostradamus, Pramatra, and Kawa Space—join IAI NeuSPHERE’s second cohort for advanced aerospace tech.",
       "date": "2026-11-26T07:17:55.000Z",
@@ -312,7 +575,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-19-uew4xa",
+      "id": "newsapi-india-0-35-uew4xa",
       "headline": "₹2,014 crore for new Assam Greenfield Airport, ₹4,000 crore boost to Tamil Nadu port: Union Cabinet's big decisions",
       "summary": "The Union Cabinet approved the development of Greenfield Airport at Doloo, Silchar, Assam at an estimated cost of 2,014 crore.",
       "date": "2026-11-26T06:23:06.000Z",
@@ -325,268 +588,6 @@
       ],
       "topics": [
         "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-20-1krswgy",
-      "headline": "Tata Trusts to challenge Chandrasekaran's reappointment in Bombay HC",
-      "summary": "The charitable entities controlling the Tata Group are set to challenge N Chandrasekaran's reappointment as Tata Sons chairman",
-      "date": "2026-11-26T05:10:27.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/tata-trusts-to-challenge-chandrasekaran-s-reappointment-in-bombay-hc-126112600185_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-21-vji53b",
-      "headline": "Norse Atlantic’s financial woes deepen: Flights cancelled, IndiGo deal ends, takeover talks on",
-      "summary": "Norse Atlantic’s financial crisis worsened as shares plunged, flights were cancelled and the airline disclosed talks over short-term financing and a possible takeover. Its wet-lease agreement with IndiGo has ended, while PIA has shifted cancelled Norse-operat…",
-      "date": "2026-11-26T02:47:43.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/norse-atlantic-s-financial-woes-deepen-flights-cancelled-indigo-deal-ends-takeover-talks-on-11795658948871.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-22-1cp64f7",
-      "headline": "Green Aero raises $14 million to develop jet engines and combat drones",
-      "summary": "Crane Ventures leads the Series A funding round as the Bengaluru-based startup expands its engine testing facilities and develops autonomous aircraft for military and commercial markets",
-      "date": "2026-11-26T00:30:27.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/green-aero-raises-14-million-to-develop-jet-engines-and-combat-drones-126112501253_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-23-dmq3yo",
-      "headline": "Alice Huang-linked firms listed $270 million in AI servers in China",
-      "summary": "Reuters-reviewed records show Alice Huang-linked firms raised financing against AI servers and networking equipment worth $301 million in China, as US authorities investigate suspected chip diversion.",
-      "date": "2026-11-25T18:42:23.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/world-news/alice-huang-linked-firms-listed-270-million-in-ai-servers-in-china-126112501268_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-24-uwmmfv",
-      "headline": "New Air India CEO Tewolde Gebremariam flags internal brand rivalry",
-      "summary": "Airline to integrate finance, HR and IT with Air India Express, while keeping operational and customer-facing functions separate",
-      "date": "2026-11-25T17:25:18.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/new-air-india-ceo-tewolde-gebremariam-flags-internal-brand-rivalry-126112501278_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-25-5p2kk7",
-      "headline": "Someone repaid your loan in cash and you deposited it in the bank. Can the taxman treat it as your income? ITAT explains",
-      "summary": "The Delhi ITAT deleted a ₹12.09 lakh addition after a taxpayer established that cash deposited in his bank account came from repayment of a ₹25 lakh loan. The borrower had denied taking the loan, but its own balance sheets supported his claim.",
-      "date": "2026-11-25T17:20:21.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/money/personal-finance/someone-repaid-your-loan-in-cash-and-you-deposited-it-in-the-bank-can-the-taxman-treat-it-as-your-income-itat-explains-11795626911398.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-26-urnw8s",
-      "headline": "SC examines duty-free shops' regulatory exemption in nicotine pouch case",
-      "summary": "The Supreme Court issued notice on a plea challenging a Bombay High Court ruling that goods sold at duty-free shops are not exempt from domestic regulatory requirements",
-      "date": "2026-11-25T16:04:18.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/sc-examines-duty-free-shops-regulatory-exemption-in-nicotine-pouch-case-126112501234_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-world-2-0-1s7ahki",
-      "headline": "US travelers facing long airport lines, bad weather in the run up to Thanksgiving",
-      "summary": "Thanksgiving travel is in full swing, with airline and road traffic ramping up across the U.S. But travelers in many spots are facing weather challenges, including rain on the East Coast, snow in the nation's mid-section and coastal flooding in…",
-      "date": "2026-11-25T15:42:00.000Z",
-      "source": "Associated Press",
-      "sourceUrl": "https://apnews.com/article/travel-thanksgiving-airports-highways-041a81e33ed10df50e89dc04705a6dcc",
-      "scopeHint": "world",
-      "scopes": [
-        "world"
-      ],
-      "topics": [
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-27-1irydw9",
-      "headline": "Air India CEO Tewolde targets ₹6,000 crore in savings under ‘one group’ push",
-      "summary": "The restructuring brings Air India and Air India Express closer through shared back-end functions while keeping their flying permits separate.",
-      "date": "2026-11-25T14:56:44.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/air-india-ceo-tewolde-targets-6-000-crore-in-savings-under-one-group-push-11795615847512.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-28-1m66u2m",
-      "headline": "Cabinet approves ₹2,014-crore greenfield airport at Silchar",
-      "summary": "Cabinet approves ₹2,014 crore greenfield Doloo airport in Assam to ease capacity constraints and boost regional connectivity and tourism.",
-      "date": "2026-11-25T14:47:04.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/cabinet-approves-2014-crore-greenfield-airport-at-silchar/article71741953.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-29-1oa6b76",
-      "headline": "Air India CEO outlines group integration, ₹6,000-crore savings plan",
-      "summary": "Air India's GebreMmariam unveils group integration, ₹6,000-crore savings plan, shared services, network redesign, and new ventures to boost profitability.",
-      "date": "2026-11-25T14:46:42.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-ceo-outlines-group-integration-6000-crore-savings-plan/article71743022.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-30-8o87gv",
-      "headline": "Green Aero bags $14 million to commercialise jet engines, military drones",
-      "summary": "The round also saw participation from 3one4 Capital, Antler Elevate, and returning investors: pi Ventures, Antler India, and Rebalance",
-      "date": "2026-11-25T14:32:43.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/green-aero-bags-14-million-to-commercialise-jet-engines-military-drones/article71742985.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-31-ulqdlm",
-      "headline": "Cabinet clears ₹20,000-crore infra push led by ₹11,000-crore equipment scheme",
-      "summary": "The Cabinet also cleared a Kamarajar Port container terminal, a new Assam airport, and postal infrastructure plans.",
-      "date": "2026-11-25T14:04:37.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/cabinet-clears-20-000-crore-infra-push-led-by-11-000-crore-equipment-scheme-11795612296651.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-32-1hmbtql",
-      "headline": "Passport rules: When can authorities stop Indians from travelling abroad?",
-      "summary": "The Passports Act, 1967 specifies when overseas travel can be restricted. Here is what authorities can do when discrepancies surface and what remedies citizens have",
-      "date": "2026-11-25T13:16:13.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/passport-rules-when-can-authorities-stop-indians-from-travelling-abroad-126112501088_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-33-klrymn",
-      "headline": "Aero India 2027 outgrows its venue as exhibitor demand hits record high",
-      "summary": "The Ministry of Defence is constructing two additional exhibition hangars at Air Force Station Yelahanka after requests for space exceeded initial capacity by about 12,000 sq m",
-      "date": "2026-11-25T13:04:01.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/external-affairs-defence-security/news/aero-india-2027-outgrows-its-venue-as-exhibitor-demand-hits-record-high-126112501049_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-34-rtlwk7",
-      "headline": "Ball Corp to set up ₹2,900 cr beverage can manufacturing unit in Meerut",
-      "summary": "Uttar Pradesh Chief Minister Yogi Adityanath laid the foundation stone for the facility, which is expected to generate thousands of direct and indirect employment opportunities",
-      "date": "2026-11-25T12:55:39.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/economy/uttar-pradesh/ball-corp-to-set-up-2-900-cr-beverage-can-manufacturing-unit-in-meerut-126112501028_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
       ]
     }
   ]
