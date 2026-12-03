@@ -1,7 +1,137 @@
 {
-  "refreshedAt": "2026-12-01T19:26:01.787Z",
+  "refreshedAt": "2026-12-03T00:36:38.364Z",
   "edition": "github-scheduled-source-check",
   "items": [
+    {
+      "id": "newsapi-india-0-0-vf8nmm",
+      "headline": "Amazon to invest up to $100 million in AI, robotics labs to develop new materials",
+      "summary": "The initiative will initially focus on four research challenges, with Amazon retaining ownership of all intellectual property developed through the programme",
+      "date": "2026-12-01T22:38:54.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/science/amazon-to-invest-up-to-100-million-in-ai-robotics-labs-to-develop-new-materials/article71766925.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-12tah9w",
+      "headline": "Faulty router installation triggered US nationwide flight ground stop, FAA chief says",
+      "summary": "The November 13 disruption exposed vulnerabilities in the country’s ageing aviation infrastructure and intensified calls for a multibillion-dollar modernisation programme.",
+      "date": "2026-12-01T22:19:21.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/faulty-router-installation-triggered-us-nationwide-flight-ground-stop-faa-chief-says/article71766923.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-2urqsp",
+      "headline": "Govt's push for a new electoral map passes Lok Sabha test amid protests",
+      "summary": "The LS passed the 132nd Constitution Amendment Bill with 363 members voting in favour, 166 against and one lawmaker abstaining",
+      "date": "2026-12-01T18:33:11.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/politics/govt-s-push-for-a-new-electoral-map-passes-lok-sabha-test-amid-protests-126120101382_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-3-1huhmcs",
+      "headline": "Mumbai airport transition exposes the cost of poor logistics planning",
+      "summary": "The suspensions, according to some estimates, have affected 1,000 tonnes of daily cargo in the Mumbai region, roughly half the daily air cargo supply line",
+      "date": "2026-12-01T17:30:24.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/opinion/editorial/mumbai-airport-transition-exposes-the-cost-of-poor-logistics-planning-126120101407_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-4-1lj4pfy",
+      "headline": "Air India fundraising: Singapore Airlines approves $935 million capital infusion amid questions over Temasek exposure",
+      "summary": "Singapore Airlines approved an investment of about ₹8,654 crore in Air India to maintain its 25.1% stake, saying the funding supports the airline’s business plan. Tata Sons has also approved ₹11,500 crore as Air India seeks fresh equity amid mounting losses…",
+      "date": "2026-12-01T16:33:45.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/air-india-fundraising-singapore-airlines-approves-935-million-capital-infusion-amid-questions-over-temasek-exposure-11796142200332.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-5ft7uq",
+      "headline": "CIAL to foray into AI infrastructure, Global Capability Centres",
+      "summary": "CIAL plans IT Park and GCC/destination hub, aiming 55k–75k direct jobs, ₹6k–₹10k crore investments, via feasibility study.",
+      "date": "2026-12-01T15:17:08.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/cial-to-foray-into-ai-infrastructure-global-capability-centres/article71765147.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-ivily6",
+      "headline": "Centre agrees to examine Tamil Nadu’s aviation infrastructure projects",
+      "summary": "Tamil Nadu’s Industries Minister S Keerthana on Tuesday met Union Civil Aviation Minister Kinjarapu Ram Mohan Naidu on various aviation projects.",
+      "date": "2026-12-01T15:12:56.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/centre-agrees-to-examine-tamil-nadus-aviation-infrastructure-projects/article71766031.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-1vhp6jq",
+      "headline": "‘Traitors’, ‘hostages’, and a wedding interrupted: Inside the pandemonium preceding Parliament’s delimitation vote",
+      "summary": "Chaos, betrayal, and a wedding detour collide as Parliament’s delimitation vote triggers hostage claims, resignations, and heated clashes.",
+      "date": "2026-12-01T14:59:49.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/traitors-hostages-and-a-wedding-interrupted-inside-the-pandemonium-preceding-parliaments-delimitation-vote/article71765838.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
     {
       "id": "faa-0-ui4ij2",
       "headline": "Testimony of Bryan Bedford, FAA Administrator, Hearing Before The House Committee on Transportation & Infrastructure, Subcommittee on Aviation Examining The Delivery of The Brand-New Air Traffic Control System (Bnatcs)",
@@ -12,6 +142,337 @@
       "scopeHint": "world",
       "scopes": [
         "world"
+      ],
+      "topics": [
+        "fleet",
+        "regulation",
+        "airports"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-eggvwf",
+      "headline": "Tatas raise Air India bet by ₹11,500 crore. Can the airline fly high?",
+      "summary": "Tata Sons has approved its largest post-acquisition fund infusion into Air India.",
+      "date": "2026-12-01T13:30:46.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/tatas-raise-air-india-bet-by-11-500-crore-can-the-airline-fly-high-11796119381277.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-9-iiyoz2",
+      "headline": "India's petrol consumption rises 9.7%, diesel demand drops 3.2% in November",
+      "summary": "India's petrol consumption rose to 3.85 million tonnes in November 2026, while diesel demand fell to 8.28 million tonnes and LPG consumption declined by 13.21 per cent",
+      "date": "2026-12-01T13:04:24.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/news/india-s-petrol-consumption-rises-9-7-diesel-demand-drops-3-2-in-november-126120101015_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-xaqkfd",
+      "headline": "Accor, Adani Realty ink agreement to manage four Jaypee Hotels properties",
+      "summary": "The agreement will add more than 695 rooms across Agra, Mussoorie and Delhi to Accor's portfolio, supporting its target of reaching 300 operational hotels in India by 2030",
+      "date": "2026-12-01T13:00:05.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/news/accor-adani-realty-ink-agreement-to-manage-four-jaypee-hotels-properties-126120101003_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-11-smqmn5",
+      "headline": "Inside Tata Sons’ ₹29,000 cr capital infusion plan: Air India to get ₹23,000 cr, Agratas and Tejas Networks also in line",
+      "summary": "Tata Sons has approved over ₹29,000 crore in capital infusion across group companies, including ₹23,000 crore for Air India, ₹4,000 crore for Agratas, ₹1,800 crore for Tejas Networks and ₹400 crore for Tata AIG. The board also cleared steps towards Tata …",
+      "date": "2026-12-01T11:25:14.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/inside-tata-sons-29-000-cr-capital-infusion-plan-air-india-to-get-23-000-cr-agratas-and-tejas-networks-also-in-line-11796122001906.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-3h7w05",
+      "headline": "Awaiting US green card, married to American: Why ICE arrested Finnish woman",
+      "summary": "Finnish woman arrested in US: A Finnish woman married to a US citizen has been detained by ICE despite a pending green card application. Her case raises questions about Trump's immigration crackdown",
+      "date": "2026-12-01T09:37:29.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/immigration/awaiting-us-green-card-married-to-american-why-ice-arrested-finnish-woman-126120100556_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-13-147k3sz",
+      "headline": "SpiceJet told to submit new flight schedule",
+      "summary": "Other carriers may be allotted airport slots vacated by the airline",
+      "date": "2026-12-01T09:36:06.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/spicejet-told-to-submit-new-flight-schedule/article71764598.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-14-16pvmw",
+      "headline": "Should you borrow to go for that exotic holiday? Check pros & cons of taking personal loans to fund travel expenses",
+      "summary": "A holiday loan can fund flights, hotels and other travel costs, but interest, fees and repayment obligations can make a trip more expensive long after you return.&nbsp;",
+      "date": "2026-12-01T09:29:06.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/money/should-you-borrow-to-go-for-that-exotic-holiday-check-pros-cons-of-taking-personal-loans-to-fund-travel-expenses-11796116961857.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-15-1muwqdc",
+      "headline": "Direct flights between India, Taiwan resume after gap of six years",
+      "summary": "India and Taiwan on Tuesday resumed direct flights after a gap of six years, Taiwanese Foreign Minister Lin Chia-lung said. Taiwanese airline EVA Air began the new nonstop service between Taipei and Delhi. \"Namaste! #Taipei-#Delhi direct flights are back afte…",
+      "date": "2026-12-01T08:35:01.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/external-affairs-defence-security/news/direct-flights-between-india-taiwan-resume-after-gap-of-six-years-126120100523_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-16-1l2600y",
+      "headline": "The geopolitics of a post-APEC world: think Cairo, not Yalta",
+      "summary": "The US-China-Russia trilateral signals a world of competing power blocs and selective cooperation. For India, it raises difficult questions about regional stability, energy security and nuclear deterrence.",
+      "date": "2026-12-01T08:23:47.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/opinion/online-views/xi-trump-putin-shenzhen-summit-implications-for-india-11796101510904.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-air-india-0-3-1t4seub",
+      "headline": "Tata Sons approves ₹29,000 cr capital infusion, ₹23,000 cr for Air India",
+      "summary": "The Tata Sons board has cleared a capital infusion of over Rs 29,000 crore in group companies, including Rs 23,000 crore in Air India, sources said on Tuesday. The capital infusion into Air India includes a provision to invest Rs 11,500 crore each in FY27 and…",
+      "date": "2026-12-01T07:31:50.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/tata-sons-approves-29-000-cr-capital-infusion-23-000-cr-for-air-india-126120100417_1.html",
+      "scopeHint": "air-india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-17-ttshdw",
+      "headline": "PM Modi to visit Tirupati on Dec 4 for DGP conference",
+      "summary": "Prime Minister Narendra Modi is scheduled to arrive in Tirupati on December 4 to attend the Conference of Directors General of Police (DGPs), to be held at the Indian Institute of Science Education and Research (IISER), Tirupati, on December 5 and 6.",
+      "date": "2026-12-01T06:03:57.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/pm-modi-to-visit-tirupati-on-dec-4-for-dgp-conference/article71764002.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-18-d20uq9",
+      "headline": "Willie Walsh and his workplace affairs: What happened at IAG and IATA?",
+      "summary": "Walsh, 65, left the IATA in July 2026 to take the helm at IndiGo. He and the woman are reportedly still understood to be in a relationship. This is not the first time the former pilot and aviation executive has faced scrutiny over an alleged relationship with…",
+      "date": "2026-12-01T05:09:32.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/willie-walsh-and-his-workplace-affairs-what-happened-at-iag-and-iata-11796100869516.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-19-9fk1ci",
+      "headline": "Latest Accor deal takes up to 4,200 rooms in 17 hotels under Adani hospitality belt",
+      "summary": "Adani Realty has expanded its hospitality portfolio partnering Accor to manage four operational Jaypee hotels in Delhi, Agra, and Mussoorie. The agreement is Adani Group’s third hotel partnership in about six months, alongside airport-focused deals with India…",
+      "date": "2026-12-01T05:03:28.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/adani-realty-accor-jaypee-hotels-management-deal-11796096009102.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-20-1p81u4m",
+      "headline": "IndiGo flies past Air India overseas as Pakistan airspace closure bites",
+      "summary": "IndiGo carried more international passengers from India than the Air India Group in January-October, as Pakistan airspace restrictions and longer westbound routes forced deeper capacity cuts at Air India.",
+      "date": "2026-12-01T04:46:22.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/indigo-air-india-air-india-express-international-passengers-pakistan-airspace-aviation-dgca-international-flights-11796055168710.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "business",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-21-16waxwo",
+      "headline": "India weighs easing airport access as delays hurt aircraft repair firms",
+      "summary": "India mulls faster airport access for foreign MRO inspectors to bolster Modi’s bid for a $4B aviation maintenance hub by 2030.",
+      "date": "2026-12-01T03:59:58.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/india-weighs-easing-airport-access-as-delays-hurt-aircraft-repair-firms/article71763700.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet",
+        "airports"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-22-ft8b7a",
+      "headline": "Tata Sons board meeting: Group to infuse ₹11,500 crore capital in Air India amid mounting losses | What we know",
+      "summary": "Tata Sons has approved an ₹11,500-crore capital infusion into Air India, its largest since acquiring the airline in 2022. The investment comes as the carrier reports mounting losses and its new management focuses on cost discipline and profitability.",
+      "date": "2026-12-01T03:42:33.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/tata-sons-board-meeting-group-to-infuse-rs-11-500-crore-capital-in-air-india-amid-mounting-losses-what-we-know-11796096081214.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-23-1k0uxt5",
+      "headline": "Windfall tax cut: Diesel export levy reduced to ₹8, ATF to ₹7.5 per litre",
+      "summary": "The Centre cut windfall tax on diesel exports to Rs. 8 and ATF to Rs. 7.5 per litre from December 1, while petrol exports remain duty-free.",
+      "date": "2026-12-01T03:19:14.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/markets/commodities/windfall-tax-cut-diesel-export-levy-reduced-to-8-atf-to-75-per-litre/article71763690.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-24-sihb1t",
+      "headline": "IndiGo CEO Willie Walsh faces IATA probe over alleged relationship with subordinate: What are the allegations?",
+      "summary": "IndiGo CEO Willie Walsh faces an independent IATA probe over an alleged relationship with a subordinate during his tenure at the aviation body and concerns about possible preferential treatment and conflicts of interest.",
+      "date": "2026-12-01T03:16:46.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/indigo-ceo-willie-walsh-faces-iata-probe-over-alleged-relationship-with-subordinate-what-are-the-allegations-11796094327318.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-25-t15iyt",
+      "headline": "Stocks to watch: Tata stocks, APL Apollo, Zydus Life, NCC, PC Jeweller",
+      "summary": "Stocks to watch today: QIP Committee of PC Jeweller, at its meeting held on November 30, approved the opening of the proposed issue at a floor price of ₹ 14.33 per equity share.",
+      "date": "2026-12-01T02:32:15.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/stocks-to-watch-december-1-tata-stocks-apl-apollo-zydus-life-ncc-pc-jeweller-126120100099_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-26-1islr8h",
+      "headline": "Govt weighs easing airport access as delays hurt aircraft repair firms",
+      "summary": "India aims to ​become a $4 billion aircraft maintenance hub by 2030, but the industry says delays in getting foreign regulators into ‌hangars for audits could undermine that goal",
+      "date": "2026-12-01T02:04:13.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/govt-weighs-easing-airport-access-as-delays-hurt-aircraft-repair-firms-126120100077_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
       ],
       "topics": [
         "fleet",
@@ -36,7 +497,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-0-y5it22",
+      "id": "newsapi-india-0-27-y5it22",
       "headline": "Indigo CEO Willie Walsh faces probe over alleged workplace affair: Report",
       "summary": "Walsh was reportedly in a relationship with a subordinate and also bought a private Scottish island worth 1.5 million pounds with her",
       "date": "2026-11-30T18:31:27.000Z",
@@ -52,7 +513,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-6rs8dv",
+      "id": "newsapi-india-0-28-6rs8dv",
       "headline": "Forced shift in flight operations may lead to diplomatic tangle: IATA",
       "summary": "The IATA has said several affected international airlines have approached their headquarters, home aviation regulators, and governments on the denial of their existing slots at Mumbai airport",
       "date": "2026-11-30T18:00:26.000Z",
@@ -70,7 +531,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-2-1n1dt4q",
+      "id": "newsapi-india-0-29-1n1dt4q",
       "headline": "Navi Mumbai air cargo flux upends trade shipment plans, hits exporters",
       "summary": "Clearance gridlocks, warehouse snags, manpower gaps prompt major operators to divert flights",
       "date": "2026-11-30T17:55:57.000Z",
@@ -86,7 +547,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-1iho3h8",
+      "id": "newsapi-india-0-30-1iho3h8",
       "headline": "Govt cuts windfall tax on diesel, ATF exports effective from December 1",
       "summary": "The government has reduced the windfall tax on diesel exports from ₹14 to ₹8 per litre and on aviation turbine fuel exports from ₹12.5 to ₹7.5 per litre for the next fortnight",
       "date": "2026-11-30T17:20:46.000Z",
@@ -102,7 +563,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-4-1m0itou",
+      "id": "newsapi-india-0-31-1m0itou",
       "headline": "India cuts windfall tax on diesel exports to ₹8 a litre",
       "summary": "India cuts windfall tax on diesel exports to 8 rupees per litre (from 14) and ATF to 7.5 rupees (from 12.5), effective December 1.",
       "date": "2026-11-30T16:17:14.000Z",
@@ -118,7 +579,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-5-x8ds1p",
+      "id": "newsapi-india-0-32-x8ds1p",
       "headline": "Credit card rule changes in December: SBI, ICICI, Axis, HDFC and RBL revise fees, rewards and complimentary benefits",
       "summary": "Credit card changes in December 2026: SBI Card will levy new fees on select fuel and transport spends, while RBL Bank restores utility and rental rewards. AU Bank cuts forex markup to zero. ICICI Bank revises fees and benefits, Axis discontinues Vistara cards…",
       "date": "2026-11-30T15:21:13.000Z",
@@ -132,467 +593,6 @@
       ],
       "topics": [
         "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-6-3yvptf",
-      "headline": "Domestic air passenger traffic falls for fifth consecutive month in October",
-      "summary": "Industry insiders attribute subdued travel sentiment to high airfares and general inflation despite the start of the holiday travel season",
-      "date": "2026-11-30T15:09:24.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/domestic-air-passenger-traffic-falls-for-fifth-consecutive-month-in-october/article71761426.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-7-r8hpil",
-      "headline": "NeoLiv launches 43-acre plotted project near Mumbai with ₹600 crore GDV",
-      "summary": "NeoLiv Grand Forest comprises over 400 residential plots of up to 2,500 sq ft, with launch prices starting at Rs 6,000 per sq ft and around eight acres of green spaces",
-      "date": "2026-11-30T15:07:28.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/neoliv-launches-43-acre-plotted-project-near-mumbai-with-600-crore-gdv-126113001294_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-8-mdxzm6",
-      "headline": "Adani Airport can't pick winners and losers in Mumbai skies, says IATA in letter to Civil Aviation Min",
-      "summary": "The global airline body has challenged Adani Airport’s decision to deny historical slots to 12 international carriers, questioning the neutrality and credibility of the allocation process, urging the civil aviation ministry to intervene.",
-      "date": "2026-11-30T13:48:24.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/adani-airport-cant-pick-winners-and-losers-in-mumbai-skies-says-iata-in-letter-to-union-civil-aviation-ministry-11796034148159.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-9-14aetcb",
-      "headline": "PE-VC investments see sequential correction in Nov, up 28% y-o-y",
-      "summary": "After touching record highs in the last few months, Private Equity-Venture Capital (PE-VC) investments corrected to $4.1 billion across 73 deals in November 2026. This was down 50 per cent sequentially from the $8 billion across 111 deals in October 2026, but…",
-      "date": "2026-11-30T13:46:16.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/pe-vc-investments-see-sequential-correction-in-nov-up-28-y-o-y/article71761213.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-10-1w4us2v",
-      "headline": "GE Aerospace plans to manufacture more aero-engine components in India",
-      "summary": "The move, supported by a ecosystem of more than 2,000 Indian suppliers and partnerships with Tata, HAL, Godrej and Mahindra, underscores India’s growing role in GE Aerospace’s global supply chain",
-      "date": "2026-11-30T13:45:12.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/ge-aerospace-plans-to-manufacture-more-aero-engine-components-in-india/article71761183.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-11-1szhx7z",
-      "headline": "Bank credit to industry grows 18.1%, gold loans surge 73% in October",
-      "summary": "Lending to medium enterprises rose 30.1 per cent, while credit to micro and small enterprises grew 21.3 per cent; overall non-food bank credit expanded 19.3 per cent YoY",
-      "date": "2026-11-30T13:38:50.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/banking/bank-credit-to-industry-grows-18-1-gold-loans-surge-73-in-october-126113001109_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-12-1q0s7th",
-      "headline": "Tata Sons board approves proposal to list holding company: Report",
-      "summary": "Tata Sons' board has approved a proposal to list the holding company, Bloomberg News reported, citing a person familiar with the matter.",
-      "date": "2026-11-30T11:17:44.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/tata-sons-board-approves-proposal-to-list-holding-company-report-126113000818_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-13-ids6hf",
-      "headline": "Tejashwi Yadav opposes women's quota Bill, seeks OBC, Muslim sub-quotas",
-      "summary": "RJD leader Tejashwi Yadav on Monday said his party opposes the delimitation-linked women's quota bill in its present form because it has \"excluded women belonging to OBCs, Muslims and other marginalised sections of society\". Three bills to implement reservati…",
-      "date": "2026-11-30T09:57:16.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/tejashwi-yadav-opposes-women-s-quota-bill-seeks-obc-muslim-sub-quotas-126113000612_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-14-wjbwy2",
-      "headline": "IndiGo aircraft suffers minor damage during landing at Srinagar airport",
-      "summary": "According to the incident report, the aircraft reportedly touched down before the designated touchdown zone near the runway threshold",
-      "date": "2026-11-30T09:42:37.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/indigo-aircraft-suffers-minor-damage-during-landing-at-srinagar-airport-126113000615_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety",
-        "fleet",
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-15-dnnzlg",
-      "headline": "AI is helping Thailand tide things over while its tourism industry has an identity crisis",
-      "summary": "Given resilient global economic growth, the kingdom’s hospitality sector ought to be doing better. Electronics shipments are masking vulnerabilities in the industry. Once the artificial intelligence surge subsides, Thailand's economy will be tested.",
-      "date": "2026-11-30T09:30:55.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/opinion/online-views/ai-is-helping-thailand-tide-things-over-while-its-tourism-industry-has-an-identity-crisis-11795960108070.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-16-1a9qh07",
-      "headline": "IATA protests slot cancellation at Mumbai airport, raises questions of competitive neutrality",
-      "summary": "Voluntary transition by select airlines should not become a mandatory requirement for others, International Air Transport Association (IATA) has said in a letter to Civil Aviation Ministry protesting Mumbai airport’s decision to cancel summer schedule slots o…",
-      "date": "2026-11-30T08:40:53.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/iata-protests-slot-cancellation-at-mumbai-airport-raises-questions-of-competitive-neutrality/article71760289.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-17-di4fj",
-      "headline": "Sensex climbs over 1,100 points as Banks lead midday rally",
-      "summary": "Sensex surges 1,162 points as banks lead a midday rally ahead of GDP data and RBI decision.",
-      "date": "2026-11-30T07:52:15.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/sensex-climbs-over-1100-points-as-banks-lead-midday-rally/article71760198.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-2-166zc9c",
-      "headline": "Tata Sons board meets today as court defers Noel Tata dispute to January",
-      "summary": "Bombay High Court has allowed today's board meeting but has said its decisions will be subject to future orders, leaving Chandrasekaran's reappointment and a potential listing in limbo",
-      "date": "2026-11-30T03:38:10.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/tata-sons-board-meets-today-as-court-defers-noel-tata-dispute-to-january-126113000141_1.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-18-a99lyi",
-      "headline": "Meet Astrobase — Bengaluru space startup that raised $75 million to build SpaceX-style reusable rockets",
-      "summary": "At the core of Astrobase’s plans is 'Everest', an 800-kilonewton cryogenic rocket engine powered by liquid oxygen and methane.",
-      "date": "2026-11-30T03:35:10.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/start-ups/meet-astrobase-bengaluru-space-startup-that-raised-75-million-to-build-spacex-style-reusable-rockets-11796008106044.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-19-16rmsz0",
-      "headline": "Sensex set for best November-month rally since 1993; will the gains last?",
-      "summary": "Earlier, in November 1993, the Sensex zoomed 20.92 per cent (559.40 points). In November 2020, the benchmark index was up 11.5 per cent (4,535.65 points).",
-      "date": "2026-11-30T01:54:14.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/sensex-set-for-best-november-month-rally-since-1993-will-the-gains-last-126112900633_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-3-10vw3w4",
-      "headline": "Noel Tata’s proposals on SP Group and merger top Tata Sons agenda",
-      "summary": "Tata Sons’ board is set to consider Tata Trusts chair Noel Tata’s proposals for an exit route for the Shapoorji Pallonji Group and a restructuring to avoid a public listing. The meeting follows a boardroom dispute and comes as a court challenge over the previ…",
-      "date": "2026-11-30T00:15:35.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/noel-tata-s-proposals-on-sp-group-and-merger-top-tata-sons-agenda-11795957321261.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "easa-0-d7ipf0",
-      "headline": "EASA published Revision from November 2026 of the Easy Access Rules for Air Traffic Controllers’ Licensing and Certification",
-      "summary": "European Union Aviation Safety Agency has published the Revision from November of the&nbsp;Easy Access Rules for Air Traffic Controllers’ Licensing and Certification&nbsp;available in PDF, machine-readable XML, and in a&nbsp;new improved online version&nbsp;with:",
-      "date": "2026-11-29T22:00:00.000Z",
-      "source": "EASA",
-      "sourceUrl": "https://www.easa.europa.eu/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and",
-      "scopeHint": "world",
-      "scopes": [
-        "world"
-      ],
-      "topics": [
-        "safety",
-        "regulation",
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-20-x7voh4",
-      "headline": "flydubai to add five destinations in December",
-      "summary": "Flydubai adds five December destinations, expanding to 10 in Central Asia and 12 in Russia, amid Africa’s continued connectivity gaps.",
-      "date": "2026-11-29T18:50:21.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/flydubai-to-add-five-destinations-in-december/article71753740.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-21-1w11vt6",
-      "headline": "GIFT City’s aircraft leases go global",
-      "summary": "GIFT City expands globally in aircraft leasing, aiming to become a premier international aviation finance hub beyond India.",
-      "date": "2026-11-29T18:16:03.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/gift-citys-aircraft-leases-go-global/article71758592.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-22-moy7ar",
-      "headline": "Adani plans ₹2.5 lakh cr nuclear investment across four States",
-      "summary": "Adani plans ₹2.5 lakh crore nuclear projects across four states, plus aerospace ventures, amid a multi-year Rs 12 lakh crore capex plan.",
-      "date": "2026-11-29T17:19:09.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/adani-plans-25-lakh-cr-nuclear-investment-across-four-states/article71751814.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-23-9um7gu",
-      "headline": "The USP of the Adani Group is execution: Gautam Adani",
-      "summary": "Adani Group unveils a bold five-year plan: ₹2.5 lakh crore in nuclear energy, Embraer aircraft, and massive infrastructure expansion focused on India’s eastern states.",
-      "date": "2026-11-29T17:14:16.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/the-main-usp-of-the-adani-group-is-execution-gautam-adani/article71751477.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-24-bclqr6",
-      "headline": "Three books question whether air power alone can deliver victory in war",
-      "summary": "Three new books trace the evolution of air power, from World War I bombing campaigns to AI-enabled drones, while questioning whether control of the skies can win wars",
-      "date": "2026-11-29T17:06:00.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/book/three-books-question-whether-air-power-alone-can-deliver-victory-in-war-126112900824_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-4-1arpix",
-      "headline": "Tata Sons board meeting: Why Nov 30 matters for N Chandrasekaran, Noel Tata & every shareholder",
-      "summary": "Tata Sons faces key decisions on its IPO, leadership and shareholder disputes as Noel Tata and N Chandrasekaran prepare for a crucial November 30 meeting.",
-      "date": "2026-11-29T15:58:47.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/tata-sons-board-meeting-why-nov-30-matters-for-n-chandrasekaran-noel-tata-and-every-shareholder-top-discussion-points-11795965431906.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-25-ulzewe",
-      "headline": "Tata Sons board to consider fund infusion in Air India, IPO plans",
-      "summary": "The meeting is expected to go through as usual with the Bombay High Court declining interim relief to Noel Tata led Tata Trusts on the issue of affirmative vote of trust-nominated directors",
-      "date": "2026-11-29T14:22:29.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/tata-sons-board-to-consider-fund-infusion-in-air-india-ipo-plans/article71757944.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-26-14hktm",
-      "headline": "FY28 Budget: Private airport operators seek higher duty-free liquor allowance",
-      "summary": "Private airport operators push for higher duty-free liquor allowance, GST on civil works, and tax relief in Budget 2027–28 to cut costs and boost non-aeronautical revenue.",
-      "date": "2026-11-29T13:55:56.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/fy28-budget-private-airport-operators-seek-higher-duty-free-liquor-allowance/article71757870.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-27-11mpkle",
-      "headline": "Navi Mumbai airport faces crisis? Lufthansa, Emirates among 9 airlines halt cargo flights, says report – here's why",
-      "summary": "Nine international airlines have temporarily suspended freighter operations at Navi Mumbai airport, citing cargo-handling capacity, infrastructure and staffing problems, according to a report. The disruption has reportedly cut an estimated 1,000 tonnes of dai…",
-      "date": "2026-11-29T11:04:29.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/navi-mumbai-airport-faces-crisis-lufthansa-emirates-among-9-airlines-halt-cargo-flights-says-report-heres-why-11795946467340.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-28-9ohvrf",
-      "headline": "Sonia, Rahul arrive in Chennai to seek DMK's backing against delimitation",
-      "summary": "A top level delegation of Congress leaders that includes party president Mallikarjuna Kharge and former chiefs Sonia Gandhi and Rahul Gandhi, arrived here on Sunday for a proposed meeting with DMK president M K Stalin to persuade him to reconsider his party's…",
-      "date": "2026-11-29T10:02:41.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/politics/sonia-rahul-arrive-in-chennai-to-seek-dmk-s-backing-against-delimitation-126112900332_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-29-1xavnyd",
-      "headline": "Iran conflict helps stir Gulf's demand for bunkers and safe rooms",
-      "summary": "Rising fears of renewed conflict with Iran have prompted wealthy Gulf homeowners and developers to explore bomb shelters and reinforced safe rooms",
-      "date": "2026-11-29T10:00:13.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/world-news/iran-conflict-helps-stir-gulf-s-demand-for-bunkers-and-safe-rooms-126112900368_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
       ]
     }
   ]
