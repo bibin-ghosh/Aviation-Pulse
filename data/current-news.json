@@ -1,9 +1,213 @@
 {
-  "refreshedAt": "2026-12-05T10:49:57.574Z",
+  "refreshedAt": "2026-12-06T10:29:17.750Z",
   "edition": "github-scheduled-source-check",
   "items": [
     {
-      "id": "newsapi-india-0-0-1oqo623",
+      "id": "newsapi-india-0-0-1y0vqkp",
+      "headline": "Audit airports to check on time margins for aircraft landings, AAIB suggests to DGCA",
+      "summary": "The recommendation is part of the Aircraft Accident Investigation Bureau's (AAIB) final report on the runway incursion incident involving Air India and IndiGo planes at the Mumbai airport on June 8, 2024",
+      "date": "2026-12-05T09:28:24.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/audit-airports-to-check-on-time-margins-for-aircraft-landings-aaib-suggests-to-dgca/article71780383.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "safety",
+        "fleet",
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-k3788u",
+      "headline": "Multi-tier security in Madurai for PM Modi's Thirupparankundram visit on Dec 6",
+      "summary": "Around 6,000 police personnel, alongside the Special Protection Group (SPG) and the Central Reserve Police Force (CRPF), have been deployed across the temple town and along the PM's route",
+      "date": "2026-12-05T08:53:13.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/multi-tier-security-in-madurai-for-pm-modis-thirupparankundram-visit-on-dec-6/article71780202.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-qtpese",
+      "headline": "CTI seeks government intervention in SpiceJet crisis, calls for flight curbs and passenger refunds",
+      "summary": "The CTI said the disruption was no longer limited to an airline's operational difficulties but had affected the livelihoods of thousands of employees, travel agents and passengers whose money remained stuck in bookings",
+      "date": "2026-12-05T08:31:29.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/cti-seeks-government-intervention-in-spicejet-crisis-calls-for-flight-curbs-and-passenger-refunds/article71780113.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-3-1s9qlct",
+      "headline": "Shah calls for intensified anti-drug drive, Quadrangular Security Grid along borders",
+      "summary": "Shah calls for taking the country's anti-terror policy PRAHAAR down to the police station level, integrating a pan-India CCTV camera network and strengthening railway security infrastructure",
+      "date": "2026-12-05T06:53:31.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/shah-calls-for-intensified-anti-drug-drive-quadrangular-security-grid-along-borders/article71780008.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet",
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-4-12f3pj4",
+      "headline": "SpiceJet crisis: Who will protect passengers’ money? CTI seeks escrow account, full refunds | 5 key demands",
+      "summary": "The Chamber of Trade and Industry has urged the Centre to protect SpiceJet passengers and other stakeholders amid flight disruptions.&nbsp;",
+      "date": "2026-12-05T06:17:25.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-crisis-who-will-protect-passengers-money-cti-seeks-escrow-account-full-refunds-5-key-demands-11796444303421.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-pufdws",
+      "headline": "Rajnath invites countries to forge resilient partnerships at Aero India, for peaceful world",
+      "summary": "Rajnath Singh calls for co-created, resilient defence partnerships at Aero India 2027 to foster peaceful global security.",
+      "date": "2026-12-05T05:13:25.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/rajnath-invites-countries-to-forge-resilient-partnerships-at-aero-india-for-peaceful-world/article71779943.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-967hj0",
+      "headline": "SpiceJet suspends operations for 5 days: Aviation expert raises doubt over airline’s survival",
+      "summary": "Aviation expert Sanat Kaul has questioned SpiceJet's survival prospects as the airline faces mounting financial and operational challenges. The DGCA has cut its permitted daily flights by nearly 70%, while the carrier seeks to raise ₹5,500 crore to stabilise…",
+      "date": "2026-12-05T03:27:12.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-suspends-operations-for-5-days-aviation-expert-raises-doubt-over-airline-s-survival-11796440662951.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-ads16k",
+      "headline": "SpiceJet crisis deepens: Airline seeks govt nod to suspend all scheduled flights from December 5 to 10; what did it say?",
+      "summary": "SpiceJet has asked the government to approve a temporary pause in scheduled flights from December 5 to 10 as it reorganises operations. It plans to resume with a revised schedule on December 11, while continuing charter services, and says it is pursuing fundr…",
+      "date": "2026-12-04T18:23:06.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-crisis-deepens-airline-seeks-govt-nod-to-suspend-all-scheduled-flights-from-december-5-to-10-what-did-it-say-11796407028179.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-5t8pc",
+      "headline": "SpiceJet asked to cease all scheduled operations",
+      "summary": "DGCA orders SpiceJet to halt scheduled operations for one week, allowing only non-scheduled charters and pausing new bookings amid financial troubles.",
+      "date": "2026-12-04T15:42:29.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/national/spicejet-asked-to-cease-all-scheduled-operations/article71778213.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet",
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-9-bn0t9h",
+      "headline": "No cash, no fuel, no flights: SpiceJet grinds to a halt",
+      "summary": "SpiceJet has effectively stopped flying after a severe cash crunch left it unable to pay for fuel, airport charges and vendors, capping a month in which nearly 70% of its scheduled flights were cancelled.&nbsp;",
+      "date": "2026-12-04T12:49:47.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/industry/no-cash-no-fuel-no-flights-spicejet-grinds-to-a-halt-11796373551122.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-1nxfxxs",
+      "headline": "SpiceJet loses UK ruling on leased jets as cash-strapped airline's troubles mount",
+      "summary": "UK court rules for ICBC Leasing in $114m claim against SpiceJet over unpaid jet lease dues, intensifying the airline’s financial crisis.",
+      "date": "2026-12-04T12:44:26.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/spicejet-loses-uk-ruling-on-leased-jets-as-cash-strapped-airlines-troubles-mount/article71776925.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-11-st49ee",
+      "headline": "Air India probes alleged irregularities in engineering contracts, procurement processes",
+      "summary": "Air India has flagged potential ethical and impropriety issues involving certain contracts at both Air India and its subsidiary, Air India Express. It is also intensifying scrutiny of engineering contracts, procurement procedures and other operational areas.",
+      "date": "2026-12-04T11:33:39.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/air-india-probes-alleged-irregularities-in-engineering-contracts-procurement-processes-11796381014569.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-1oqo623",
       "headline": "Air India looking into alleged irregularities in certain engg contracts, role of some executives",
       "summary": "Air India probes alleged engineering-contract irregularities and ethics concerns while pushing cost-cutting and turnaround measures under new leadership.",
       "date": "2026-12-04T09:25:26.000Z",
@@ -20,7 +224,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-1u4io1m",
+      "id": "newsapi-india-0-13-1u4io1m",
       "headline": "NHEV to set up 271 charging stations across 5,500 km of national highways",
       "summary": "The ₹12,900-crore initiative aims to establish an integrated nationwide network of next-generation electric mobility infrastructure.",
       "date": "2026-12-04T08:11:26.000Z",
@@ -36,7 +240,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-2-22oba0",
+      "id": "newsapi-india-0-14-22oba0",
       "headline": "SpiceJet's scheduled flight operations remain uncertain",
       "summary": "SpiceJet, which has only six operational aircraft, has been facing significant financial and operational challenges in the recent weeks",
       "date": "2026-12-04T07:02:21.000Z",
@@ -53,7 +257,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-14uiwvo",
+      "id": "newsapi-india-0-15-14uiwvo",
       "headline": "SpiceJet cancels all scheduled flights today as DGCA curbs daily quota; sudden cancellations spark outrage",
       "summary": "SpiceJet is struggling to maintain regular services as unpaid dues, grounded aircraft and a reduced regulatory schedule compound its cash crisis. Passengers say flights are being cancelled with little notice and refunds remain pending.",
       "date": "2026-12-04T04:27:09.000Z",
@@ -71,7 +275,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-4-aub117",
+      "id": "newsapi-india-0-16-aub117",
       "headline": "IT gains fail to offset Bank losses as markets await RBI rate decision",
       "summary": "The BSE Sensex opened at 83,683.07 against its previous close of 83,367.37, but slipped to 83,335.22 at 9.18 am, down 32.15 points, or 0.04%",
       "date": "2026-12-04T04:00:06.000Z",
@@ -87,7 +291,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-5-1xcewc7",
+      "id": "newsapi-india-0-17-1xcewc7",
       "headline": "SpiceJet grounds all flights as financial stress deepens",
       "summary": "The airline’s latest operational disruption comes as it struggles with prolonged salary delays, grounded aircraft and an unresolved fundraise aimed at strengthening its finance",
       "date": "2026-12-03T17:13:22.000Z",
@@ -105,7 +309,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-6-20hqxl",
+      "id": "newsapi-india-0-18-20hqxl",
       "headline": "SpiceJet’s scheduled operations halt amid cash crunch",
       "summary": "The airline is said to have exhausted the funds required to meet payments to fuel suppliers, airport operators and other vendors",
       "date": "2026-12-03T16:28:16.000Z",
@@ -122,7 +326,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-7-ps1hy7",
+      "id": "newsapi-india-0-19-ps1hy7",
       "headline": "2027 APEX Awards: Emirates, with Starlink-powered live TV service, named world’s best for inflight entertainment",
       "summary": "Emirates won three 2027 APEX Awards, including Best Global Entertainment and an innovation award for integrating Starlink-powered live TV into seatback screens. Its ice system offers up to 6,500 channels, while Starlink is installed on 84 aircraft.&nbsp;",
       "date": "2026-12-03T15:51:44.000Z",
@@ -139,7 +343,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-8-ufv5zu",
+      "id": "newsapi-india-0-20-ufv5zu",
       "headline": "SpiceJet operates no scheduled flights on Thursday as financial crisis deepens",
       "summary": "The airline’s board previously approved plans to raise up to ₹5,500 crore, but fresh capital has not yet resolved the immediate liquidity strain.",
       "date": "2026-12-03T15:43:18.000Z",
@@ -155,7 +359,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-9-1wlmfhc",
+      "id": "newsapi-india-0-21-1wlmfhc",
       "headline": "Who wants to invest in SpiceJet? Airline names two suitors; government officials remain sceptical",
       "summary": "SpiceJet is under pressure to align its published schedule with the capacity it can actually operate. Earlier this week, the Centre had asked SpiceJet to submit a revised schedule that it can run without cancellations while remaining within safety norms.",
       "date": "2026-12-03T10:42:20.000Z",
@@ -173,7 +377,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-10-17qvmy7",
+      "id": "newsapi-india-0-22-17qvmy7",
       "headline": "How to stop doomscrolling about AI—slow down and rediscover old joys",
       "summary": "There is a growing sense of alarm around AI and concern around what the world could look like if regulation does not rein in the technology. But rather than delving deeper into dizzying doom scenarios, one may be better served by slowing down our own worlds.",
       "date": "2026-12-03T10:31:00.000Z",
@@ -189,7 +393,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-11-1j781vh",
+      "id": "newsapi-india-0-23-1j781vh",
       "headline": "Travel insurance claims: Why medical cover matters more than lost bags",
       "summary": "Medical emergencies account for over 80 per cent of payouts in an analysis of travel insurance claims. Travellers explain why sub-limits and exclusions matter",
       "date": "2026-12-03T08:19:54.000Z",
@@ -205,7 +409,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-12-wzim1l",
+      "id": "newsapi-india-0-24-wzim1l",
       "headline": "Small plane crashes into home in Texas, catches fire; injuries unknown",
       "summary": "A small plane crashed into a home and burst into flames in a small town southeast of Dallas on Wednesday, authorities said. Emergency crews responded shortly before 5 p.m. to the property on a rural road in Scurry, Texas, said Sgt. Juan Guterrez with the stat…",
       "date": "2026-12-03T04:11:57.000Z",
@@ -221,7 +425,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-13-1io5p2f",
+      "id": "newsapi-india-0-25-1io5p2f",
       "headline": "Uttar Pradesh Export Promotion Policy, 2020-25: Incentives, eligibility and implementation",
       "summary": "UP Export Promotion Policy 2020-25: The policy provided a framework for increasing exports of goods and services originating in Uttar Pradesh",
       "date": "2026-12-03T04:00:21.000Z",
@@ -238,7 +442,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-14-d7di04",
+      "id": "newsapi-india-0-26-d7di04",
       "headline": "Amazon, Meta, Elon Musk's xAI face lawsuits over data centre noise issues",
       "summary": "Residents near xAI's Colossus facility in Southaven allege gas-fired turbines cause constant noise and vibrations, disrupting sleep and lowering property values, and are seeking compensation",
       "date": "2026-12-03T03:40:09.000Z",
@@ -254,7 +458,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-15-1kr0t9w",
+      "id": "newsapi-india-0-27-1kr0t9w",
       "headline": "Buzzing stocks: BSE, Happiest Minds, SpiceJet, KPI Green, Shakti Pumps among 12 stocks in focus",
       "summary": "From BSE’s new derivatives offering and ITC Infotech’s proposed Happiest Minds acquisition to major investments, buybacks, fresh orders and corporate restructuring, companies across sectors announced significant business developments, highlighting activity in…",
       "date": "2026-12-03T01:58:02.000Z",
@@ -286,7 +490,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-16-daee9c",
+      "id": "newsapi-india-0-28-daee9c",
       "headline": "India's global hub ambitions face a long haul despite aviation boom",
       "summary": "Despite a massive domestic aviation market and fleet plans, the country loses overseas connecting traffic to rival hubs and faces a tough climb to establish itself as international transit centre",
       "date": "2026-12-02T16:55:53.000Z",
@@ -302,7 +506,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-17-t7sv82",
+      "id": "newsapi-india-0-29-t7sv82",
       "headline": "Two parties eye stake in SpiceJet, airline tells Govt; officials unconvinced, say sources",
       "summary": "SpiceJet eyes stake sales amid financial strain; govt skeptical as due diligence and term sheet progress hang, with fleet and schedule pressures mounting.",
       "date": "2026-12-02T16:29:20.000Z",
@@ -319,7 +523,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-18-4pavo5",
+      "id": "newsapi-india-0-30-4pavo5",
       "headline": "Akasa Air secures fresh funding commitments from two global investors",
       "summary": "The airline has signed agreements with Amansa Capital and MITIMCo, while existing investors have committed additional funds to support expansion, technology and international operations",
       "date": "2026-12-02T15:10:45.000Z",
@@ -335,7 +539,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-19-1kfdznd",
+      "id": "newsapi-india-0-31-1kfdznd",
       "headline": "Akasa Air onboards two overseas investors",
       "summary": "Akasa Air has raised an undisclosed sum from two global investors — Amansa Capital and Massachusetts Institute of Technology Investment Management Company (MITMCO). The fresh fund raise follows the ₹450 crore infusion from existing investors in October",
       "date": "2026-12-02T14:15:59.000Z",
@@ -351,7 +555,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-20-1uoii7j",
+      "id": "newsapi-india-0-32-1uoii7j",
       "headline": "Broker’s Call: InterGlobe Aviation (Sell)",
       "summary": "InterGlobe Aviation downgraded to Sell as fuel, forex tailwinds fade; profits rely on sustained demand and higher fares.",
       "date": "2026-12-02T14:01:00.000Z",
@@ -367,7 +571,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-21-17668fa",
+      "id": "newsapi-india-0-33-17668fa",
       "headline": "Akasa Air to raise funds from two global entities, backers to infuse more",
       "summary": "Akasa Air will receive investments from Amansa Capital and MITIMCo, alongside fresh capital from existing investors, to support growth, international expansion and operational capabilities.",
       "date": "2026-12-02T12:56:19.000Z",
@@ -383,7 +587,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-22-lt4d6m",
+      "id": "newsapi-india-0-34-lt4d6m",
       "headline": "L&T bags ₹5,000-10,000 crore order for Bengaluru airport’s Terminal-2 expansion",
       "summary": "The brownfield expansion aims to increase Terminal-2’s passenger-handling capacity to 45 million passengers per annum",
       "date": "2026-12-02T12:52:34.000Z",
@@ -398,207 +602,6 @@
         "fleet",
         "airports",
         "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-23-8tk9my",
-      "headline": "Telecom operators seek updates on upgradation of aircraft altimeters that could be affected by 5G networks",
-      "summary": "The Ministry had fixed a deadline of December 31, 2027 for the upgradation or retrofitting of radio altimeters in aircraft that could potentially be affected by 5G signals in the mid-frequency range of 3300-3670 megahertz (C band)",
-      "date": "2026-12-02T12:40:53.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/info-tech/telecom-operators-seek-updates-on-upgradation-of-aircraft-altimeters-that-could-be-affected-by-5g-networks/article71768980.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-24-1env0el",
-      "headline": "L&T wins major contract for Bengaluru airport's Terminal 2 expansion as passenger capacity set to rise to 45 million",
-      "summary": "Larsen & Toubro has secured a major EPC contract from Bangalore International Airport Ltd for Phase II of Terminal 2 at Kempegowda International Airport. The expansion aims to increase the terminal's annual passenger handling capacity to 45 million.",
-      "date": "2026-12-02T11:25:24.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/lt-wins-major-contract-for-bengaluru-airports-terminal-2-expansion-as-passenger-capacity-set-to-rise-to-45-million-11796209003143.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-25-eckm85",
-      "headline": "L&T wins 'major' order for Bengaluru Airport expansion",
-      "summary": "L&T wins a major ₹5,000-₹10,000 crore EPC order for Bengaluru airport Terminal 2 Phase-II expansion to boost capacity and services.",
-      "date": "2026-12-02T10:41:07.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/lt-wins-major-order-for-bengaluru-airport-expansion/article71768543.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-26-7mpdys",
-      "headline": "L&T bags ₹5k cr-10k cr order for Bengaluru airport's Terminal 2 expansion",
-      "summary": "The EPC contract from Bangalore International Airport Ltd covers Phase-II of the brownfield expansion, which aims to raise Terminal 2's passenger handling capacity to 45 million passengers annually",
-      "date": "2026-12-02T10:09:06.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/l-t-bags-5k-cr-10k-cr-order-for-bengaluru-airport-s-terminal-2-expansion-126120200592_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-27-1ubutrr",
-      "headline": "Crude-sensitive stocks fall as oil tops $96; BPCL, HPCL top laggards",
-      "summary": "Brent crude, the global oil benchmark, was trading above $95 per barrel despite a dip on Tuesday. It was up 1.45 per cent at $96.16,",
-      "date": "2026-12-02T08:35:42.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/crude-sensitive-stocks-fall-as-oil-tops-96-bpcl-hpcl-top-laggards-126120200525_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-28-1ncvsnd",
-      "headline": "Noida Authority floats tender to build flyover to link Mahamaya with Yamuna Pushta Road; here's all you need to know",
-      "summary": "The Noida Authority has invited bids for a ₹404-crore, 1.2-km flyover to improve connectivity with Delhi and ease traffic congestion. The project is part of wider infrastructure plans, including the Chilla Elevated Road and a proposed 50-km elevated expressw…",
-      "date": "2026-12-02T08:24:41.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/noida-authority-floats-tender-to-build-flyover-to-link-mahamaya-with-yamuna-pushta-road-heres-all-you-need-to-know-11796199474115.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-29-rvn48t",
-      "headline": "Puravankara acquires 3.68-acre land parcel in Bengaluru’s Hebbal for commercial development",
-      "summary": "The total land available for development, including the landowner’s share, is approximately 4.32 acres, with an estimated leasable area of 0.94 million sq. ft. (msft)",
-      "date": "2026-12-02T08:16:51.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/real-estate/puravankara-acquires-368-acre-land-parcel-in-bengalurus-hebbal-for-commercial-development/article71768322.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-30-exk5oe",
-      "headline": "The day I questioned Buffett",
-      "summary": "A financial journalist recalls Warren Buffett's maiden India visit in March 2011, a packed Bangalore press conference, a forgotten question and an unlikely exclusive.",
-      "date": "2026-12-02T07:00:52.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/portfolio/warren-buffett-death-remembering-maiden-india-visit-bangalore-2011/article71768107.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-31-1x72cet",
-      "headline": "India’s LPG consumption declines for second consecutive month in November",
-      "summary": "India’s LPG consumption fell for the second straight month in November 2026, hit by limited imports, high prices, and PNG push, at 2.47 mt.",
-      "date": "2026-12-02T06:49:42.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/commodities/indias-lpg-consumption-declines-for-second-consecutive-month-in-november/article71768089.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-32-14e3vk2",
-      "headline": "M3M Group Brings Gurgaon International City Closer to Reality with 'Srijan' Bhoomi Poojan and Community-Led Initiatives",
-      "summary": "M3M Group has marked the commencement of Gurgaon International City (GIC), its ambitious integrated development in Manesar, with a large-scale foundation ceremony that brought together thousands of ho",
-      "date": "2026-12-02T06:34:35.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/content/specials/m3m-group-brings-gurgaon-international-city-closer-to-reality-with-srijan-bhoomi-poojan-and-community-led-initiatives-126120200204_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-33-1dzm336",
-      "headline": "Steamhouse India shares jump 9% on ₹409-crore GIDC order win",
-      "summary": "The contract involves the construction and commissioning of a common steam plant, including a 210-tonne-per-hour steam distribution network and 28 MW turbine power generation facility",
-      "date": "2026-12-02T06:06:07.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/steamhouse-india-shares-jump-9-on-409-crore-gidc-order-win-126120200324_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-34-n5m2mc",
-      "headline": "DGCA asks SpiceJet to cut winter flights amid cancellations, safety vigil",
-      "summary": "The aviation regulator wants the struggling airline to reduce its winter schedule to limit cancellations, while a DGCA team is closely monitoring operations for safety",
-      "date": "2026-12-02T05:58:19.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/dgca-asks-spicejet-to-cut-winter-flights-amid-cancellations-safety-vigil-126120200315_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety",
-        "regulation",
-        "operations"
       ]
     }
   ]
