@@ -1,7 +1,301 @@
 {
-  "refreshedAt": "2026-12-11T18:17:26.463Z",
+  "refreshedAt": "2026-12-12T16:57:46.696Z",
   "edition": "github-scheduled-source-check",
   "items": [
+    {
+      "id": "newsapi-india-0-0-1urnxyi",
+      "headline": "AAI encashes SpiceJet’s bank guarantees to recover dues",
+      "summary": "AAI encashes SpiceJet bank guarantees to recover ₹23.25 crore dues after a final notice, amid ongoing financial and operational disruptions.",
+      "date": "2026-12-11T15:33:09.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/companies/aai-encashes-spicejets-bank-guarantees-to-recover-dues/article71805010.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-1f4iltr",
+      "headline": "Air India, AI Express announce steps to mitigate fog-related flight disruptions",
+      "summary": "Air India and Air India Express announce proactive fog-season measures to minimize delays with enhanced SOPs, real-time monitoring, and standby crews.",
+      "date": "2026-12-11T14:11:31.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-ai-express-announce-steps-to-mitigate-fog-related-flight-disruptions/article71804680.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-16f14ef",
+      "headline": "Bluspring eyes power, metals boom to expand industrial services business",
+      "summary": "The company expects investments of nearly ₹25 lakh crore in power plants over the next five years in the country, alongside ₹8-9 lakh crore in metals and mining",
+      "date": "2026-12-11T14:06:42.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/companies/bluspring-eyes-power-metals-boom-to-expand-industrial-services-business/article71804362.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-3-lx9aoh",
+      "headline": "SpiceJet says suspension of stock trading will drive away investors, seeks time till December 31 to file results",
+      "summary": "SpiceJet seeks until December 31 to file results after BSE suspended trading, arguing losses deter investors amid regulatory and compliance challenges.",
+      "date": "2026-12-11T14:06:20.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/companies/spicejet-says-suspension-of-stock-trading-will-drive-away-investors-seeks-time-till-december-31-to-file-results/article71804267.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-4-8v7qhj",
+      "headline": "Pakistan, US hold bilateral talks after decade, focus on trade, security",
+      "summary": "Pakistan and the United States have discussed ways to expand economic and security cooperation, with regional developments and the US-Iran war also featuring in the talks, the Pakistani foreign office said on Friday. The Bilateral Political Consultations (BPC…",
+      "date": "2026-12-11T13:58:11.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/pakistan-us-hold-bilateral-talks-after-decade-focus-on-trade-security-126121100188_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-7lh9cl",
+      "headline": "Hyderabad International airport readies new domestic cargo terminal",
+      "summary": "Hyderabad’s RGIA unveils a larger Domestic Cargo Terminal, boosting capacity to 100,000 MT annually after regulatory approvals.",
+      "date": "2026-12-11T12:55:43.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/hyderabad-international-airport-readies-new-domestic-cargo-terminal/article71803685.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation",
+        "airports",
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-16n1zrh",
+      "headline": "GUF to invest ₹2,700 crore in Hyderabad research university and hospital",
+      "summary": "The not-for-profit research university and super-speciality hospital will come up on 50 acres near Hyderabad airport, generating over 11,000 direct and indirect jobs",
+      "date": "2026-12-11T12:37:19.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/economy/news/guf-to-invest-2-700-crore-in-hyderabad-research-university-and-hospital-126121100959_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-1oo5nip",
+      "headline": "SpiceJet calls BSE trading suspension a ‘death knell’, moves SAT",
+      "summary": "The airline told the tribunal on Friday that the BSE suspension could derail a potential ₹2,000-crore fundraise and hamper its revival efforts. It has sought until 31 December to meet pending listing requirements.",
+      "date": "2026-12-11T12:30:21.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-calls-bse-trading-suspension-a-death-knell-moves-sat-11796984331890.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-3cozyw",
+      "headline": "CIAL Cargo facilitates temporary import of supercars via freighter operations",
+      "summary": "CIAL Cargo enables temporary import of three ultra-luxury cars via dedicated freighter, under ATA Carnet, with expert handling and customs clearance.",
+      "date": "2026-12-11T11:43:41.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/cial-cargo-facilitates-temporary-import-of-supercars-via-freighter-operations/article71803659.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-se0gg0",
+      "headline": "Fresh snowfall disrupts Ladakh air, road links; all Leh flights cancelled",
+      "summary": "Fresh snowfall across Ladakh has brought cheer to residents and farmers but disrupted air and road connectivity, with all scheduled commercial flights to and from Leh cancelled due to adverse weather conditions, officials said. Leh and several other parts of …",
+      "date": "2026-12-11T09:10:36.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/fresh-snowfall-disrupts-ladakh-air-road-links-all-leh-flights-cancelled-126121100573_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-11-ax90tj",
+      "headline": "SpiceJet tells SAT share trading suspension could drive away potential investors",
+      "summary": "The airline has challenged BSE’s trading suspension order, telling the tribunal it will meet all regulatory requirements by December 31.",
+      "date": "2026-12-11T08:43:41.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/spicejet-tells-sat-share-trading-suspension-could-drive-away-potential-investors/article71803353.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet",
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-1cwb28l",
+      "headline": "What indigenous weapons integration means for India's Rafales",
+      "summary": "The ₹3.25 trillion deal includes 114 fighter jets for the IAF",
+      "date": "2026-12-11T08:21:44.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/blueprint-defence-magazine/reports/what-indigenous-weapons-integration-means-for-india-s-rafales-126121100541_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-13-1x6tzd7",
+      "headline": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
+      "summary": "SpiceJet seeks time until December 31 to comply with regulatory requirements and requests that its shares be placed in the Z category, warning that suspension could affect fresh investment",
+      "date": "2026-12-11T08:18:06.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/spicejet-share-trading-suspension-sat-bse-capital-infusion-compliance-126121100536_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-14-13qok4d",
+      "headline": "SEBI probing SpiceJet over possible disclosure violations, sources say",
+      "summary": "The company has repeatedly failed to make key disclosures to investors on time, which is a serious issue for the regulator",
+      "date": "2026-12-11T07:13:34.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/markets/sebi-probing-spicejet-over-possible-disclosure-violations-sources-say/article71803074.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-15-jnf1n1",
+      "headline": "Sebi probing SpiceJet over disclosure lapses, possible fund misuse",
+      "summary": "The preliminary probe is examining the airline's accounts, financial results and use of company funds as the cash-strapped carrier faces mounting regulatory and operational pressure",
+      "date": "2026-12-11T07:05:32.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/sebi-probing-spicejet-over-disclosure-lapses-possible-fund-misuse-126121100403_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-16-151u24u",
+      "headline": "Unpaid salaries and a ₹30 crore gratuity provision: How much money does SpiceJet owe to its employees?",
+      "summary": "SpiceJet: The airline has not deposited 21 months' TDS and 14 months' PF with the government despite deducting them from employees' salaries. Further, it has provisioned about ₹30 crore towards gratuity.",
+      "date": "2026-12-11T05:59:40.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/money/personal-finance/unpaid-salaries-and-a-rs-30-crore-gratuity-provision-how-much-money-does-spicejet-owe-to-its-employees-11796965971367.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-17-ja1mrd",
+      "headline": "India, Czech Republic elevate ties to strategic partnership; agree to double bilateral trade to $8 billion by 2030: MEA",
+      "summary": "India and the Czech Republic elevate to a strategic partnership, target $8 billion bilateral trade by 2030, plus expanded defense, cyber, and people-to-people ties.",
+      "date": "2026-12-11T04:08:48.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/india-czech-republic-elevate-ties-to-strategic-partnership-agree-to-double-bilateral-trade-to-8-billion-by-2030-mea/article71802542.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-18-b0t3aq",
+      "headline": "SpiceJet: From 630 daily flights to a near standstill; tracing airline's rise and decline",
+      "summary": "Long-term shareholders have also seen a sharp erosion in the stock price. SpiceJet shares touched around ₹154 in December 2017 before declining by more than 95% from that level to their December 2026 low.",
+      "date": "2026-12-11T02:20:50.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-from-630-daily-flights-to-a-near-standstill-tracing-airlines-rise-and-decline-11796920896963.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
     {
       "id": "easa-0-1mm9m31",
       "headline": "EASA Management Board appoints new members to the Board of Appeal",
@@ -34,7 +328,23 @@
       ]
     },
     {
-      "id": "newsapi-india-0-0-azwx09",
+      "id": "newsapi-india-0-19-1k5rgew",
+      "headline": "Senator Blumenthal questions Hertzs use of AI",
+      "summary": "HERTZ-AI-SENATE:Senator Blumenthal questions Hertz's use of AI scanners to inspect rental cars",
+      "date": "2026-12-10T19:03:26.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/senator-blumenthal-questions-hertzs-use-of-ai-11796929406470.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-20-azwx09",
       "headline": "Cash-strapped SpiceJet moves SAT against share trading suspension",
       "summary": "MFs and exchange-traded funds together hold only about 0.99 per cent in SpiceJet, as of March 2026, down from around 2.53 per cent in March 2025, according to the data on BSE",
       "date": "2026-12-10T18:01:47.000Z",
@@ -50,7 +360,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-1rymzzx",
+      "id": "newsapi-india-0-21-1rymzzx",
       "headline": "India must harden critical infrastructure against AI-driven cyberattacks",
       "summary": "Essential infrastructure cannot simply be switched off and patched. India must move from reactive cyber fixes to proactive, sector-wide resilience against AI-enabled attacks.",
       "date": "2026-12-10T16:36:47.000Z",
@@ -66,7 +376,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-2-1dyov58",
+      "id": "newsapi-india-0-22-1dyov58",
       "headline": "SpiceJet extends flight suspension by a week, investor search remains elusive",
       "summary": "SpiceJet has extended its suspension of scheduled passenger flights by another week to 17 December after failing to secure funding or present a viable revival plan to the aviation regulator. .",
       "date": "2026-12-10T16:10:12.000Z",
@@ -83,7 +393,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-1wlbmtz",
+      "id": "newsapi-india-0-23-1wlbmtz",
       "headline": "SpiceJet’s troubles deepen as BSE suspends share trading, flight restart remains uncertain",
       "summary": "SpiceJet faces deeper troubles as BSE suspends trading; government seeks flight resumption and passenger refunds amid audit, losses, and plans.",
       "date": "2026-12-10T15:57:17.000Z",
@@ -99,7 +409,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-4-1rp894l",
+      "id": "newsapi-india-0-24-1rp894l",
       "headline": "Top Business & Market Headlines Today — BL Morning Report, December 11, 2026",
       "summary": "BL Morning Report, December 11, 2026: Get today’s top business news, market headlines about the Stock Market, Sensex & Nifty trends, key market insights, economic highlights, and the latest updates from India and global markets.",
       "date": "2026-12-10T15:51:32.000Z",
@@ -115,7 +425,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-6-jeaq8d",
+      "id": "newsapi-india-0-26-jeaq8d",
       "headline": "Signature Global wins bid for 190 acres in Delhi, eyes ₹22,000 crore GDV",
       "summary": "Signature Global expects a developable area of 13-14 million sq ft from the West Delhi land parcels, which fall under the DDA's land pooling framework and suit mid-segment housing",
       "date": "2026-12-10T13:38:58.000Z",
@@ -131,7 +441,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-7-gt9zji",
+      "id": "newsapi-india-0-27-gt9zji",
       "headline": "It is time to recalibrate the growth story and look at value over volume, says Goa Tourism Minister Rohan Khaunte",
       "summary": "The State has also provided an aviation turbine fuel-related benefit of approximately 11 per cent, allowing domestic and international carriers to take advantage of lower fuel costs, said the tourism minister",
       "date": "2026-12-10T13:31:56.000Z",
@@ -147,7 +457,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-8-1qvss4x",
+      "id": "newsapi-india-0-28-1qvss4x",
       "headline": "SpiceJet extends flight cancellations till December 17 amid funds crunch",
       "summary": "The government is awaiting SpiceJet's revised operational plan as the airline extends flight cancellations till December 17, with the minister stressing passenger rights",
       "date": "2026-12-10T12:05:16.000Z",
@@ -163,7 +473,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-9-1cbyobd",
+      "id": "newsapi-india-0-29-1cbyobd",
       "headline": "SpiceJet seeks $195 million govt bailout through loans, tax refunds as crisis deepens; flights suspended till 17 Dec",
       "summary": "SpiceJet chairman Ajay Singh has sought $195 million in government-backed loans, tax refunds and other relief as the airline's financial crisis deepens. With BSE trading suspended and its auditor resigning, the airline has extended its flight suspension till …",
       "date": "2026-12-10T11:22:27.000Z",
@@ -179,7 +489,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-10-wvznup",
+      "id": "newsapi-india-0-30-wvznup",
       "headline": "Air Force common admission test 2027: Registration ends tomorrow, know more",
       "summary": "The registration window for the Air Force CAT will close tomorrow, Dec 11. Candidates can submit their applications via the official AFCAT website portal. The window opened on Nov 11, 2026",
       "date": "2026-12-10T11:05:40.000Z",
@@ -195,7 +505,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-11-18ri04i",
+      "id": "newsapi-india-0-31-18ri04i",
       "headline": "SpiceJet shares suspended from BSE trading: What it means for shareholders",
       "summary": "SpiceJet Trading Suspend: SpiceJet's financial troubles and operational disruptions have added to investor concerns, with the BSE trading suspension leaving shareholders with limited options to sell their holdings",
       "date": "2026-12-10T09:03:55.000Z",
@@ -211,7 +521,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-12-1j3zxep",
+      "id": "newsapi-india-0-32-1j3zxep",
       "headline": "SpiceJet seeks up to $195 million in govt-backed loans, tax refunds",
       "summary": "Chairman Ajay Singh has approached senior govt officials for emergency financial support as the cash-strapped airline grapples with mounting losses, unpaid staff salaries and operational disruptions",
       "date": "2026-12-10T09:02:43.000Z",
@@ -228,7 +538,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-13-1edwnux",
+      "id": "newsapi-india-0-33-1edwnux",
       "headline": "SpiceJet extends cancellation of scheduled flights till December 17",
       "summary": "Crisis-hit SpiceJet has extended the cancellation of scheduled flights till December 17, according to sources. The airline earlier cancelled flights from December 5 to 10 and is only operating chartered services. While announcing suspension of scheduled fligh…",
       "date": "2026-12-10T08:44:59.000Z",
@@ -244,7 +554,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-14-hgf5pf",
+      "id": "newsapi-india-0-34-hgf5pf",
       "headline": "Hotels cash in on year-end travel with higher room rates",
       "summary": "Hotel chains expect leisure demand to grow during Christmas and New Year, but are counting on room rates rather than higher occupancies to drive revenue growth.",
       "date": "2026-12-10T08:07:05.000Z",
@@ -260,7 +570,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-15-1rv8mha",
+      "id": "newsapi-india-0-35-1rv8mha",
       "headline": "SpiceJet trading halt unlikely to hurt Indian mutual funds, data shows",
       "summary": "Indian mutual funds have limited exposure to SpiceJet as the airline challenges its BSE trading suspension before the Securities Appellate Tribunal, with a hearing set for December 11",
       "date": "2026-12-10T07:39:18.000Z",
@@ -273,320 +583,6 @@
       ],
       "topics": [
         "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-16-f929xl",
-      "headline": "Airlines to meet Civil Aviation Ministry officials on Mumbai airport slot issues on December 21",
-      "summary": "Executives of West Asian airlines whose summer summer schedule slots have been cancelled by Mumbai airport will meet Civll Aviation Ministry officials on December 21.",
-      "date": "2026-12-10T06:45:28.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/airlines-to-meet-civil-aviation-ministry-officials-on-mumbai-airport-slot-issues-on-december-21/article71798614.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-17-zgt1vg",
-      "headline": "India’s aviation growth faces headwinds despite 7% GDP expansion, says IATA",
-      "summary": "IATA Says India’s aviation growth stalls amid currency, capacity and fare pressures despite ~7% GDP expansion in 2026–27.",
-      "date": "2026-12-10T06:04:39.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/indias-aviation-growth-faces-headwinds-despite-7-gdp-expansion-says-iata/article71798532.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-18-1kodrrp",
-      "headline": "DGCA probes SpiceJet aircraft maintenance, asks carrier to halt bookings",
-      "summary": "The regulator is seeking maintenance data for the carrier's six operational aircraft and reviewing its commercial and operational records as SpiceJet seeks approval to resume flights from December 11",
-      "date": "2026-12-10T05:58:07.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/dgca-probes-spicejet-aircraft-maintenance-asks-carrier-to-halt-bookings-126121000310_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "regulation",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-19-1dg7wjg",
-      "headline": "Airbus design flaw could trigger engine shutdowns across 13,000 jets",
-      "summary": "New Zealand aviation safety investigators found that more than 13,000 Airbus aircraft worldwide are installed with switches that, if faulty, could shut down a plane engine without warning and that the efforts by the aerospace firm and European regulators to f…",
-      "date": "2026-12-10T05:57:14.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/world-news/airbus-design-flaw-could-trigger-engine-shutdowns-across-13-000-jets-126120901257_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety",
-        "fleet",
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-20-sg6mmm",
-      "headline": "‘Committed to building industries of tomorrow’: Toyo Engineering India marks 50 years, eyes growth in clean energy",
-      "summary": "Toyo Engineering India marked 50 years in the country, highlighting projects across energy, petrochemicals, fertilisers and manufacturing.&nbsp;",
-      "date": "2026-12-10T05:36:30.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/committed-to-building-industries-of-tomorrow-toyo-engineering-india-marks-50-years-eyes-growth-in-clean-energy-11796880165732.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-21-1a9cpgn",
-      "headline": "History of global airline failures, why failed, status of new entrants",
-      "summary": "SpiceJet is the latest addition to the list of Indian carriers that are facing turbulent financial conditions. Its market share has slipped to around 1 per cent, reports say, over the past five months",
-      "date": "2026-12-10T05:21:40.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/history-of-global-airline-failures-why-failed-status-of-new-entrants-126121000269_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-22-70o841",
-      "headline": "BSE suspends trading in SpiceJet stock",
-      "summary": "According to BSE website, SpiceJet’s shares have been suspended due to ‘penal reasons’",
-      "date": "2026-12-10T05:19:18.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/bse-suspends-trading-in-spicejet-stock/article71798349.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-23-k3vpdv",
-      "headline": "BSE suspends trading in shares of cash-strapped SpiceJet",
-      "summary": "According to BSE website, SpiceJet’s shares have been suspended due to ‘penal reasons’",
-      "date": "2026-12-10T04:49:46.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/bse-suspends-trading-in-shares-of-cash-strapped-spicejet/article71798349.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-24-1cxgw02",
-      "headline": "IATA sets up meeting with aviation ministry to resolve Mumbai airport's airline slot squeeze",
-      "summary": "Representatives from 12 affected airlines and IATA are scheduled to meet with ministry officials on 21 December in an effort to prevent the matter from escalating into a diplomatic tussle.",
-      "date": "2026-12-10T04:47:33.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/iata-meeting-aviation-ministry-resolve-mumbai-airport-airline-slot-squeeze-11796872905993.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-25-1goyosf",
-      "headline": "SpiceJet shares suspended from trading on BSE for non-compliance",
-      "summary": "BSE website showed that trading in SpiceJet shares was suspended due to penal reasons.",
-      "date": "2026-12-10T04:33:22.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/spicejet-shares-suspended-from-trading-on-bse-for-non-compliance-126121000196_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-26-n10bld",
-      "headline": "Tata Sons to tell RBI it will list within 6 months of shareholder approval",
-      "summary": "The proposed listing remains contingent on shareholder approval, with Tata Trusts, which holds a 66 per cent stake, continuing to oppose the move",
-      "date": "2026-12-10T03:45:27.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/tata-sons-to-tell-rbi-it-will-list-within-6-months-of-shareholder-approval-126120900974_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-27-vmlgen",
-      "headline": "'We need to create Indian certifiers': Sanjeev Sanyal on India's next phase of economic reforms",
-      "summary": "In an interview, the Prime Minister's economic panel member says that journalists, economists and academics must explain the distinction between necessary welfare spending and wasteful freebies, and backs the RBI's 50-basis-point rate hike to contain inflatio…",
-      "date": "2026-12-10T03:08:30.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/we-need-to-create-indian-certifiers-sanjeev-sanyal-on-india-s-next-phase-of-economic-reforms-14100260.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-28-1cu34k0",
-      "headline": "Why Australia's corporate giants make highly attractive targets for hackers",
-      "summary": "Two cyberattacks on the supermarket chain have disrupted online shopping for three days during the Christmas rush, highlighting vulnerabilities in Australia's concentrated corporate sectors",
-      "date": "2026-12-10T02:54:28.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/world-news/why-australia-s-corporate-giants-make-highly-attractive-targets-for-hackers-126121000099_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-29-16asijd",
-      "headline": "FBI Director Kash Patel visits Russia unannounced, purpose remains unclear",
-      "summary": "FBI Director Kash Patel made an unannounced visit to Russia in recent days, multiple people familiar with the matter said Wednesday, though it was not immediately clear what the nature of the visit was or with whom he met while he was there. The visit to Russ…",
-      "date": "2026-12-10T02:42:47.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/world-news/fbi-director-kash-patel-visits-russia-unannounced-purpose-remains-unclear-126121000017_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-30-99twhs",
-      "headline": "Tata Sons to tell RBI it will list within six months of shareholder approval, sources say",
-      "summary": "Tata Trusts’ opposition and ongoing legal challenges loom over timing, as the group hires a CFO-led team and engages banks to prepare a potential listing plan",
-      "date": "2026-12-09T15:59:14.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/tata-sons-to-tell-rbi-it-will-list-within-six-months-of-shareholder-approval-sources-say/article71796602.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-31-1qvdsql",
-      "headline": "India to require 3,480 new aircraft by 2045 forecasts Airbus",
-      "summary": "Airbus forecasts India to need 3,480 new aircraft by 2045, with 1,200 deliveries expected in a decade and rising aviation demand.",
-      "date": "2026-12-09T14:27:28.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/india-to-require-3480-new-aircraft-by-2045-forecasts-airbus/article71796121.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-32-11pvl9q",
-      "headline": "System failures delay or cancel more than 100 domestic flights across Japan",
-      "summary": "System failures caused over 100 domestic flight cancellations or delays at airports across Japan on Wednesday, officials said, affecting thousands of passengers. According to Tokyo's Haneda Airport, malfunctions in the reservation system and other services at…",
-      "date": "2026-12-09T14:19:57.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/world-news/system-failures-delay-or-cancel-more-than-100-domestic-flights-across-japan-126120901018_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-33-1mt0jfm",
-      "headline": "Tour operators seek framework for time-bound air ticket refunds",
-      "summary": "IATO has made the demand in a representation to the Civil Aviation Ministry on Wednesday after SpiceJet voluntarily paused it’s operations for five days",
-      "date": "2026-12-09T14:03:09.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/tour-operators-seek-framework-for-time-bound-air-ticket-refunds/article71795559.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "faa-0-fj1xr1",
-      "headline": "Trump's Transportation Department Strengthens Runway Safety at Boston Logan with New EMAS Technology Ahead of Busy Holiday Travel Season",
-      "summary": "Trump's Transportation Department Strengthens Runway Safety at Boston Logan with New EMAS Technology Ahead of Busy Holiday Travel Season jennifer_rossi Wed, 12/09/2026 - 07:50 WASHINGTON, D.C. — U.S. Department of Transportation’s Federal Aviation Administration (FAA) announced the completion of a new Engineered Materials Arresting System (EMAS)…",
-      "date": "2026-12-09T12:50:58.000Z",
-      "source": "FAA",
-      "sourceUrl": "https://www.faa.gov/newsroom/trumps-transportation-department-strengthens-runway-safety-boston-logan-new-emas",
-      "scopeHint": "world",
-      "scopes": [
-        "world"
-      ],
-      "topics": [
-        "safety",
-        "fleet",
-        "regulation"
       ]
     }
   ]
