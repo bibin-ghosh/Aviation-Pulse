@@ -1,9 +1,426 @@
 {
-  "refreshedAt": "2026-12-17T08:31:06.058Z",
+  "refreshedAt": "2026-12-18T08:23:36.634Z",
   "edition": "github-scheduled-source-check",
   "items": [
     {
-      "id": "newsapi-india-0-0-10ou43b",
+      "id": "faa-0-w4y8xg",
+      "headline": "Trump’s Transportation Secretary Sean P. Duffy Praises ROTOR Act Passage to Make America’s Skies Safer",
+      "summary": "Trump’s Transportation Secretary Sean P. Duffy Praises ROTOR Act Passage to Make America’s Skies Safer brianne_dorsey Thu, 12/17/2026 - 10:13 WASHINGTON, D.C. – U.S. Transportation Secretary Sean P. Duffy today applauded the passage of the Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act, which will strengthen aviation safety…",
+      "date": "2026-12-17T15:13:43.000Z",
+      "source": "FAA",
+      "sourceUrl": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-praises-rotor-act-passage-make-americas-skies",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "safety",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-0-1341nho",
+      "headline": "TVS ILP to develop Uttarakhand’s first Grade A industrial and logistics park in Haridwar",
+      "summary": "This marks the company’s foray in to North India with planned 6 lakh sq. ft. development in Haridwar to cater to the region’s growing industrial and warehousing demand",
+      "date": "2026-12-17T07:31:53.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/tvs-ilp-to-develop-uttarakhands-first-grade-a-industrial-and-logistics-park-in-haridwar/article71826132.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-oj0ef8",
+      "headline": "A $2 billion trail of unfulfilled deals. Now, a €3 billion SpiceJet promise",
+      "summary": "The man promising €3 billion to SpiceJet has a history of deals that went nowhere",
+      "date": "2026-12-17T07:11:31.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-investor-laxmi-prasad-palaypu-3-billion-euro-takeover-plan-11797441211268.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-2s2wum",
+      "headline": "SpiceJet makes another regulatory lapse, skips mandatory November traffic filing",
+      "summary": "The cash-strapped airline failed to submit its air traffic return to the Directorate General of Civil Aviation, adding to its financial and operational troubles",
+      "date": "2026-12-17T06:02:46.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-dgca-november-air-traffic-data-filing-missing-11797484128820.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation",
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-3-yubbhz",
+      "headline": "Nifty Prediction Today – December 17, 2026: Nifty futures: Key support under test",
+      "summary": "Nifty futures face renewed support tests near 25,600 with bearish bias but potential rebound if holding above key levels.",
+      "date": "2026-12-17T05:37:27.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/portfolio/technical-analysis/nifty-prediction-today-december-17-2026-nifty-futures-key-support-under-test/article71825781.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-4-nimh02",
+      "headline": "It is the right time to come back to India : Philippine Airlines President Richard Nuttall",
+      "summary": "Philippine Airlines resumes India flights after 13 years, boosted by visa-free entry, tapping India-Philippines travel growth and new routes.",
+      "date": "2026-12-17T05:35:37.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/it-is-the-right-time-to-come-back-to-india-philippine-airlines-president-richard-nuttall/article71825759.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-19r9968",
+      "headline": "Dense fog, cold wave sweep Delhi-NCR as winter intensifies in north India",
+      "summary": "Delhi Weather Forecast: Dense fog disrupted visibility in Delhi-NCR as temperatures remained low, with the IMD warning of cold wave conditions and fog across North India",
+      "date": "2026-12-17T03:44:07.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/dense-fog-cold-wave-sweep-delhi-ncr-as-winter-intensifies-in-north-india-126121700157_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-xino7b",
+      "headline": "Flight cancelled? Know your rights on refunds, compensation and insurance",
+      "summary": "IndiGo’s flight cancellations following a Microsoft Azure outage on Sunday may not be covered by travel insurance, but passengers can seek refunds, alternative flights and, in some cases, compensation under DGCA rules.",
+      "date": "2026-12-17T01:31:09.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/money/personal-finance/flight-cancellations-travel-insurance-claims-indigo-11797400075460.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "easa-0-zgjk25",
+      "headline": "New vacancy published: Production Organisation Expert",
+      "summary": "The following new vacancy notice have been published on our Careers portal: Title: Production Organisation ExpertClosing Date: 28/01/2027 at 23:59 CET Visit our&nbsp;Careers portal&nbsp;to&nbsp;view all job openings, learn about&nbsp;our benefits&nbsp;and more.",
+      "date": "2026-12-16T22:00:00.000Z",
+      "source": "EASA",
+      "sourceUrl": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-production-organisation-expert",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "easa-1-tnjk3z",
+      "headline": "New vacancy published: IT Officer - Artificial Intelligence",
+      "summary": "The following new vacancy notice have been published on our Careers portal: Title: IT Officer - Artificial IntelligenceClosing Date: 28/01/2027 at 23:59 CET Visit our&nbsp;Careers portal&nbsp;to&nbsp;view all job openings, learn about&nbsp;our benefits&nbsp;and more.",
+      "date": "2026-12-16T22:00:00.000Z",
+      "source": "EASA",
+      "sourceUrl": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "easa-2-cgusn0",
+      "headline": "New vacancy published: API &amp; Integration Expert",
+      "summary": "The following new vacancy notice have been published on our Careers portal: Title:&nbsp;API & Integration ExpertClosing Date: 26/01/2027 at 23:59 CET Visit our&nbsp;Careers portal&nbsp;to&nbsp;view all job openings, learn about&nbsp;our benefits&nbsp;and more.",
+      "date": "2026-12-16T22:00:00.000Z",
+      "source": "EASA",
+      "sourceUrl": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-api-integration-expert",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "easa-3-erxbre",
+      "headline": "New vacancy published: Data Governance Officer",
+      "summary": "The following new vacancy notice have been published on our Careers portal: Title:&nbsp;Data Governance OfficerClosing Date: 26/01/2027 at 23:59 CET",
+      "date": "2026-12-16T22:00:00.000Z",
+      "source": "EASA",
+      "sourceUrl": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-data-governance-officer",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-18a7hbi",
+      "headline": "AISATS targets at least 10% savings on projected FY27 costs, says CFO",
+      "summary": "AISATS aims to save at least 10 per cent of its projected FY27 costs through better equipment and manpower utilisation, tighter procurement controls and technology adoption",
+      "date": "2026-12-16T18:25:21.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/aisats-targets-at-least-10-savings-on-projected-fy27-costs-says-cfo-126121601715_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-1tyw8v9",
+      "headline": "Noida Expressway real estate boom: Property prices jump as office space expansion and infra drive housing demand",
+      "summary": "The combination of commercial development, residential appreciation and rental growth has strengthened the Noida–Greater Noida Expressway’s position as an important real estate corridor.",
+      "date": "2026-12-16T17:44:04.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/industry/infrastructure/noida-expressway-real-estate-boom-property-prices-jump-as-office-space-expansion-and-infra-drive-housing-demand-11797441993193.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-9-16zwqno",
+      "headline": "Editorial. Cloud control",
+      "summary": "Giants like Microsoft could should account for ‘cloudbursts’",
+      "date": "2026-12-16T16:08:55.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/opinion/editorial/systems-failure/article71821964.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-world-2-0-12ya1el",
+      "headline": "Russia and Ukraine conduct their biggest prisoner swap as US envoys watch",
+      "summary": "Russia and Ukraine have exchanged 502 prisoners each in a deal overseen by U.S. envoys. This brings the total released in two days to over 2,000. Russia’s ambassador to Belarus says another exchange of 700 soldiers is planned before the…",
+      "date": "2026-12-16T15:36:00.000Z",
+      "source": "Associated Press",
+      "sourceUrl": "https://apnews.com/article/russia-ukraine-war-prisoner-exchange-belarus-34d78ab93323acf8ffc1656803792968",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-1whcvl1",
+      "headline": "Green SM cab vandalised near Bengaluru airport; driver assaulted, uniform set on fire",
+      "summary": "Local cab drivers allegedly pelt stones at Vietnam-based company's electric cab, smash its windows and threaten the driver amid opposition to the new service.",
+      "date": "2026-12-16T14:59:49.000Z",
+      "source": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/green-sm-cab-vandalised-near-bengaluru-airport-driver-assaulted-uniform-set-on-fire-14105558.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-11-1oxpa8o",
+      "headline": "SpiceJet revival: Laxmi Prasad's Cow Group to submit €3 billion turnaround plan on December 18",
+      "summary": "Laxmi Prasad's Cow Group will submit an Expression of Interest for SpiceJet on December 18, outlining a proposed €3 billion revival plan.",
+      "date": "2026-12-16T14:08:14.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-revival-laxmi-prasads-cow-group-to-submit-3-billion-turnaround-plan-on-december-18-11797428139160.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-114yqvq",
+      "headline": "India-EU FTA: When will the trade deal take effect and when can businesses benefit?",
+      "summary": "India and the EU are scheduled to sign their FTA on December 16, but the agreement must clear approval procedures before taking effect",
+      "date": "2026-12-16T14:05:30.000Z",
+      "source": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/india-eu-fta-when-will-the-trade-deal-take-effect-and-when-can-businesses-benefit-14105460.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-13-kcmss6",
+      "headline": "Govt allocates SpiceJet’s overseas traffic rights to rivals",
+      "summary": "Govt temporarily reallocates SpiceJet's Dubai, Sharjah, and Thailand rights to Air India, Akasa Air, and IndiGo amid SpiceJet losses and slot uncertainties.",
+      "date": "2026-12-16T13:54:58.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/govt-allocates-spicejets-overseas-traffic-rights-to-rivals/article71823039.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-14-x01nfg",
+      "headline": "SpiceJet says Maran breached 2015 deal, disputes obligation to issue shares",
+      "summary": "The airline says it is not obligated to issue cumulative redeemable preference shares until Kalanithi Maran and Kal Airways pay the remaining ₹100 crore promised under a 2015 agreement.",
+      "date": "2026-12-16T13:21:43.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-kalanithi-maran-dispute-kal-airways-spicejet-financial-crisis-11797409420101.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-15-f3embi",
+      "headline": "How India Ubered in 2026: Delhi NCR tops bookings, Mumbai leads at night",
+      "summary": "From a 1,445-km intercity journey to daily ride streaks, Uber's 2026 report reveals how Indians travelled, when they booked rides and which cities led the way",
+      "date": "2026-12-16T12:45:50.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/news/how-india-ubered-in-2026-delhi-ncr-tops-bookings-mumbai-leads-at-night-126121601091_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-16-e0gutk",
+      "headline": "Why growth in India's aviation has failed to make airlines profitable",
+      "summary": "Airline failures in India: Eleven airlines have exited in a decade, while major carriers continue to face financial and operational pressures. Why is India's aviation growth failing to translate into profitability?",
+      "date": "2026-12-16T12:19:05.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/why-growth-in-india-s-aviation-has-failed-to-make-airlines-profitable-126121601026_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-17-kft44y",
+      "headline": "VyomIC raises $11.5 mn to develop GPS-jamming-resistant satellite network",
+      "summary": "The Rainmatter-led round will fund satellite development as the Indian startup plans its first launch in 2027 and a 250-satellite constellation by 2033",
+      "date": "2026-12-16T10:31:06.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/start-ups/vyomic-raises-11-5-million-satellite-navigation-gps-jamming-126121600803_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-18-g9wghw",
+      "headline": "Microsoft outage and Indigo disruption: The responsibility for business resilience begins in the boardroom",
+      "summary": "The Microsoft-IndiGo disruption should serve as a reminder why business continuity must become a boardroom priority",
+      "date": "2026-12-16T09:33:44.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/opinion/microsoft-outage-and-indigo-disruption-the-responsibility-for-business-resilience-begins-in-the-boardroom/article71818771.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-19-1hsa1uy",
+      "headline": "AI is lowering barriers of entry for cybercriminals—the world must do something before it's too late",
+      "summary": "Bad actors are using accessible artificial intelligence tools to exploit cyber weaknesses that are easy to detect. Waiting to act until after a major crisis could have far-reaching consequences among an increasingly AI-wary public that’s still questioning how…",
+      "date": "2026-12-16T09:30:51.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/opinion/online-views/ai-is-lowering-barriers-of-entry-for-cybercriminals-the-world-must-do-something-before-its-too-late-11797326105358.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-20-10ou43b",
       "headline": "Data Patterns surges 7% in weak market; what's driving defence stock?",
       "summary": "Data Patterns in focus: In the past two months, the stock price of the aerospace & defence company zoomed 38%.",
       "date": "2026-12-16T05:20:15.000Z",
@@ -19,7 +436,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-bvs7gv",
+      "id": "newsapi-india-0-21-bvs7gv",
       "headline": "The 2027 decade: a new focus on urban and next-generation infrastructure",
       "summary": "India’s next infrastructure decade should invest in urban development, smarter systems and efficient asset management.",
       "date": "2026-12-16T04:00:46.000Z",
@@ -35,7 +452,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-2-1qalcy",
+      "id": "newsapi-india-0-22-1qalcy",
       "headline": "Stocks to Watch: Lemon Tree, Groww, Nykaa, Select Energy, Deep Ind",
       "summary": "Buzzing stocks: Lemon Tree, Groww, Nykaa, Select Energy, Deep Ind, Grasim, Juniper Hotels, Skipper, Camlin Fine Chef",
       "date": "2026-12-16T02:01:14.000Z",
@@ -51,7 +468,7 @@
       ]
     },
     {
-      "id": "easa-0-n3yw7z",
+      "id": "easa-4-n3yw7z",
       "headline": "Stakeholder Survey on Higher Airspace Operations (HAO): Safety, Sustainability and Cybersecurity",
       "summary": "Airbus Protect is conducting a stakeholder survey on behalf of the European Union Aviation Safety Agency (EASA) as part of the EASA Higher Airspace Operations (HAO) project. The survey is taking place within the framework of a study on the safety, sustainability, and cybersecurity implications of Higher Airspace Operations (HAO). The survey is hosted by…",
       "date": "2026-12-15T22:00:00.000Z",
@@ -68,7 +485,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-1t8gb4l",
+      "id": "newsapi-india-0-23-1t8gb4l",
       "headline": "When systems fail, leadership is put to the test",
       "summary": "The Microsoft-IndiGo disruption should serve as a reminder why business continuity must become a boardroom priority",
       "date": "2026-12-15T16:01:59.000Z",
@@ -84,7 +501,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-4-juom8g",
+      "id": "newsapi-india-0-24-juom8g",
       "headline": "Top Business & Market Headlines Today — BL Morning Report, December 16, 2026",
       "summary": "BL Morning Report December 16, 2026: Get today’s top business news, market headlines about the Stock Market, Sensex & Nifty trends, key market insights, economic highlights, and the latest updates from India and global markets.",
       "date": "2026-12-15T15:52:09.000Z",
@@ -100,7 +517,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-5-557aqz",
+      "id": "newsapi-india-0-25-557aqz",
       "headline": "Bengaluru airport’s Rs 6,000-crore Terminal 2 Phase II to add 96 check-in counters, 20 boarding gates",
       "summary": "The 2.71-lakh-sq-metre expansion will increase Terminal 2's annual passenger-handling capacity from 25 million to 45 million, with additional immigration and security lanes, advanced baggage systems and expanded aircraft parking facilities.",
       "date": "2026-12-15T15:46:21.000Z",
@@ -118,7 +535,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-6-knwty",
+      "id": "newsapi-india-0-26-knwty",
       "headline": "AI-171 crash report must be filed in sealed cover: SC",
       "summary": "Solicitor General Tushar Mehta, appearing for the Centre and the Directorate General of Civil Aviation (DGCA), said the preparation of the report was in its final stage, and involved international participation",
       "date": "2026-12-15T15:22:09.000Z",
@@ -134,7 +551,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-7-4g3kj0",
+      "id": "newsapi-india-0-27-4g3kj0",
       "headline": "Letters to Editor",
       "summary": "Letters to Editor",
       "date": "2026-12-15T15:05:55.000Z",
@@ -150,7 +567,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-8-1d7wosr",
+      "id": "newsapi-india-0-28-1d7wosr",
       "headline": "ATR eyes deeper India presence, sees demand for 300 turboprop aircraft; could set up an assembly line in future",
       "summary": "Such an investment could support more than 1,300 jobs, contribute approximately $1 billion to India’s GDP and enable regional air services to connect more than 35 million additional passengers annually",
       "date": "2026-12-15T15:04:44.000Z",
@@ -163,434 +580,6 @@
       ],
       "topics": [
         "fleet",
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-9-omjrjp",
-      "headline": "Opposition questions India-US trade deal, seeks clarity on farm concessions",
-      "summary": "The Opposition sought clarity on agricultural and digital concessions under the India-US trade deal, while Sangh Parivar affiliates urged vigilance in protecting farmers' interests",
-      "date": "2026-12-15T15:04:26.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/opposition-questions-india-us-trade-deal-seeks-clarity-on-farm-concessions-126121501405_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-10-138i6qr",
-      "headline": "SC directs Centre to submit Air India crash probe report in sealed cover",
-      "summary": "The Supreme Court said it would examine the findings before deciding whether to make the report public, while the Centre said the investigation was in its final stages",
-      "date": "2026-12-15T14:57:46.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/sc-directs-centre-to-submit-air-india-crash-probe-report-in-sealed-cover-126121501393_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "safety"
-      ]
-    },
-    {
-      "id": "faa-0-ndetfo",
-      "headline": "Trump’s Transportation Secretary Sean P. Duffy Delivers Over $100 Million to Upgrade Safety & Efficiency Infrastructure at America’s Airports",
-      "summary": "Trump’s Transportation Secretary Sean P. Duffy Delivers Over $100 Million to Upgrade Safety & Efficiency Infrastructure at America’s Airports jennifer_rossi Tue, 12/15/2026 - 09:26 WASHINGTON, D.C. — U.S. Transportation Secretary Sean P. Duffy today announced an investment of more than $100 million to upgrade airport infrastructure across the country.…",
-      "date": "2026-12-15T14:26:21.000Z",
-      "source": "FAA",
-      "sourceUrl": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-delivers-over-100-million-upgrade-safety",
-      "scopeHint": "world",
-      "scopes": [
-        "world"
-      ],
-      "topics": [
-        "safety",
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-11-1usg7ot",
-      "headline": "Carrier targets $1 billion India revenue by 2030, bets on data centre boom",
-      "summary": "Carrier expects to achieve its India revenue target ahead of schedule, driven by rising demand from data centres, commercial real estate and investments in local manufacturing",
-      "date": "2026-12-15T14:01:51.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/carrier-targets-1-billion-india-revenue-by-2030-bets-on-data-centre-boom-126121501285_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-12-f05mz6",
-      "headline": "SpiceJet extends suspension of scheduled flights until December 31",
-      "summary": "The cash-strapped airline has pushed back its planned return to scheduled services by another two weeks as it continues to grapple with financial and regulatory hurdles",
-      "date": "2026-12-15T13:47:35.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/spicejet-extends-suspension-of-scheduled-flights-until-december-31-126121501259_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-13-y4pmi9",
-      "headline": "Uttar Pradesh earmarks 20K acres for industrial development in Bundelkhand",
-      "summary": "The Bundelkhand Industrial Development Authority Master Plan 2045 aims to create a world-class industrial, manufacturing, and logistics ecosystem in Bundelkhand",
-      "date": "2026-12-15T13:44:19.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/economy/uttar-pradesh/uttar-pradesh-earmarks-20k-acres-for-industrial-development-in-bundelkhand-126121501247_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-14-12glpy3",
-      "headline": "Bengaluru airport’s Western Crossfield Taxiway to be ready by August 2027: BIAL CEO",
-      "summary": "BIAL is expanding Terminal 2 to increase its annual passenger-handling capacity from 25 million to 45 million, while aiming to complete the three-year project ahead of schedule.",
-      "date": "2026-12-15T13:31:27.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/bengaluru-airport-s-western-crossfield-taxiway-to-be-ready-by-august-2027-bial-ceo-14104620.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-15-bv9npd",
-      "headline": "Securities Appellate Tribunal rejects SpiceJet’s plea to lift stock trading suspension",
-      "summary": "Securities Appellate Tribunal rejects SpiceJet’s stay, halting trading suspension as airline extends cancellations and pursues a ₹5,500 crore capital plan.",
-      "date": "2026-12-15T13:01:31.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/securities-appellate-tribunal-rejects-spicejets-plea-to-lift-stock-trading-suspension/article71818194.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-16-18pq3qw",
-      "headline": "Bengaluru airport to add 20 million passenger capacity with Terminal 2 expansion; new runway systems to cut taxiing time by 50%",
-      "summary": "Union Civil Aviation Minister K Ram Mohan Naidu said new runway procedures expected to save 63,000 kg of aviation fuel daily and reduce airline costs by Rs 74 lakh",
-      "date": "2026-12-15T11:53:44.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/bengaluru-airport-to-add-20-million-passenger-capacity-with-terminal-2-expansion-new-runway-systems-to-cut-taxiing-time-by-50-14104565.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-17-18xwdic",
-      "headline": "Pune gets over 104 acres of defence land worth ₹752 crore since 2021: How Metro, airport and river projects benefit",
-      "summary": "More than 104 acres of defence land worth around ₹752 crore have been made available for infrastructure projects in Pune and Pimpri Chinchwad since 2021. The land is helping projects such as Pune Metro, airport facilities and Mula-Mutha river rejuvenation.",
-      "date": "2026-12-15T11:37:15.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/pune-gets-over-104-acres-of-defence-land-worth-rs-752-crore-since-2021-how-metro-airport-and-river-projects-benefit-11797333092625.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-18-1qn6755",
-      "headline": "Bengaluru to become India's next aviation hub under hub-and-spoke model: Civil Aviation Minister K Ram Mohan Naidu",
-      "summary": "Union Civil Aviation Minister K Ram Mohan Naidu said on December 15 that the Centre plans to develop Bengaluru as a major aviation hub under a hub-and-spoke model, connecting smaller airports across South India to international destinations.",
-      "date": "2026-12-15T11:20:57.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/bengaluru-to-become-india-s-next-aviation-hub-under-hub-and-spoke-model-civil-aviation-minister-k-ram-mohan-naidu-14104544.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-19-kmv8xw",
-      "headline": "Beyond a single cloud: Why businesses need to rethink provider dependence",
-      "summary": "Cloud outage: The Microsoft Azure outage has exposed the risks of relying on a single cloud provider, putting the focus on multi-cloud strategies, disaster recovery and business continuity",
-      "date": "2026-12-15T10:28:28.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/technology/tech-news/beyond-a-single-cloud-why-businesses-need-to-rethink-provider-dependence-126121500815_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-20-tg0bd8",
-      "headline": "From used cooking oil to cleaner skies: M11 Energy Transition charts green growth path",
-      "summary": "M11 Energy Transition Pvt Ltd — a company that aggregates used cooking oil (UCO) and manufactures biodiesel and glycerine at its manufacturing facility at Padubidri in Udupi district — wants to focus on contributing to India’s energy security through clean an…",
-      "date": "2026-12-15T10:12:14.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/agri-business/from-used-cooking-oil-to-cleaner-skies-m11-energy-transition-charts-green-growth-path/article71816995.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-world-0-0-10klarf",
-      "headline": "Pharma, jewelry exporters seen gaining from India, US trade deal",
-      "summary": "The interim deal also includes India’s commitment to purchase $500 billion of US energy products, aircraft and aircraft parts, technology products and coal over the next five years",
-      "date": "2026-12-15T09:52:58.000Z",
-      "source": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-15/pharma-jewelry-exporters-seen-gaining-from-india-us-trade-deal",
-      "scopeHint": "world",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-21-oi3d8",
-      "headline": "Crisis-hit SpiceJet extends flight cancellations till December 31",
-      "summary": "Crisis-hit SpiceJet has extended cancellation of scheduled flights till December 31, sources said on Tuesday. The budget carrier, which has been struggling to raise funds to continue with operations, had initially cancelled the scheduled services from Decembe…",
-      "date": "2026-12-15T09:34:22.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/crisis-hit-spicejet-extends-flight-cancellations-till-december-31-126121500673_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-22-8zbx3v",
-      "headline": "SpiceJet extends scheduled flight cancellations till December 31 amid financial crisis",
-      "summary": "Crisis-hit SpiceJet has extended scheduled flight cancellations till December 31 as funding woes persist and its shares remain suspended from trading.",
-      "date": "2026-12-15T09:20:31.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/spicejet-extends-scheduled-flight-cancellations-till-december-31-amid-financial-crisis/article71817398.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-23-8949w7",
-      "headline": "Bengaluru Airport begins Phase 2 of Terminal 2 expansion to boost capacity to 4.5 crore",
-      "summary": "Bengaluru's Kempegowda International Airport expands Terminal 2 to 4.5 crore capacity, boosting international connectivity and regional growth.",
-      "date": "2026-12-15T09:08:59.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/bengaluru-airport-begins-phase-2-of-terminal-2-expansion-to-boost-capacity-to-45-crore/article71817323.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-24-1bnc7gl",
-      "headline": "Goa to roll out QR-based taxi fare verification system to curb overcharging",
-      "summary": "Tourists have often reported being quoted ₹900-1,600 for trips of just three to five kilometres, while return-trip charges for one-way journeys and the lack of metered services have remained key concerns",
-      "date": "2026-12-15T08:26:43.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/goa-to-roll-out-qr-based-taxi-fare-verification-system-to-curb-overcharging/article71797130.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-1-stibvr",
-      "headline": "Supreme Court seeks confidential submission of Air India crash probe report",
-      "summary": "The government told the court that the investigation into the June 2025 Ahmedabad crash, which killed 260 people, was in its final stages; the court will decide later whether to make the report public",
-      "date": "2026-12-15T08:05:46.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/supreme-court-seeks-confidential-submission-of-air-india-crash-probe-report-126121500561_1.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "safety"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-25-1cioanz",
-      "headline": "SpiceJet loses SAT battle to restore share trading, deepening fundraising challenge",
-      "summary": "SpiceJet had described the suspension as a “death knell,” saying it would scare away potential investors.",
-      "date": "2026-12-15T06:50:10.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/spicejet-sat-rejects-appeal-bse-trading-suspension-fundraising-11797315631622.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-26-1w8zr32",
-      "headline": "SpiceJet suffers setback as SAT rejects appeal against share trading suspension",
-      "summary": "SAT dismisses SpiceJet’s appeal against share trading suspension, putting its planned ₹5,500-crore fundraise at risk amid mounting financial and operational challenges.",
-      "date": "2026-12-15T06:35:54.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/stock-markets/spicejet-suffers-setback-as-sat-rejects-appeal-against-share-trading-suspension/article71816849.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-27-14hzumo",
-      "headline": "SAT dismisses SpiceJet appeal against BSE's suspension of share trading",
-      "summary": "The tribunal rejected the cash-strapped airline's challenge to BSE's trading suspension over regulatory non-compliance, including delayed financial results and pending penalty payments",
-      "date": "2026-12-15T06:26:08.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/sat-dismisses-spicejet-appeal-against-bse-s-suspension-of-share-trading-126121500433_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-28-iisqtr",
-      "headline": "India-US trade deal: GTRI flags concerns over tariffs, import commitments",
-      "summary": "GTRI has questioned whether the proposed 17 per cent US tariff offers India a significant competitive advantage, while flagging concerns over import commitments and regulatory independence",
-      "date": "2026-12-15T05:09:54.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/india-us-trade-deal-gtri-flags-concerns-over-tariffs-import-commitments-126121500288_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-29-1ah7nw5",
-      "headline": "Sensex, Nifty rise as India-US trade deal lifts investor sentiment",
-      "summary": "Investors weighed export-sector opportunities, crude oil prices, institutional flows and global cues as the domestic market began the session on a positive note",
-      "date": "2026-12-15T04:07:18.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/sensex-nifty-rise-as-india-us-trade-deal-lifts-investor-sentiment/article71816516.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-30-1811v7i",
-      "headline": "Adan’s airline ambitions, SpiceJet’s survival battle: Indian aviation braces for a turbulent 2027",
-      "summary": "Adani is exploring an entry into India’s airline business as SpiceJet battles mounting financial and operational troubles, raising the prospect of a risky shortcut into a fiercely competitive sector.",
-      "date": "2026-12-15T03:00:37.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/indian-aviation-adani-spicejet-airline-business-2027-11796923331545.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-31-ka5vh1",
-      "headline": "IndiGo targets global skies in 2027 while Air India seeks a turnaround",
-      "summary": "IndiGo is betting on international expansion and premium cabins to sustain growth. Air India must restore operational reliability, cut costs and rebuild its finances.",
-      "date": "2026-12-15T02:30:16.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/indigo-global-expansion-air-india-turnaround-2027-indian-airlines-11796573953147.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
         "business",
         "operations"
       ]
