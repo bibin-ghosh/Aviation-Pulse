@@ -1,14 +1,48 @@
 {
-  "refreshedAt": "2026-12-24T08:56:28.086Z",
+  "refreshedAt": "2026-12-25T09:06:09.745Z",
   "edition": "github-scheduled-source-check",
   "items": [
     {
-      "id": "newsapi-india-0-0-r324a7",
-      "headline": "Air India Express, IndiGo to resume Saudi Arabia flights from January",
-      "summary": "Air India Express and IndiGo will resume phased flights to Dammam and Riyadh in January as Indian travelers return to Saudi Arabia.",
-      "date": "2026-12-23T07:50:08.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-express-indigo-to-resume-saudiarabia-flights-from-january/article71848072.ece",
+      "id": "newsapi-india-0-0-wnzbw9",
+      "headline": "Air India has moved past operational impact of crash, looks to accelerate turnaround: Chandrasekaran",
+      "summary": "Air India plans to more than double international flights from Mumbai from April, as it adds aircraft and rebalances its hubs to expand global connectivity and accelerate its transformation.",
+      "date": "2026-12-24T08:53:42.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/air-india-has-moved-past-operational-impact-of-crash-looks-to-accelerate-turnaround-chandrasekaran-11798099693514.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-1ir189v",
+      "headline": "Chinakuri mine tragedy: All 10 accused arrested as rescue efforts continue",
+      "summary": "With the arrest of two senior officials of the company operating the Chinakuri coal mine, all 10 accused are now in custody, even as around 20 workers remain feared trapped underground",
+      "date": "2026-12-24T08:45:13.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/west-bengal-chinakuri-coal-mine-explosion-all-10-accused-arrested-rescue-operations-126122400523_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-h52nk3",
+      "headline": "Air India to double international flights from Mumbai from April 2027",
+      "summary": "Air India International Flights: Air India will increase its long-haul international flights from Mumbai from seven to 16 and short-haul services from 14 to 27 from April 2027, Tata Sons Chairman N Chandrasekaran said",
+      "date": "2026-12-24T07:50:46.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/air-india-double-international-flights-mumbai-april-2027-chandrasekaran-126122400456_1.html",
       "scopeHint": "india",
       "scopes": [
         "world",
@@ -20,28 +54,136 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-1wi8kno",
-      "headline": "Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline",
-      "summary": "Akasa Air new jet order: Akasa Air is in talks to buy more than 200 Boeing Co. 737 Max jets, according to a Bloomberg report. Meanwhile, Akasa Air is also planning to launch its IPO in the next 2 to 4 years.",
-      "date": "2026-12-23T07:44:38.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
+      "id": "newsapi-india-0-3-1qiri9w",
+      "headline": "Grounded SpiceJet faces loss of all six of its Boeing jets within weeks",
+      "summary": "The DGCA is likely to approve deregistration requests from 6 Irish lessors, leaving the airline with just 2 operational Bombardier Q400 aircraft as flight cancellations continue through December 31",
+      "date": "2026-12-24T07:36:03.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/grounded-spicejet-faces-loss-of-all-six-of-its-boeing-jets-within-weeks-126122400434_1.html",
       "scopeHint": "india",
       "scopes": [
         "world",
         "india"
       ],
       "topics": [
-        "fleet"
+        "fleet",
+        "regulation",
+        "operations"
       ]
     },
     {
-      "id": "newsapi-india-0-2-k5hho",
-      "headline": "Govt collects ₹1.24 trillion in petroleum excise duty in April-October",
-      "summary": "India's average crude oil price rose over 41 per cent to $100.38 a barrel in FY27, even as the Centre slashed excise duty on petrol and diesel to cushion consumers",
-      "date": "2026-12-23T07:02:41.000Z",
+      "id": "newsapi-india-0-4-od3oe0",
+      "headline": "Indian shot dead by Singapore police after two-hour bus chase, 21 injured",
+      "summary": "A 40-year-old Indian national was shot dead by police following a two-hour chase in Singapore during which the private bus he was driving rammed into multiple vehicles, injuring 21 people. The incident occurred on Wednesday when police received a call for ass…",
+      "date": "2026-12-24T07:18:13.000Z",
       "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/economy/news/govt-collects-1-24-trillion-in-petroleum-excise-duty-in-april-october-126122300423_1.html",
+      "sourceUrl": "https://www.business-standard.com/world-news/indian-shot-dead-by-singapore-police-after-two-hour-bus-chase-21-injured-126122400304_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "safety"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-qw632k",
+      "headline": "Airlines cancel 70 flights as dense fog disrupts Delhi airport operations",
+      "summary": "\"70 domestic flight cancellations (35 arrivals and 35 departures) have been reported for today, including flights scheduled beyond 8 AM,\" the civil aviation ministry said in a post on X",
+      "date": "2026-12-24T07:15:49.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/airlines-cancel-70-flights-as-dense-fog-disrupts-delhi-airport-operations/article71851947.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-1jbzkj9",
+      "headline": "Govt weighs easing pilot, fleet rules for new airlines as Adani eyes entry",
+      "summary": "Proposed changes include shorter pilot notice periods, exemptions from regional route obligations, and relaxed fleet requirements for international ops, as IndiGo and Air India dominate the market",
+      "date": "2026-12-24T06:57:28.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/govt-weighs-easing-pilot-fleet-rules-for-new-airlines-as-adani-eyes-entry-126122400282_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "regulation",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-vl0oa6",
+      "headline": "India weighs easing pilot, fleet rules for new airlines, sources say",
+      "summary": "Proposals include shorter notice periods and exemptions from regional obligations amid concerns over IndiGo-Air India duopoly and Adani interest",
+      "date": "2026-12-24T06:23:11.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/india-weighs-easing-pilot-fleet-rules-for-new-airlines-sources-say/article71851742.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-18h7bzx",
+      "headline": "India weighs easing pilot, fleet rules for new airlines: Report",
+      "summary": "The measures, along with others being considered, could lower entry barriers to India's fast-growing aviation market, where IndiGo and Air India control about 90% of domestic traffic, amid government concerns about the de facto duopoly and collapse of several…",
+      "date": "2026-12-24T06:07:05.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/industry/india-weighs-easing-pilot-fleet-rules-for-new-airlines-report-11798092302923.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-9-1wqiink",
+      "headline": "Air India, IndiGo offer full refunds as dense fog disrupts Delhi flights",
+      "summary": "With poor visibility disrupting flight operations at Delhi airport, Air India and IndiGo have offered passengers full refunds or free rescheduling. Here's what travellers need to know",
+      "date": "2026-12-24T05:26:35.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/delhi-airport-fog-flight-delays-air-india-indigo-refunds-126122400235_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-gmwt94",
+      "headline": "DHL Express doubles SAF offtake agreement with SAF One, securing 500,000 metric tonnes from India",
+      "summary": "Expanded ten-year agreement provides for 50,000 metric tonnes of unblended SAF annually from SAF One’s planned Kakinada facility in Andhra Pradesh",
+      "date": "2026-12-24T04:54:49.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece",
       "scopeHint": "india",
       "scopes": [
         "world",
@@ -52,12 +194,273 @@
       ]
     },
     {
-      "id": "newsapi-air-india-0-1-efkzue",
-      "headline": "The illusion of pollution control: Why Delhi’s clean air strategy needs a reset",
-      "summary": "Emergency curbs cannot deliver clean air. India needs to rethink how it measures vehicle emissions, governs pollution sources and prices the cost of pollution.",
-      "date": "2026-12-23T06:47:07.000Z",
+      "id": "newsapi-india-0-11-1q419se",
+      "headline": "IAF hands over land at Thoise Air Base for civil terminal",
+      "summary": "The opening of the civil enclave will make Ladakh second commercial airport after Leh, facilitating tourism in the high altitude and offering quicker mode of transport for local residents",
+      "date": "2026-12-24T04:32:27.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/iaf-hands-over-land-at-thoise-air-base-for-civil-terminal/article71851475.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-11uu0cc",
+      "headline": "Bangladesh's ousted leader Sheikh Hasina plans to return home by Dec 26",
+      "summary": "Bangladesh's ousted Prime Minister Sheikh Hasina plans to return to her country by Saturday night through a land border, ending more than two years of exile in India at a time of growing political tensions at home, an aide said Wednesday. Abu Obaidha Arin tol…",
+      "date": "2026-12-24T04:26:35.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/bangladesh-s-ousted-leader-sheikh-hasina-plans-to-return-home-by-dec-26-126122400170_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-13-19lcn4i",
+      "headline": "Dense fog blankets Delhi-NCR; flight and rail operations disrupted",
+      "summary": "Dense fog and poor visibility disrupt air and rail traffic across Delhi-NCR, with flights cancelled and trains running late as the IMD issues a red alert",
+      "date": "2026-12-24T04:18:11.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/dense-fog-blankets-delhi-ncr-flight-and-rail-operations-disrupted-126122400171_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-14-1fvkzxn",
+      "headline": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog",
+      "summary": "Air quality in neighbouring NCR cities was relatively better than in Delhi, with Noida recording an AQI of 286 and Faridabad 229, while dense fog disrupted flight operations in the national capital",
+      "date": "2026-12-24T04:07:22.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/delhi-aqi-at-370-23-stations-record-severe-air-quality-amid-dense-fog-126122400156_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-15-1037wzt",
+      "headline": "Bengal mine blast: Dewatering to begin today; no bodies recovered overnight",
+      "summary": "A dewatering operation at the blast-hit Chinakuri mine in West Bengal is expected to begin on Thursday with the installation of three pumps, a move that could enable rescue teams to recover six more bodies located underground and reach those feared trapped si…",
+      "date": "2026-12-24T04:02:31.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/bengal-mine-blast-dewatering-to-begin-today-no-bodies-recovered-overnight-126122400107_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-16-1dru4gz",
+      "headline": "'Thank you for buying Boeing': Trump cheers Air India's Dreamliner push on Mumbai-New York routes",
+      "summary": "Each Boeing 787-9 aircraft will feature a three-class configuration with 296 seats, including 30 Business Class suites, 28 Premium Economy seats and 238 Economy Class seats. The configuration will offer a combined 58 seats across the two premium cabins on eve…",
+      "date": "2026-12-24T03:45:25.000Z",
+      "source": "Moneycontrol",
+      "sourceUrl": "https://www.moneycontrol.com/news/business/thank-you-for-buying-boeing-donald-trump-cheers-air-india-s-dreamliner-push-on-mumbai-new-york-routes-14110520.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-17-1d2y9nn",
+      "headline": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
+      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee, both named as accused in the FIR, were arrested on Wednesday",
+      "date": "2026-12-24T03:23:24.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/all-10-accused-arrested-in-chinakuri-mine-blast-case-mining-firm-director-gm-held/article71851334.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-18-vmet33",
+      "headline": "Bengal mine blast: All 10 accused arrested; mining firm director, GM held",
+      "summary": "West Bengal Police has arrested all 10 accused in connection with the December 13 Chinakuri coal mine blast, with the mining firm's director and general manager being the latest to be apprehended, the chief minister's office said late Wednesday. Alok Agarwal,…",
+      "date": "2026-12-24T02:46:02.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/bengal-mine-blast-all-10-accused-arrested-mining-firm-director-gm-held-126122400018_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-19-jrl9e7",
+      "headline": "Trump hails Air India for Boeing buy as Mumbai-NY route gets new aircraft",
+      "summary": "Air India will shift all 10 weekly Mumbai-New York flights to its new Boeing 787-9 Dreamliners from January 9, replacing Boeing 777-300ER aircraft on the routes",
+      "date": "2026-12-24T02:35:48.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/trump-hails-air-india-for-boeing-buy-as-mumbai-ny-route-gets-new-aircraft-126122400075_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "fleet",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-20-3vonn5",
+      "headline": "Stocks to watch, Dec 24: NHPC, Horizon Industrial, Nephrocare, Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max",
+      "summary": "A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.",
+      "date": "2026-12-24T01:28:35.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-21-1ezn7qh",
+      "headline": "Big opportunity in engine maintenance, repair work in India: GE Aerospace",
+      "summary": "The next opportunity is to establish India as a leading global aerospace hub, and we are committed to supporting that journey, says Vikram Rai, CEO, South Asia, GE Aerospace",
+      "date": "2026-12-23T17:54:18.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/people/big-opportunity-in-engine-maintenance-repair-work-in-india-ge-aerospace-126122301258_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-22-sey6wp",
+      "headline": "Delhi HC allows SpiceJet lessor to inspect leased aircraft assets",
+      "summary": "Delhi HC has allowed Irish lessor Sky High Leasing to inspect engines, aircraft parts and technical records after the company alleged that SpiceJet failed to return the assets following lease termination.",
+      "date": "2026-12-23T17:06:32.000Z",
       "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/opinion/online-views/delhi-air-pollution-emission-control-policy-reforms-11797917995695.html",
+      "sourceUrl": "https://www.livemint.com/companies/news/delhi-hc-allows-spicejet-lessor-to-inspect-leased-aircraft-assets-11798043475797.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-23-15phgww",
+      "headline": "Dense fog disrupts flight operations at Delhi airport; over 150 flights delayed",
+      "summary": "Dense fog at Delhi airport disrupts flights: 150+ delays, 20+ cancellations, low visibility Advisory issued, impacting IGIA operations.",
+      "date": "2026-12-23T16:22:48.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/dense-fog-disrupts-flight-operations-at-delhi-airport-over-150-flights-delayed/article71849497.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-24-1h86fyb",
+      "headline": "Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business",
+      "summary": "The investment adds to the momentum the Essar Group is building, as it rebuilds after a brush with bankruptcy in the late 2010s, when it lost its key steel and refinery businesses in India.",
+      "date": "2026-12-23T16:07:21.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-groups-energy-business-11798039030079.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-25-1m06gud",
+      "headline": "Abu Dhabi's IRH Global Trading to invest $1.25 bn in Essar Energy",
+      "summary": "The investment through preference shares aims to strengthen long-term crude oil supply arrangements and expand business opportunities across energy sectors and global markets",
+      "date": "2026-12-23T15:10:18.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/news/abu-dhabi-s-irh-global-trading-to-invest-1-25-bn-in-essar-energy-126122301287_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-27-mv79rm",
+      "headline": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch",
+      "summary": "The reported halt follows working capital constraints and alleged vehicle EMI defaults after investor caution deepened around airport mobility startups in the wake of BluSmart’s April 2025 shutdown",
+      "date": "2026-12-23T14:53:52.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports"
+      ]
+    },
+    {
+      "id": "newsapi-air-india-0-7-cvuxwa",
+      "headline": "A world of change and instability is the new normal: N Chandrasekaran",
+      "summary": "Tata Sons Chairman N Chandrasekaran calls for businesses to anticipate risks, build globally competitive capabilities and identify growth opportunities amid rising volatility",
+      "date": "2026-12-23T14:44:39.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/a-world-of-change-and-instability-is-the-new-normal-n-chandrasekaran-126122301235_1.html",
       "scopeHint": "air-india",
       "scopes": [
         "world",
@@ -69,28 +472,12 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-10wev7x",
-      "headline": "Gujarat to host Global Drone Summit alongside Vibrant Gujarat on Jan 11-12, 2027",
-      "summary": "The event will feature a conference comprising ten sessions covering drone applications in governance, Drone as a Service (DaaS), artificial intelligence, autonomous systems, skill development, etc.",
-      "date": "2026-12-23T05:26:25.000Z",
+      "id": "newsapi-india-0-28-3d6mf6",
+      "headline": "Abu Dhabi’s IRH to invest $1.25 billion in Essar’s energy business",
+      "summary": "Abu Dhabi’s IRH Global Trading to invest $1.25 billion in Essar Energy Platform to boost refining, storage, retail, and low-carbon fuels.",
+      "date": "2026-12-23T14:35:46.000Z",
       "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/gujarat-to-host-global-drone-summit-alongside-vibrant-gujarat-on-jan-11-12-2027/article71847793.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-4-qjnxp3",
-      "headline": "Nifty Prediction Today – December 23, 2026: Nifty futures: Bears gain strength",
-      "summary": "Nifty (Dec) futures might slip below 25,300 and extend the downswing to 25,000",
-      "date": "2026-12-23T05:23:51.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/portfolio/technical-analysis/nifty-prediction-today-december-23-2026-nifty-futures-bears-gain-strength/article71847795.ece",
+      "sourceUrl": "https://www.thehindubusinessline.com/companies/abu-dhabis-irh-to-invest-125-billion-in-essars-energy-business/article71849503.ece",
       "scopeHint": "india",
       "scopes": [
         "world",
@@ -101,12 +488,79 @@
       ]
     },
     {
-      "id": "newsapi-india-0-5-fwlkf",
-      "headline": "Dense fog impacts Delhi airport, over 100 flights face delays",
-      "summary": "A large number of passengers faced hardships, and many of them were inside the aircraft that were waiting in queue for take-offs due to poor visibility conditions.",
-      "date": "2026-12-23T05:00:12.000Z",
+      "id": "newsapi-air-india-0-8-b82vad",
+      "headline": "Tata Sons chair Chandra strikes caution, offers little vision for future in annual employee letter",
+      "summary": "In his annual letter to over 1.1 million employees, Chandrasekaran highlighted record financial performance and subsidiary milestones but offered little strategic direction, even as a battle over his reappointment puts the group's future under scrutiny.",
+      "date": "2026-12-23T13:51:07.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/tata-chair-chandra-strikes-caution-skips-projection-in-annual-employee-letter-11798028503024.html",
+      "scopeHint": "air-india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-29-mz75zy",
+      "headline": "Delhi to Varanasi in 4 hours? Sarai Kale Khan proposed as first bullet train station; check all 13 stops on 865-km route",
+      "summary": "Delhi’s proposed 865-km bullet train corridor to Varanasi could cut travel time to 3 hours 50 minutes, with 13 stations, including Jewar Airport, Agra, Lucknow and Ayodhya. Sarai Kale Khan is proposed as Delhi’s station, offering multi-modal connectivity.",
+      "date": "2026-12-23T13:42:15.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/industry/infrastructure/delhi-to-varanasi-in-4-hours-sarai-kale-khan-proposed-as-first-bullet-train-station-check-all-13-stops-on-865-km-route-11798030797319.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-30-19vj3hw",
+      "headline": "Apple iPad Mini review: The right fit",
+      "summary": "The smallest iPad finally gets the screen it deserves, but asks you to pay rather a lot for the privilege of holding it in one hand",
+      "date": "2026-12-23T11:51:30.000Z",
       "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/dense-fog-impacts-delhi-airport-over-100-flights-face-delays/article71847720.ece",
+      "sourceUrl": "https://www.thehindubusinessline.com/specials/technophile/apple-ipad-mini-review-the-right-fit/article71848375.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-air-india-0-9-uiupoe",
+      "headline": "Instability is new normal, N Chandrasekaran says in letter to Tata employees for NY 2027; flags AI-driven cyber threat",
+      "summary": "Tata chairman N Chandrasekaran warns of rising AI-driven cyber threats and says global instability is the new normal in his New Year 2027 letter.",
+      "date": "2026-12-23T11:10:16.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html",
+      "scopeHint": "air-india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-31-khks7f",
+      "headline": "Traffic restrictions in central Delhi over law and order arrangements",
+      "summary": "Traffic restrictions were imposed on several key roads in central Delhi on Wednesday in view of law and order arrangements, with commuters advised to take alternative routes to avoid congestion in the Lutyens' Delhi area. According to an advisory issued by th…",
+      "date": "2026-12-23T10:26:57.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/traffic-restrictions-in-central-delhi-over-law-and-order-arrangements-126122300688_1.html",
       "scopeHint": "india",
       "scopes": [
         "world",
@@ -114,209 +568,16 @@
       ],
       "topics": [
         "fleet",
-        "airports",
         "operations"
       ]
     },
     {
-      "id": "newsapi-india-0-6-ds2t5b",
-      "headline": "Sebi to probe SpiceJet auditors resignation: Chairman Tuhin Kanta Pandey",
-      "summary": "The airline's auditor resigned in early December, citing a persistent inability ​to obtain sufficient audit evidence",
-      "date": "2026-12-23T04:18:13.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/sebi-to-probe-spicejet-auditors-resignation-chairman-tuhin-kanta-pandey-126122300142_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-7-4mlaqj",
-      "headline": "SpaceX scripts history as Starship, booster successfully return to launchpad, Elon Musk, NASA react",
-      "summary": "SpaceX has achieved a historic milestone with the successful recovery of both Starship and its Super Heavy booster in the same mission. The feat marks a breakthrough in rocket reusability, potentially lowering launch costs and advancing Elon Musk's ambitions …",
-      "date": "2026-12-23T01:28:47.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/spacex-scripts-history-as-starship-booster-successfully-return-to-launchpad-elon-musk-nasa-react-11797988565697.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-8-b6cpou",
-      "headline": "Sensex today | Stock Market Live: Stock to buy today: Cohance Lifesciences (₹575) – BUY",
-      "summary": "Sensex Today, Nifty 50 | Stock Market Live Updates - Find here all the live updates related to Sensex, Nifty, BSE, NSE, share prices and Indian stock markets for 23rd December 2026.",
-      "date": "2026-12-23T01:00:51.000Z",
+      "id": "newsapi-india-0-32-1vtulsz",
+      "headline": "The SpiceJet Operational and Regulatory Crisis",
+      "summary": "SpiceJet faces existential crisis amid regulatory crackdowns, liquidity crunch, governance failures, and halted operations, jeopardizing a ₹5,500 crore fundraising plan.",
+      "date": "2026-12-23T09:59:07.000Z",
       "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-9-bhk18l",
-      "headline": "Samriddhi 2026: 'UP best-suited state to cash in on recent trade deals'",
-      "summary": "UP's leather, textile and MSME sectors are poised to benefit from trade deals, but quality and scale remain key challenges",
-      "date": "2026-12-22T18:18:25.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/specials/bs-events/samriddhi-2026-up-best-suited-state-to-cash-in-on-recent-trade-deals-126122201310_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-10-z9bjqb",
-      "headline": "Dubai's residential property market retains sheen; buyers more choosy",
-      "summary": "Dubai's housing market is seeing cautious buyers, fewer speculative investments and softer rents as rising supply gives tenants greater bargaining power.",
-      "date": "2026-12-22T18:15:11.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/news/dubai-s-residential-property-market-retains-sheen-buyers-more-choosy-126122201613_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-11-2dht3g",
-      "headline": "Uttar Pradesh's next frontier: Taking One District One Product global",
-      "summary": "Major export commodities from the MSME sector were products covered under the ODOP scheme, as had been the case earlier, and accounted for a significant share of UP's exports, worth ₹2 trillion",
-      "date": "2026-12-22T18:07:37.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/specials/bs-events/uttar-pradesh-s-next-frontier-taking-one-district-one-product-global-126122201192_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-12-190gdjq",
-      "headline": "Shoppers Stop opens fifth Noida store at Central Ikon, expands department store network across 75 cities",
-      "summary": "Shoppers Stop has opened its fifth store in Noida at Central Ikon, Sector 105. The 32,256 sq. ft. outlet features more than 25 international fashion and beauty brands, taking the retailer's reported department-store network to 120 stores across 75 cities.",
-      "date": "2026-12-22T17:55:21.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/shoppers-stop-opens-fifth-noida-store-at-central-ikon-expands-department-store-network-across-75-cities-11797960677585.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-13-91r8k",
-      "headline": "Trade deals, better connectivity can boost UP's agri exports: Singh",
-      "summary": "Singh said the trade pacts have opened immense possibilities for the state's agriculture sector, women's self-help groups and micro, small and medium enterprises (MSMEs)",
-      "date": "2026-12-22T17:44:23.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/specials/bs-events/trade-deals-better-connectivity-can-boost-up-s-agri-exports-singh-126122200905_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-14-1hp9d0v",
-      "headline": "Prateek Group to add 442 luxury homes to Noida's Sector 150 market",
-      "summary": "The 11-acre development will have 442 residences, with apartment sizes starting at 2,850 sq. ft. The announcement comes amid rising demand for premium housing in NCR.",
-      "date": "2026-12-22T17:35:03.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/prateek-group-to-add-442-luxury-homes-to-noida-s-sector-150-market-14108560.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-15-14mu0gq",
-      "headline": "Regulators need narrow mandates to protect markets, public accountability",
-      "summary": "India's regulators must focus on correcting market failures rather than promoting industry growth, with clear mandates and accountability to preserve market neutrality and investor trust.",
-      "date": "2026-12-22T16:24:40.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/opinion/columns/regulators-need-narrow-mandates-to-protect-markets-public-accountability-126122201468_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-16-p6p6rc",
-      "headline": "Par panel raises concerns over airline failures, SpiceJet crisis, high airfares",
-      "summary": "The panel discussed financial viability, passenger rights, flight disruptions and measures to prevent airline failures in India’s fast-growing aviation market",
-      "date": "2026-12-22T16:10:10.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/par-panel-raises-concerns-over-airline-failures-spicejet-crisis-high-airfares/article71846159.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-17-9bxa8k",
-      "headline": "Top Business & Market Headlines Today — BL Morning Report, December 23, 2026",
-      "summary": "BL Morning Report December 23 , 2026: Get today’s top business news, market headlines about the Stock Market, Sensex & Nifty trends, key market insights, economic highlights, and the latest updates from India and global markets.",
-      "date": "2026-12-22T16:07:51.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/multimedia/audio/bl-morning-report-december-23-2026/article71846310.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-18-5nhdvz",
-      "headline": "SEBI probes SpiceJet auditor’s resignation amid financial troubles",
-      "summary": "The cash-strapped airline is seeking to raise ₹5,500 crore as regulatory scrutiny, suspended share trading and prolonged flight cancellations deepen concerns",
-      "date": "2026-12-22T15:59:03.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/sebi-probes-spicejet-auditors-resignation-amid-financial-troubles/article71846166.ece",
+      "sourceUrl": "https://www.thehindubusinessline.com/blconnect/caselet/the-spicejet-operational-and-regulatory-crisis/article71848412.ece",
       "scopeHint": "india",
       "scopes": [
         "world",
@@ -328,259 +589,17 @@
       ]
     },
     {
-      "id": "newsapi-india-0-19-1lxyien",
-      "headline": "Weak traffic, high fuel costs may weigh on near-term outlook for IndiGo",
-      "summary": "Lower fuel prices, a stronger rupee and market share gains could help IndiGo recover margins despite weak air traffic demand",
-      "date": "2026-12-22T15:07:40.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/markets/news/weak-traffic-high-fuel-costs-may-weigh-on-near-term-outlook-for-indigo-126122201340_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-20-4a8wh3",
-      "headline": "Parliamentary panel seeks early assessment of airlines’ financial health to protect passengers",
-      "summary": "Parliamentary panel urges early assessment of airlines’ finances to protect passengers, as SpiceJet skips meeting amid industry-wide disruptions and costs.",
-      "date": "2026-12-22T14:40:40.000Z",
+      "id": "newsapi-india-0-33-r324a7",
+      "headline": "Air India Express, IndiGo to resume Saudi Arabia flights from January",
+      "summary": "Air India Express and IndiGo will resume phased flights to Dammam and Riyadh in January as Indian travelers return to Saudi Arabia.",
+      "date": "2026-12-23T07:50:08.000Z",
       "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/parliamentary-panel-seeks-early-assessment-of-airlines-financial-health-to-protect-passengers/article71845675.ece",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-express-indigo-to-resume-saudiarabia-flights-from-january/article71848072.ece",
       "scopeHint": "india",
       "scopes": [
         "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-21-1j3hmmr",
-      "headline": "Bengaluru-based premium airport cab service Shoffr halts operations after BluSmart shutdown",
-      "summary": "Commuters have reported booking cancellations and difficulties securing rides since the first week of December, while some have also complained about pending refunds.",
-      "date": "2026-12-22T14:22:47.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/startup/bengaluru-based-premium-airport-cab-service-shoffr-halts-operations-after-blusmart-shutdown-14109588.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-22-8idv69",
-      "headline": "The travails of bringing back the deceased from Gulf",
-      "summary": "As no single system exists, relatives find themselves dealing with a hospital, the police, an employer, a consulate, and several government departments",
-      "date": "2026-12-22T14:08:34.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/opinion/the-travails-of-bringing-back-the-deceased-from-gulf/article71845467.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-23-1iqjv7q",
-      "headline": "Adani Enterprises plays down airline venture reports with IndiGo co-founder Rakesh Gangwal: What we know so far",
-      "summary": "Adani Enterprises has played down reports of an airline venture with IndiGo co-founder Rakesh Gangwal, saying it is not currently envisaging any material engagement. The clarification comes amid reports of exploratory partnership talks, which neither side has…",
-      "date": "2026-12-22T13:44:51.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/adani-enterprises-plays-down-airline-venture-reports-with-indigo-co-founder-rakesh-gangwal-what-we-know-so-far-11797945253838.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-24-lufa9t",
-      "headline": "Amid SpiceJet crisis, Parliamentary panel calls meeting to review airlines’ viability",
-      "summary": "Parliamentary panel to review airlines’ viability, passenger rights, and impact of SpiceJet disruptions on India's aviation sector.",
-      "date": "2026-12-22T13:38:45.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/amid-spicejet-crisis-parliamentary-panel-calls-meeting-to-review-airlines-viability/article71843850.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-25-1oxd2b",
-      "headline": "Army Chief Gen Dhiraj Seth on official visit to Morocco to stengthen bilateral defence ties",
-      "summary": "The General will be accorded a ceremonial Guard of Honour by the Royal Armed Forces and will lay a wreath at the Mausoleum of Mohammed V in Rabat",
-      "date": "2026-12-22T13:34:38.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/national/army-chief-gen-dhiraj-seth-on-official-visit-to-morocco-to-stengthen-bilateral-defence-ties/article71845255.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-26-hc8vy4",
-      "headline": "India receives $123 billion investment in renewable energy in 2021- H1 2026",
-      "summary": "India’s booming clean-energy push spans solar, wind investment, vast capacity additions, and ongoing transmission hurdles as it eyes 2030 and 2026 milestones",
-      "date": "2026-12-22T13:33:49.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/india-receives-123-billion-investment-in-renewable-energy-in-2021-h1-2026/article71844991.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-27-q97md3",
-      "headline": "Crude surge, elevated US yields and rupee weakness deepen sell-off in Indian equities",
-      "summary": "Global markets reel as oil, crude costs, and weak rupee push Indian stocks lower amid risk-off trading and US yields.",
-      "date": "2026-12-22T13:00:26.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/crude-surge-elevated-us-yields-and-rupee-weakness-deepen-sell-off-in-indian-equities/article71844708.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "safety"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-28-1uxciid",
-      "headline": "Kadamath passengers stranded in Kochi seek ship service on Dec 24",
-      "summary": "Stranded Kadamath passengers in Kochi beg for Dec 24 ship, amid Lakshadweep protests over cargo and regualtions impacting island supplies.",
-      "date": "2026-12-22T12:52:34.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/kadamath-passengers-stranded-in-kochi-seek-ship-service-on-dec-24/article71844822.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-29-1t9ws6",
-      "headline": "SpiceJet crisis deepens as pilots' body asks DGCA to stop airline's operations until staff dues are cleared",
-      "summary": "The pilots' body also sought a written response from the regulator or a meeting to discuss the matter and resolve the situation.",
-      "date": "2026-12-22T11:45:54.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-crisis-deepens-as-pilots-body-asks-dgca-to-stop-airlines-operations-until-staff-dues-are-cleared-11797937686574.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-30-8q4oyc",
-      "headline": "India’s petroleum excise revenue rises 14% in FY26 despite falling crude oil prices",
-      "summary": "India’s petroleum excise revenue rose 14% to Rs 3.33 lakh crore in FY26 despite falling crude prices, with details on taxes, duties, and LPG GST.",
-      "date": "2026-12-22T11:24:40.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/commodities/indias-petroleum-excise-revenue-rises-14-in-fy26-despite-falling-crude-oil-prices/article71844682.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-31-19c6x00",
-      "headline": "SpiceJet faces fresh setback: Lessors seek deregistration of six grounded Boeing 737 aircraft amid financial woes",
-      "summary": "The Ireland-based lessors have sought deregistration of four Boeing 737-800 aircraft and two Boeing 737-700 aircraft under the Irrevocable Deregistration and Export Request Authorisation (IDERA) framework.",
-      "date": "2026-12-22T11:17:20.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-faces-fresh-setback-lessors-seek-deregistration-of-six-grounded-boeing-737-aircraft-amid-financial-woes-11797937153169.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-32-jqt20q",
-      "headline": "US to persuade China to play 'more active role' in resolving Iran war crisis during Trump-Xi talks: Rubio",
-      "summary": "US urges China to actively engage in resolving the Iran crisis during Trump-Xi talks, highlighting regional stability concerns.",
-      "date": "2026-12-22T10:33:25.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/world/us-to-persuade-china-to-play-more-active-role-in-resolving-iran-war-crisis-during-trump-xi-talks-rubio/article70976883.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-33-1izvxym",
-      "headline": "Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide",
-      "summary": "Asian Paints and IndiGo fell up to 2.4 percent, while tyre and other paint stocks declined as Brent crude held above $90 a barrel amid persistent shipping attacks in the Strait of Hormuz and a broader market selloff.",
-      "date": "2026-12-22T10:08:33.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/markets/asian-paints-indigo-fall-up-to-2-4-as-crude-oil-holds-above-90-paint-tyre-and-aviation-stocks-slide-14109281.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-34-g8034k",
-      "headline": "Passport Seva, DigiYatra, eSanjeevani lead public digital services: Report",
-      "summary": "Passport Seva, DigiYatra and eSanjeevani lead citizen experience, but a Nasscom-Twimbit report flags monthly Aadhaar authentication failures and poor grievance redressal",
-      "date": "2026-12-22T09:57:16.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/passport-seva-digiyatra-esanjeevani-digital-public-platforms-nasscom-report-126122200698_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
+        "india",
+        "air-india"
       ],
       "topics": [
         "operations"
