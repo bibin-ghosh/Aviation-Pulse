@@ -1,9 +1,386 @@
 {
-  "refreshedAt": "2026-12-28T09:53:33.859Z",
+  "refreshedAt": "2026-12-29T09:41:29.360Z",
   "edition": "github-scheduled-seven-day-check",
   "items": [
     {
-      "id": "newsapi-india-0-0-13jxzny",
+      "id": "faa-0-lltisg",
+      "headline": "FAA Proposes $65,000 Fine Against 21 Air for Alleged Drug and Alcohol Testing Program Violations",
+      "summary": "FAA Proposes $65,000 Fine Against 21 Air for Alleged Drug and Alcohol Testing Program Violations jennifer_rossi Mon, 12/28/2026 - 08:12 WASHINGTON — The Federal Aviation Administration (FAA) proposes a $65,000 civil penalty against 21 Air, LLC of Miami, Florida, for allegedly violating FAA drug and alcohol testing program regulations. &nbsp; The FAA…",
+      "date": "2026-12-28T13:12:43.000Z",
+      "source": "FAA",
+      "sourceUrl": "https://www.faa.gov/newsroom/faa-proposes-65000-fine-against-21-air-alleged-drug-and-alcohol-testing-program-violations",
+      "scopeHint": "world",
+      "scopes": [
+        "world"
+      ],
+      "topics": [
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-0-1x0fcol",
+      "headline": "FAA bars US airlines from Cuban airspace over military activity risks",
+      "summary": "The Federal Aviation Administration on Monday banned US airlines from Cuban airspace until afternoon over \"risks associated with ongoing military activity.\" Similar restrictions were issued by the FAA during the US military's raid on Venezuela. US President D…",
+      "date": "2026-12-28T09:35:54.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/faa-bars-us-airlines-from-cuban-airspace-over-military-activity-risks-126122800508_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "safety",
+        "regulation"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-1-17gw0oz",
+      "headline": "Govt sensitive on high airfares, intervenes in extraordinary cases: Naidu",
+      "summary": "The government closely monitors airfares and intervenes to cap ticket prices in extraordinary circumstances, while keeping in mind the business viability of airlines, Civil Aviation Minister K Rammohan Naidu said on Monday. Amid persisting concerns over high …",
+      "date": "2026-12-28T09:35:26.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/aviation/govt-sensitive-on-high-airfares-intervenes-in-extraordinary-cases-naidu-126122800500_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-2-t9ffe5",
+      "headline": "Srinagar airport likely to resume flight operations after three-day suspension",
+      "summary": "Srinagar airport eyes Monday afternoon resumption after three-day snow suspension; 32 flights canceled, ILS/lighting still unavailable, operations await inspection.",
+      "date": "2026-12-28T08:51:32.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/srinagar-airport-likely-to-resume-flight-operations-after-three-day-suspension/article71864450.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-air-india-0-0-yhunil",
+      "headline": "Tenneco Clean Air shares rally over 14%, amid heavy trading volume",
+      "summary": "Tenneco Clean Air Share Price: Tenneco Clean Air India shares surged over 14% on the NSE amid heavy trading volumes, with investor sentiment supported by GST relief and strong Q2 FY27 earnings.",
+      "date": "2026-12-28T08:46:50.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/markets/news/tenneco-clean-air-shares-rally-over-14-amid-heavy-trading-volume-126122800493_1.html",
+      "scopeHint": "air-india",
+      "scopes": [
+        "world",
+        "india",
+        "air-india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-3-8ljk1a",
+      "headline": "SpiceJet in talks with multiple investors, Ajay Singh assures staff airline will not shut down",
+      "summary": "Singh told employees that the airline is in talks with several investors and has received ₹150 crore under ECLGS, while awaiting the next tranche of government-backed funding.",
+      "date": "2026-12-28T08:45:23.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/spicejet-in-talks-with-multiple-investors-ajay-singh-assures-staff-airline-will-not-shut-down/article71864448.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-4-6ljamm",
+      "headline": "SpiceJet in talks with investors, no shutdown plans: CMD Ajay Singh",
+      "summary": "Singh said the airline was seeking faster release of ECLGS funds and hoped to share updates with employees within 15 days",
+      "date": "2026-12-28T08:25:54.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/spicejet-in-talks-with-investors-no-shutdown-plans-cmd-ajay-singh-126122800431_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-5-1tq94pj",
+      "headline": "Net worth ₹9,000 crore: SpiceJet MD Ajay Singh accused of leading lavish lifestyle amid airline crisis | Reports",
+      "summary": "SpiceJet employees have accused management of diverting funds to luxury properties and a new business venture while salaries remain unpaid. They also allege large advances to Managing Director Ajay Singh and aircraft parts sales.&nbsp;",
+      "date": "2026-12-28T08:02:53.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/net-worth-9-000-crore-spicejet-md-ajay-singh-accused-of-leading-lavish-lifestyle-amid-airline-crisis-reports-11798443859332.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-6-1tar49i",
+      "headline": "SpiceJet to prioritise salary payments, MD Ajay Singh says ‘willing to leave if necessary’: Report",
+      "summary": "SpiceJet Chairman and Managing Director Ajay Singh reportedly told employees that his priority was to ensure they retained their jobs and that he wanted the company and the SpiceJet brand to survive.",
+      "date": "2026-12-28T07:13:55.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/companies/news/spicejet-to-prioritise-salary-payments-md-ajay-singh-says-willing-to-leave-if-necessary-report-11798441766873.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-7-f2bjbf",
+      "headline": "Flight operations at Srinagar airport suspended for 3rd consecutive day",
+      "summary": "Flight operations may resume subject to a satisfactory inspection, prevailing weather conditions and necessary safety clearances, officials said.",
+      "date": "2026-12-28T06:44:57.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/flight-operations-at-srinagar-airport-suspended-for-3rd-consecutive-day/article71864139.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "safety",
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-8-heb3ms",
+      "headline": "SpiceJet admits filing delays, explains ₹150 crore shift in issue proceeds",
+      "summary": "SpiceJet said delayed financial approvals held up three quarterly monitoring reports. It has promised pending filings by January 11, 2027, and explained a ₹150 crore shift to fleet costs",
+      "date": "2026-12-28T06:38:13.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/companies/news/spicejet-regulatory-filing-delays-150-crore-fund-reallocation-bse-126122800287_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-9-1aieij8",
+      "headline": "Hospitality sector banks on domestic demand to drive growth in 2027",
+      "summary": "India's hospitality and travel sector demonstrated resilience in 2026, with robust domestic demand helping offset the impact of geopolitical uncertainties, disrupted international air connectivity and a moderation in foreign tourist arrivals. From hotels and …",
+      "date": "2026-12-28T06:09:35.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/industry/news/hospitality-sector-banks-on-domestic-demand-to-drive-growth-in-2027-126122800222_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-10-lgidb2",
+      "headline": "Light rain, dense fog in Delhi; several flights delayed at IGI Airport",
+      "summary": "Light rain swept parts of the national capital on Monday morning, while dense fog at the Indira Gandhi International (IGI) Airport reduced visibility and delayed several flights, adding to commuters' woes amid the winter chill. The minimum temperature at Safd…",
+      "date": "2026-12-28T05:57:04.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/light-rain-dense-fog-in-delhi-several-flights-delayed-at-igi-airport-126122800233_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-11-1v1xxvz",
+      "headline": "Domestic demand cushions hospitality sector against global headwinds",
+      "summary": "Cruise tourism also gained momentum, while easier visa access and technology-led mobility services continued to influence international travel decisions.",
+      "date": "2026-12-28T05:27:32.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/domestic-demand-cushions-hospitality-sector-against-global-headwinds/article71864042.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "business",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-12-1r3ojo2",
+      "headline": "Heavy snow, rain batter north India; 11 killed in Jammu and Kashmir",
+      "summary": "Weather News: The precipitation recorded in Jammu and Kashmir over the past three days is among the highest for December in more than 35 years",
+      "date": "2026-12-28T04:39:32.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/heavy-snow-rain-batter-north-india-11-killed-in-jammu-and-kashmir-126122800196_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-13-m6lj25",
+      "headline": "Israel kills Hezbollah's military chief as West Asia tensions flare",
+      "summary": "Israel killed Hezbollah's military chief Bilal Abu Issa in an airstrike, the Israel Defence Forces said in a statement, in a major escalation between the two sides that struck a truce in June",
+      "date": "2026-12-28T04:21:21.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/israel-kills-hezbollah-s-military-chief-as-west-asia-tensions-flare-126122800164_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-14-1d5xfm7",
+      "headline": "From Bank of India to NHG Health: Tracking recent cyberattacks, outages",
+      "summary": "In some cases, companies were dealing with new types of attacks from hackers armed with powerful, freely available AI tools",
+      "date": "2026-12-28T03:06:35.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/from-bank-of-india-to-nhg-health-tracking-recent-cyberattacks-outages-126122800100_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-15-umxp13",
+      "headline": "BSF sets up checkpoint on Petrapole route amid Hasina's anticipated return",
+      "summary": "Security has also been tightened at Netaji Subhas Chandra Bose International Airport in Kolkata ahead of former Bangladesh Prime Minister Sheikh Hasina's anticipated return to Bangladesh",
+      "date": "2026-12-28T01:59:32.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/india-news/bsf-sets-up-checkpoint-on-petrapole-route-amid-hasina-s-anticipated-return-126122800057_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "airports",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-16-1wii8pr",
+      "headline": "Ex-Citi banker Pramit Jhaveri onboards Akasa Air as minority investor",
+      "summary": "This is the second such capital infusion in two months, taking the total amount raised by Akasa Air to Rs ₹900 crore through compulsorily convertible preference shares",
+      "date": "2026-12-27T17:23:19.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/ex-citi-banker-pramit-jhaveri-onboards-akasa-air-as-minority-investor/article71862115.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-17-jxhw9i",
+      "headline": "Schengen border control delays raise fears of missed flights during holiday rush",
+      "summary": "Schengen border delays risk missed flights during holiday rush as unaddressed EES flaws threaten European air travel reliability.",
+      "date": "2026-12-27T14:41:55.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/schengen-border-control-delays-raise-fears-of-missed-flights-during-holiday-rush/article71862403.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "safety",
+        "fleet",
+        "operations"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-18-1g73d5m",
+      "headline": "Inside Buddh International Circuit: The ₹3,714 crore F1 track featured in Shah Rukh Khan’s ‘King’",
+      "summary": "As audiences wait for the sequel and speculate about the storyline, here's a look at the history of the Buddh International Circuit, a facility built at an estimated cost of ₹3,714 crore.",
+      "date": "2026-12-27T12:49:33.000Z",
+      "source": "Livemint",
+      "sourceUrl": "https://www.livemint.com/industry/real-estate/inside-buddh-international-circuit-the-3-714-crore-f1-track-featured-in-shah-rukh-khan-s-king-11798373419300.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-19-3t34zn",
+      "headline": "Convict must be arrested: Bangladesh on alert ahead of Hasina's return",
+      "summary": "Bangladesh on Sunday stepped up security across key highways and border areas, a day ahead of ousted prime minister Sheikh Hasina's planned return from exile in India, deploying army personnel and paramilitary forces amid continuing unrest. A 12-member Intern…",
+      "date": "2026-12-27T11:44:00.000Z",
+      "source": "Business Standard",
+      "sourceUrl": "https://www.business-standard.com/world-news/convict-must-be-arrested-bangladesh-on-alert-ahead-of-hasina-s-return-126122700373_1.html",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "fleet"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-20-1t2zabs",
+      "headline": "Four Army personnel rescued from Poonch river as heavy snowfall paralyses Kashmir",
+      "summary": "The rescue took place a day after an avalanche hit an Army camp in Tulail in north Kashmir’s Gurez area, trapping two personnel, including a Junior Commissioned Officer",
+      "date": "2026-12-27T11:03:38.000Z",
+      "source": "BusinessLine",
+      "sourceUrl": "https://www.thehindubusinessline.com/news/four-army-personnel-rescued-from-poonch-river-as-heavy-snowfall-paralyses-kashmir/article71861689.ece",
+      "scopeHint": "india",
+      "scopes": [
+        "world",
+        "india"
+      ],
+      "topics": [
+        "industry"
+      ]
+    },
+    {
+      "id": "newsapi-india-0-21-13jxzny",
       "headline": "All flights to and from Srinagar airport cancelled amid heavy snowfall",
       "summary": "All flights to and from Srinagar International Airport on Sunday were cancelled due to ongoing snowfall in Kashmir, officials said. \"All airlines have confirmed that no flight operations will take place to or from Srinagar International Airport today, Decembe…",
       "date": "2026-12-27T08:03:39.000Z",
@@ -20,7 +397,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-1-1dyr6nu",
+      "id": "newsapi-india-0-22-1dyr6nu",
       "headline": "Interchange linking Eastern Peripheral Expressway, Yamuna Expressway to give faster access to Noida airport from Jan 1",
       "summary": "The 13-km interchange linking the Eastern Peripheral Expressway and Yamuna Expressway will provide faster access to Noida airport for commuters from Delhi, Ghaziabad and Haryana, while reducing travel time to Agra and Mathura.",
       "date": "2026-12-27T06:37:34.000Z",
@@ -36,7 +413,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-2-1kbch3m",
+      "id": "newsapi-india-0-23-1kbch3m",
       "headline": "Flight cancelled but no alert? Hyderabad consumer forum orders SpiceJet, EaseMyTrip to pay over 50,000 after complaint",
       "summary": "Five passengers travelling from Varanasi to Hyderabad found just a day before their journey that their SpiceJet flight had been cancelled five weeks earlier. Here's full story.",
       "date": "2026-12-27T05:23:42.000Z",
@@ -53,7 +430,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-3-4e5yc9",
+      "id": "newsapi-india-0-24-4e5yc9",
       "headline": "IMD issues red warning for dense fog in UP, rain alert for J-K, Punjab",
       "summary": "The IMD has issued a red alert for very dense fog in six Uttar Pradesh districts and orange alerts for parts of Punjab and Jammu and Kashmir",
       "date": "2026-12-27T03:24:49.000Z",
@@ -69,7 +446,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-4-ym151k",
+      "id": "newsapi-india-0-25-ym151k",
       "headline": "Tension reported across Bangladesh as Hasina stays firm on threat to return",
       "summary": "Bangladesh Home Minister Salahuddin Ahmed directed police, Border Guard Bangladesh (BGB), the Special Response Battalion (SRB) and intelligence agencies to suppress unrest and prevent infiltration",
       "date": "2026-12-27T03:11:04.000Z",
@@ -85,7 +462,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-5-1hb2git",
+      "id": "newsapi-india-0-26-1hb2git",
       "headline": "Israel strikes Hezbollah leader near Beirut amid rising tensions in Lebanon",
       "summary": "The Israeli military said it struck a senior member of Hezbollah 's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months. Footage circulating on social media showed smoke billowi…",
       "date": "2026-12-27T03:01:11.000Z",
@@ -101,7 +478,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-6-74tv9t",
+      "id": "newsapi-india-0-27-74tv9t",
       "headline": "Israeli fire kills at least 10 people in Gaza as West Asia tensions persist",
       "summary": "Israeli fire killed at least 10 people in Gaza, bringing to at least 87 the number of Palestinians killed since Gadi Eisenkot became prime minister on December 10, the territory's Health Ministry said. Meanwhile, an Iran-backed armed group in Iraq issued an a…",
       "date": "2026-12-27T02:47:03.000Z",
@@ -117,7 +494,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-7-1iiz83d",
+      "id": "newsapi-india-0-28-1iiz83d",
       "headline": "Delhi wakes up to thick smog as AQI stands at 312 in 'very poor' category",
       "summary": "Delhi's AQI stood at 312 on Sunday morning, with 35 stations reporting very poor air quality. Sirifort and Sonia Vihar recorded the highest readings at 386",
       "date": "2026-12-27T02:44:46.000Z",
@@ -133,7 +510,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-8-usus2y",
+      "id": "newsapi-india-0-29-usus2y",
       "headline": "Bangladesh arrests 3 Awami League members ahead of Sheikh Hasina's return",
       "summary": "Bangladesh police have arrested three members of ousted prime minister Sheikh Hasina's Awami League upon their arrival at the airport, amid heightened security ahead of her planned homecoming on December 28. The three were detained on Friday evening at Dhaka'…",
       "date": "2026-12-26T16:06:38.000Z",
@@ -149,7 +526,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-9-1iey8fq",
+      "id": "newsapi-india-0-30-1iey8fq",
       "headline": "CM Abdullah urges people to avoid travel as heavy snowfall disrupts J-K",
       "summary": "Jammu and Kashmir Chief Minister Omar Abdullah on Saturday appealed to residents and travellers in the Union Territory to avoid unnecessary travel amid heavy snowfall and incessant rain, and to strictly adhere to administration safety advisories. The Governme…",
       "date": "2026-12-26T13:16:08.000Z",
@@ -165,7 +542,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-10-v0oxsr",
+      "id": "newsapi-india-0-31-v0oxsr",
       "headline": "SpiceJet denies fund diversion, says Ajay Singh invested over ₹500 crore",
       "summary": "SpiceJet said promoter Ajay Singh has sold personal assets and pledged shares to support the carrier's revival, even as the airline works to secure fresh investment, clear dues, and restore operations",
       "date": "2026-12-26T12:23:27.000Z",
@@ -181,7 +558,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-11-1keyugn",
+      "id": "newsapi-india-0-32-1keyugn",
       "headline": "SpiceJet denies fund diversion allegations, says efforts underway to revive airline",
       "summary": "The statement comes amid media reports citing a letter purportedly written by employees alleging financial irregularities at the cash-strapped airline",
       "date": "2026-12-26T12:18:12.000Z",
@@ -197,7 +574,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-12-qexxv0",
+      "id": "newsapi-india-0-33-qexxv0",
       "headline": "SpiceJet denies fund diversion, calls Ajay Singh property claims false; what about pending salaries and flights?",
       "summary": "SpiceJet rejects allegations of fund diversion and claims against promoter Ajay Singh, but gives no timeline for pending salaries or flight resumption.",
       "date": "2026-12-26T12:14:30.000Z",
@@ -213,7 +590,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-13-gkgb8d",
+      "id": "newsapi-india-0-34-gkgb8d",
       "headline": "West Asia crisis shapes India's energy landscape in 2026 as fuel imports diversify and domestic exploration gains momentum",
       "summary": "LPG sourcing has also expanded from around 10 to 15 countries; Indian oil marketing companies have secured arrangements to procure approximately 2.75 million metric tonnes of US-origin LPG in 2027",
       "date": "2026-12-26T11:34:18.000Z",
@@ -229,7 +606,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-14-51q89j",
+      "id": "newsapi-india-0-35-51q89j",
       "headline": "Nepal imposes 2-month protest restrictions in sensitive areas of Kathmandu",
       "summary": "Authorities in Nepal have imposed two-month-long prohibitory orders in \"sensitive areas\" of the capital, Kathmandu, restricting gatherings of more than five people for protests, rallies, sit-ins and other demonstrations. The Kathmandu District Administration …",
       "date": "2026-12-26T10:28:49.000Z",
@@ -245,7 +622,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-15-li7q98",
+      "id": "newsapi-india-0-36-li7q98",
       "headline": "GMR Hyd Intl Airport crosses 100-destination milestone",
       "summary": "GMR Hyderabad Airport reaches 102 destinations across 19 countries, adding Tashkent, Solapur, Jewar, Phuket, Malé, Bangkok, and new partners flyadeal and Centrum Air",
       "date": "2026-12-26T09:29:17.000Z",
@@ -261,7 +638,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-16-10b8h4s",
+      "id": "newsapi-india-0-37-10b8h4s",
       "headline": "Noida International Airport starts operations; Uttar Pradesh develops 13 airports under UDAN scheme: Check complete list",
       "summary": "Union Civil Aviation Minister Kinjarapu Rammohan Naidu told the Lok Sabha that Uttar Pradesh has developed 13 airports under UDAN, and that the Noida International Airport has begun commercial operations.&nbsp;",
       "date": "2026-12-26T09:02:33.000Z",
@@ -278,7 +655,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-17-1c8ez3b",
+      "id": "newsapi-india-0-38-1c8ez3b",
       "headline": "SpiceJet crisis: Why cash-trapped airline has been asked to vacate office space at some airports — What we know so far",
       "summary": "SpiceJet crisis: The directive to vacate the office space applies only to some AAI-operated airports, not to airports operated under the public-private partnership model. Here's all you need to know.",
       "date": "2026-12-26T06:56:28.000Z",
@@ -294,7 +671,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-18-yfmbl7",
+      "id": "newsapi-india-0-39-yfmbl7",
       "headline": "Bangladesh tightens security ahead of ousted PM Hasina's new return date",
       "summary": "Bangladesh braces for unrest as Hasina’s return date shifts, tightening border and airport security amid political turmoil.",
       "date": "2026-12-26T06:36:26.000Z",
@@ -311,7 +688,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-19-o95s2j",
+      "id": "newsapi-india-0-40-o95s2j",
       "headline": "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
       "summary": "Srinagar airport suspends flights for the second day due to ongoing snowfall and adverse weather, with passengers urged to contact airlines for changes.",
       "date": "2026-12-26T05:18:20.000Z",
@@ -328,7 +705,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-20-1bqesj7",
+      "id": "newsapi-india-0-41-1bqesj7",
       "headline": "Delhi air 'very poor' as AQI tops 400 at many stations; rain likely today",
       "summary": "Sonia Vihar records an AQI of 428 and Wazirpur 411, with several other stations in the 'severe' category; IMD forecasts rain across Delhi-NCR over the weekend",
       "date": "2026-12-26T04:18:18.000Z",
@@ -344,7 +721,7 @@
       ]
     },
     {
-      "id": "newsapi-air-india-0-1-4uducj",
+      "id": "newsapi-air-india-0-3-4uducj",
       "headline": "Why India's latest banking reform falls short of meaningful change",
       "summary": "The new banking reform Bill falls short of deeper PSU privatisation, raising concerns over efficiency and returns on public investment.",
       "date": "2026-12-26T04:00:34.000Z",
@@ -361,7 +738,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-21-1956cgl",
+      "id": "newsapi-india-0-42-1956cgl",
       "headline": "Snowfall disrupts Srinagar airport ops for 2nd day; 40 flights cancelled",
       "summary": "Air traffic at the Srinagar International Airport was disrupted for the second consecutive day on Saturday, with 40 flights to and from the airport cancelled due to adverse weather conditions following snowfall, officials said. \"Due to the prevailing adverse …",
       "date": "2026-12-26T03:59:06.000Z",
@@ -378,7 +755,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-22-1h5qvc6",
+      "id": "newsapi-india-0-43-1h5qvc6",
       "headline": "Andhra Pradesh CM launches Red Balloon's near-space tech projects",
       "summary": "Andhra Pradesh Chief Minister N Chandrababu Naidu on Friday launched two near-space technology projects, ALTIS and VISTA, developed by Red Balloon Aerospace, aimed at providing services from an altitude of around 20 km above the Earth's surface. ALTIS is a la…",
       "date": "2026-12-25T18:05:47.000Z",
@@ -394,7 +771,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-23-c1spl7",
+      "id": "newsapi-india-0-44-c1spl7",
       "headline": "AAI asks crisis-hit SpiceJet to vacate office space at various airports",
       "summary": "AAI orders SpiceJet to vacate offices at some airports due to dues, excluding PPP airports like Delhi and Mumbai.",
       "date": "2026-12-25T15:43:37.000Z",
@@ -411,7 +788,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-24-14uz5ci",
+      "id": "newsapi-india-0-45-14uz5ci",
       "headline": "Christmas snowfall draws tourists to Kashmir resorts, Gulmarg sees rush",
       "summary": "Snowfall in Kashmir boosts Gulmarg tourism and Christmas cheer, despite transport disruptions and crowded roads across Srinagar and surrounding destinations.",
       "date": "2026-12-25T15:03:25.000Z",
@@ -427,7 +804,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-25-jg6thm",
+      "id": "newsapi-india-0-46-jg6thm",
       "headline": "Centre mulls cap on airlines’ bilateral flying rights",
       "summary": "Centre studies capping bilateral flying rights to reserve international slots for new Indian airlines, boosting entry while preserving exceptions.",
       "date": "2026-12-25T14:00:48.000Z",
@@ -443,7 +820,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-27-14mhbra",
+      "id": "newsapi-india-0-48-14mhbra",
       "headline": "Notable Indians who died in 2026: Asha Bhosle, Ajit Pawar and A M Naik",
       "summary": "From Asha Bhosle and Ajit Pawar to A M Naik, Nana Patekar and Raghu Rai, 2026 saw India bid farewell to influential figures in politics, business, culture and sport",
       "date": "2026-12-25T09:01:33.000Z",
@@ -459,7 +836,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-28-1s7ydqn",
+      "id": "newsapi-india-0-49-1s7ydqn",
       "headline": "South Korea suspects AI use in customs website hack, 8.6 lakh travellers' data at risk",
       "summary": "Names, dates of birth, partial passport numbers and customs declarations may have been exposed in the breach, which South Korean authorities detected on December 22.",
       "date": "2026-12-25T08:39:26.000Z",
@@ -475,7 +852,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-29-1yfzz8i",
+      "id": "newsapi-india-0-50-1yfzz8i",
       "headline": "All flights at Srinagar airport cancelled due to fresh snowfall",
       "summary": "All flights to and from the Srinagar International Airport were cancelled on Friday as fresh snowfall hit many parts of Kashmir, with the Indian Air Force issuing a SNOWTAM (Snow Notice to Airmen), officials said.",
       "date": "2026-12-25T06:38:21.000Z",
@@ -492,7 +869,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-30-1g3aoll",
+      "id": "newsapi-india-0-51-1g3aoll",
       "headline": "Oil industry seeks tax relief on fuel exports ahead of Budget 2027-28",
       "summary": "India's oil industry has urged the government to scrap the windfall tax on exports of petrol, diesel and aviation turbine fuel and extend duty exemptions to shipments to nine African countries, warning that the current levy regime is eroding refinery realisat…",
       "date": "2026-12-25T06:00:20.000Z",
@@ -508,7 +885,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-31-13f6oip",
+      "id": "newsapi-india-0-52-13f6oip",
       "headline": "SpiceJet faces fresh trouble as AAI asks airline to vacate airport offices",
       "summary": "AAI has asked SpiceJet to vacate its offices at airports under its management, adding to the airline's mounting troubles over outstanding dues, flight suspensions and unpaid employee salaries",
       "date": "2026-12-25T05:44:06.000Z",
@@ -525,7 +902,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-32-xmzq4z",
+      "id": "newsapi-india-0-53-xmzq4z",
       "headline": "Oil industry seeks removal of windfall tax on fuel exports",
       "summary": "In its pre-Budget memorandum, FIPI says levies on fuel exports are eroding refinery realisations and could discourage investments in capacity expansion and modernisation.",
       "date": "2026-12-25T05:26:19.000Z",
@@ -541,7 +918,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-33-tfuttb",
+      "id": "newsapi-india-0-54-tfuttb",
       "headline": "Flydubai pilot Smit Machchhar returns to Mumbai, says happy to be home",
       "summary": "Gulf carrier flydubai captain Smit Machchhar is back in his home city of Mumbai for the first time after he foiled a mid-air attempt to crash-land a Tel Aviv-bound flight from Dubai in September this year. Machchhar was stabbed and seriously injured by his co…",
       "date": "2026-12-25T03:29:43.000Z",
@@ -557,7 +934,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-34-1xtobkd",
+      "id": "newsapi-india-0-55-1xtobkd",
       "headline": "Govt weighs easing pilot, fleet and route rules to attract new airlines",
       "summary": "The measures, along with others being considered, could lower entry barriers to India's fast-growing aviation market, where IndiGo and Air India control about 90% of domestic traffic",
       "date": "2026-12-25T03:29:13.000Z",
@@ -576,7 +953,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-35-ftba78",
+      "id": "newsapi-india-0-56-ftba78",
       "headline": "IndiGo extends Riyadh flight suspension until January 15; Dammam services to resume on January 7",
       "summary": "IndiGo and Akasa Air extend Saudi routes suspensions due to security concerns, with Riyadh/Dammam/Jeddah updates and resumption dates.",
       "date": "2026-12-25T03:17:07.000Z",
@@ -592,7 +969,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-36-putxqn",
+      "id": "newsapi-india-0-57-putxqn",
       "headline": "Flydubai captain Smit Machchhar returns to Mumbai, says ‘happy to be back home’",
       "summary": "Flydubai captain Smit Machchhar, recovering from a cockpit attack, returns home and meets PM Modi after averting disaster by keeping the plane under control.",
       "date": "2026-12-25T02:15:05.000Z",
@@ -608,7 +985,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-37-vrh3v2",
+      "id": "newsapi-india-0-58-vrh3v2",
       "headline": "Christmas Eve travel in US hit by storms, flight delays and floods",
       "summary": "Travellers heading home and elsewhere for the holidays struggled through Christmas Eve storms Thursday, facing delayed flights and roads either covered in snow or under water. Bad weather is complicating the journey for the more than 121 million people expect…",
       "date": "2026-12-25T02:08:37.000Z",
@@ -624,7 +1001,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-38-zm2qar",
+      "id": "newsapi-india-0-59-zm2qar",
       "headline": "Technology@2026: AI breakthroughs, humanoid robots, space milestones",
       "summary": "From AI controversies and humanoid robots to gaming milestones, tech disruptions and landmark space missions, 2026 brought major technological leaps and fresh challenges.",
       "date": "2026-12-24T18:49:49.000Z",
@@ -640,7 +1017,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-39-fwi5jw",
+      "id": "newsapi-india-0-60-fwi5jw",
       "headline": "11 airlines shut operations in 10 years, civil aviation ministry tells LS",
       "summary": "As many as 11 airlines shut down their operations in the last 10 years due to various reasons, including lessors taking back aircraft, according to the civil aviation ministry. Air Pegasus, Air Costa, Air Carnival, Air Odisha, TruJet, Jet Airways, Jet Lite, Z…",
       "date": "2026-12-24T17:59:37.000Z",
@@ -657,7 +1034,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-40-ztu1ny",
+      "id": "newsapi-india-0-61-ztu1ny",
       "headline": "Shoffr boardroom battle: EV cab startup co-founder moves NCLT, alleges financial lapses— what we know",
       "summary": "Co-founder Pranath Sisodiya has filed a petition before the NCLT, alleging that the company's affairs were being conducted in a manner that undermined his interests as a shareholder and was detrimental to the entity.",
       "date": "2026-12-24T17:45:06.000Z",
@@ -673,7 +1050,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-41-pkdko3",
+      "id": "newsapi-india-0-62-pkdko3",
       "headline": "Foreign carriers retain Mumbai airport slots after Maharashtra CM intervenes",
       "summary": "Eleven West Asian airlines get relief as Mumbai airport restores cancelled summer slots amid Terminal 1 redevelopment plans",
       "date": "2026-12-24T16:27:55.000Z",
@@ -689,7 +1066,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-42-sddhzg",
+      "id": "newsapi-india-0-63-sddhzg",
       "headline": "Navi Mumbai airport handles 4.7 million passengers in one year",
       "summary": "Navi Mumbai airport marks first year with 4.7 million passengers, 43 destinations, 18 airlines, and growing cargo and operations.",
       "date": "2026-12-24T15:37:17.000Z",
@@ -706,7 +1083,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-43-mncnw6",
+      "id": "newsapi-india-0-64-mncnw6",
       "headline": "Air India to overhaul network, shift Europe flights from Delhi to Mumbai",
       "summary": "The network rejig will result in Mumbai becoming its second hub Air India will double it’s daily international flights from city to 43 from next April",
       "date": "2026-12-24T15:31:54.000Z",
@@ -723,7 +1100,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-44-i5jplz",
+      "id": "newsapi-india-0-65-i5jplz",
       "headline": "Centre eyes over ₹35,000 cr forex savings, more than 1 lakh jobs through aircraft manufacturing push",
       "summary": "Centre’s ₹33,500-cr scheme aims to boost domestic aircraft manufacturing, save ₹35k+ crore forex, and create 1 lakh+ jobs by 2027.",
       "date": "2026-12-24T14:56:23.000Z",
@@ -739,7 +1116,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-45-1ix0zq2",
+      "id": "newsapi-india-0-66-1ix0zq2",
       "headline": "Why Donald Trump thanked Air India as airline deploys new 787-9 aircraft on Mumbai-New York route from Jan 9",
       "summary": "US President Donald Trump praised Air India for buying Boeing aircraft after the airline announced plans to operate new Boeing 787-9 Dreamliners on all Mumbai–New York flights from January 2027. The planes will offer updated Business, Premium Economy and Econ…",
       "date": "2026-12-24T14:53:31.000Z",
@@ -757,7 +1134,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-46-1mgvns1",
+      "id": "newsapi-india-0-67-1mgvns1",
       "headline": "Ladakh moves closer to second airport as 1.5 acres of defence land cleared for Thoise civil terminal: What we know",
       "summary": "Ladakh has signed an MoU to transfer 1.5 acres of defence land at Thoise for a new civil airport terminal, paving the way for its second commercial airport. The project aims to improve connectivity to Nubra Valley, boost tourism and provide an alternative to …",
       "date": "2026-12-24T14:52:52.000Z",
@@ -773,7 +1150,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-47-pdjs6g",
+      "id": "newsapi-india-0-68-pdjs6g",
       "headline": "Dense fog disrupts Delhi airport operations, 70 flights cancelled",
       "summary": "Visibility improved by 11:35 am, allowing normal operations to resume, but the IMD has warned of very dense fog across north India in the coming days",
       "date": "2026-12-24T14:00:14.000Z",
@@ -790,7 +1167,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-48-eujv95",
+      "id": "newsapi-india-0-69-eujv95",
       "headline": "Air India to double international flights from Mumbai, expand destinations to 21",
       "summary": "Tata Sons Chairman N Chandrasekaran said new aircraft deliveries will drive the expansion without reducing the airline’s operations from Delhi",
       "date": "2026-12-24T13:42:02.000Z",
@@ -808,7 +1185,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-49-1r9unhk",
+      "id": "newsapi-india-0-70-1r9unhk",
       "headline": "Air India expands Mumbai international operations to offset Pakistan airspace closure",
       "summary": "The carrier’s international routes face pressure from the Iran war and the Pakistan airspace ban after last year’s deadly attack in Indian Kashmir",
       "date": "2026-12-24T13:36:55.000Z",
@@ -825,7 +1202,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-50-r6yhmy",
+      "id": "newsapi-india-0-71-r6yhmy",
       "headline": "DGCA issued 1,331 commercial pilot licences in first half of 2026: Govt",
       "summary": "Minister of State for Civil Aviation Murlidhar Mohol said DGCA granted NOCs to 25 new organisations in 2025–26, with 13 allotted land at AAI airports for FTOs",
       "date": "2026-12-24T13:06:25.000Z",
@@ -842,7 +1219,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-51-th4hpw",
+      "id": "newsapi-india-0-72-th4hpw",
       "headline": "Army Chief Dhiraj Seth holds talks with senior Moroccan defence officials",
       "summary": "Discussions covered regional security, joint training and defence industry cooperation during Seth's visit, which follows a defence cooperation memorandum signed in September 2025",
       "date": "2026-12-24T13:02:27.000Z",
@@ -858,7 +1235,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-52-1y2e7dv",
+      "id": "newsapi-india-0-73-1y2e7dv",
       "headline": "BLR Airport Gets Honoured by The Brand Story",
       "summary": "Awarded for Excellence in Technology-Enabled Passenger Experience, Sustainability, Culturally Enriching Travel, and World-Class Hospitality.",
       "date": "2026-12-24T12:38:09.000Z",
@@ -874,7 +1251,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-53-gyfn3j",
+      "id": "newsapi-india-0-74-gyfn3j",
       "headline": "No international flight will be shifted from Mumbai airport; T1 redevelopment to be done in phases: Fadnavis",
       "summary": "Chief Minister’s remarks follow AAHL’s move to shift international flights from Mumbai and its denial of summer slots to 12 foreign carriers from March 2027",
       "date": "2026-12-24T12:14:58.000Z",
@@ -891,7 +1268,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-54-yvxdry",
+      "id": "newsapi-india-0-75-yvxdry",
       "headline": "In last 10 years, 11 airlines shuttered operations: Govt",
       "summary": "Air Pegasus, Air Costa, Air Carnival, Air Odisha, TruJet, Jet Airways, Jet Lite, Zoom Air, Air Deccan, Go Air and Fly Big shuttered their operations",
       "date": "2026-12-24T11:51:15.000Z",
@@ -907,7 +1284,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-55-r6yhmy",
+      "id": "newsapi-india-0-76-r6yhmy",
       "headline": "DGCA issued 1,331 commercial pilot licences in first half of 2026: Govt",
       "summary": "More than 40 per cent of the 1,331 commercial pilot licences issued in the first six months of 2026 were to cadets who had done their flying training abroad, the government informed Lok Sabha on Thursday. At present, there are 42 approved Flying Training Orga…",
       "date": "2026-12-24T10:06:05.000Z",
@@ -923,7 +1300,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-56-85ipki",
+      "id": "newsapi-india-0-77-85ipki",
       "headline": "Air India to more than double international flights from Mumbai from April 2027, strengthening city as global hub",
       "summary": "Tata Sons chairman N. Chandrasekaran announced the expansion, saying the airline would add nine long-haul and 13 short-haul international services from Mumbai",
       "date": "2026-12-24T10:03:54.000Z",
@@ -940,7 +1317,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-57-xqzely",
+      "id": "newsapi-india-0-78-xqzely",
       "headline": "TN Cabinet clears industrial projects worth ₹97,060 crore",
       "summary": "17 projects to create 40,335 jobs; incentives of ₹54,783 crore approved as MoUs since May 2026 total ₹1.74 lakh crore",
       "date": "2026-12-24T09:21:54.000Z",
@@ -956,7 +1333,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-58-1ykjk16",
+      "id": "newsapi-india-0-79-1ykjk16",
       "headline": "Adani reverses plan to shift 12 foreign airlines from Mumbai airport after Fadnavis intervenes",
       "summary": "The decision follows pressure from affected carriers, which had threatened diplomatic escalation and retaliatory action against Indian airlines. Mumbai airport’s Terminal 1 will now be redeveloped in phases.",
       "date": "2026-12-24T09:10:51.000Z",
@@ -972,7 +1349,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-59-wnzbw9",
+      "id": "newsapi-india-0-80-wnzbw9",
       "headline": "Air India has moved past operational impact of crash, looks to accelerate turnaround: Chandrasekaran",
       "summary": "Air India plans to more than double international flights from Mumbai from April, as it adds aircraft and rebalances its hubs to expand global connectivity and accelerate its transformation.",
       "date": "2026-12-24T08:53:42.000Z",
@@ -990,7 +1367,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-60-1ir189v",
+      "id": "newsapi-india-0-81-1ir189v",
       "headline": "Chinakuri mine tragedy: All 10 accused arrested as rescue efforts continue",
       "summary": "With the arrest of two senior officials of the company operating the Chinakuri coal mine, all 10 accused are now in custody, even as around 20 workers remain feared trapped underground",
       "date": "2026-12-24T08:45:13.000Z",
@@ -1006,7 +1383,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-61-h52nk3",
+      "id": "newsapi-india-0-82-h52nk3",
       "headline": "Air India to double international flights from Mumbai from April 2027",
       "summary": "Air India International Flights: Air India will increase its long-haul international flights from Mumbai from seven to 16 and short-haul services from 14 to 27 from April 2027, Tata Sons Chairman N Chandrasekaran said",
       "date": "2026-12-24T07:50:46.000Z",
@@ -1023,7 +1400,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-62-1qiri9w",
+      "id": "newsapi-india-0-83-1qiri9w",
       "headline": "Grounded SpiceJet faces loss of all six of its Boeing jets within weeks",
       "summary": "The DGCA is likely to approve deregistration requests from 6 Irish lessors, leaving the airline with just 2 operational Bombardier Q400 aircraft as flight cancellations continue through December 31",
       "date": "2026-12-24T07:36:03.000Z",
@@ -1041,7 +1418,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-63-od3oe0",
+      "id": "newsapi-india-0-84-od3oe0",
       "headline": "Indian shot dead by Singapore police after two-hour bus chase, 21 injured",
       "summary": "A 40-year-old Indian national was shot dead by police following a two-hour chase in Singapore during which the private bus he was driving rammed into multiple vehicles, injuring 21 people. The incident occurred on Wednesday when police received a call for ass…",
       "date": "2026-12-24T07:18:13.000Z",
@@ -1057,7 +1434,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-64-qw632k",
+      "id": "newsapi-india-0-85-qw632k",
       "headline": "Airlines cancel 70 flights as dense fog disrupts Delhi airport operations",
       "summary": "\"70 domestic flight cancellations (35 arrivals and 35 departures) have been reported for today, including flights scheduled beyond 8 AM,\" the civil aviation ministry said in a post on X",
       "date": "2026-12-24T07:15:49.000Z",
@@ -1074,7 +1451,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-65-1jbzkj9",
+      "id": "newsapi-india-0-86-1jbzkj9",
       "headline": "Govt weighs easing pilot, fleet rules for new airlines as Adani eyes entry",
       "summary": "Proposed changes include shorter pilot notice periods, exemptions from regional route obligations, and relaxed fleet requirements for international ops, as IndiGo and Air India dominate the market",
       "date": "2026-12-24T06:57:28.000Z",
@@ -1093,7 +1470,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-66-vl0oa6",
+      "id": "newsapi-india-0-87-vl0oa6",
       "headline": "India weighs easing pilot, fleet rules for new airlines, sources say",
       "summary": "Proposals include shorter notice periods and exemptions from regional obligations amid concerns over IndiGo-Air India duopoly and Adani interest",
       "date": "2026-12-24T06:23:11.000Z",
@@ -1111,7 +1488,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-67-18h7bzx",
+      "id": "newsapi-india-0-88-18h7bzx",
       "headline": "India weighs easing pilot, fleet rules for new airlines: Report",
       "summary": "The measures, along with others being considered, could lower entry barriers to India's fast-growing aviation market, where IndiGo and Air India control about 90% of domestic traffic, amid government concerns about the de facto duopoly and collapse of several…",
       "date": "2026-12-24T06:07:05.000Z",
@@ -1129,7 +1506,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-68-1wqiink",
+      "id": "newsapi-india-0-89-1wqiink",
       "headline": "Air India, IndiGo offer full refunds as dense fog disrupts Delhi flights",
       "summary": "With poor visibility disrupting flight operations at Delhi airport, Air India and IndiGo have offered passengers full refunds or free rescheduling. Here's what travellers need to know",
       "date": "2026-12-24T05:26:35.000Z",
@@ -1147,7 +1524,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-69-gmwt94",
+      "id": "newsapi-india-0-90-gmwt94",
       "headline": "DHL Express doubles SAF offtake agreement with SAF One, securing 500,000 metric tonnes from India",
       "summary": "Expanded ten-year agreement provides for 50,000 metric tonnes of unblended SAF annually from SAF One’s planned Kakinada facility in Andhra Pradesh",
       "date": "2026-12-24T04:54:49.000Z",
@@ -1163,7 +1540,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-70-1q419se",
+      "id": "newsapi-india-0-91-1q419se",
       "headline": "IAF hands over land at Thoise Air Base for civil terminal",
       "summary": "The opening of the civil enclave will make Ladakh second commercial airport after Leh, facilitating tourism in the high altitude and offering quicker mode of transport for local residents",
       "date": "2026-12-24T04:32:27.000Z",
@@ -1179,7 +1556,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-71-11uu0cc",
+      "id": "newsapi-india-0-92-11uu0cc",
       "headline": "Bangladesh's ousted leader Sheikh Hasina plans to return home by Dec 26",
       "summary": "Bangladesh's ousted Prime Minister Sheikh Hasina plans to return to her country by Saturday night through a land border, ending more than two years of exile in India at a time of growing political tensions at home, an aide said Wednesday. Abu Obaidha Arin tol…",
       "date": "2026-12-24T04:26:35.000Z",
@@ -1195,7 +1572,7 @@
       ]
     },
     {
-      "id": "newsapi-india-0-72-19lcn4i",
+      "id": "newsapi-india-0-93-19lcn4i",
       "headline": "Dense fog blankets Delhi-NCR; flight and rail operations disrupted",
       "summary": "Dense fog and poor visibility disrupt air and rail traffic across Delhi-NCR, with flights cancelled and trains running late as the IMD issues a red alert",
       "date": "2026-12-24T04:18:11.000Z",
@@ -1208,386 +1585,6 @@
       ],
       "topics": [
         "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-73-1fvkzxn",
-      "headline": "Delhi AQI at 370, 23 stations record 'severe' air quality amid dense fog",
-      "summary": "Air quality in neighbouring NCR cities was relatively better than in Delhi, with Noida recording an AQI of 286 and Faridabad 229, while dense fog disrupted flight operations in the national capital",
-      "date": "2026-12-24T04:07:22.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/delhi-aqi-at-370-23-stations-record-severe-air-quality-amid-dense-fog-126122400156_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-74-1037wzt",
-      "headline": "Bengal mine blast: Dewatering to begin today; no bodies recovered overnight",
-      "summary": "A dewatering operation at the blast-hit Chinakuri mine in West Bengal is expected to begin on Thursday with the installation of three pumps, a move that could enable rescue teams to recover six more bodies located underground and reach those feared trapped si…",
-      "date": "2026-12-24T04:02:31.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/bengal-mine-blast-dewatering-to-begin-today-no-bodies-recovered-overnight-126122400107_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-75-1dru4gz",
-      "headline": "'Thank you for buying Boeing': Trump cheers Air India's Dreamliner push on Mumbai-New York routes",
-      "summary": "Each Boeing 787-9 aircraft will feature a three-class configuration with 296 seats, including 30 Business Class suites, 28 Premium Economy seats and 238 Economy Class seats. The configuration will offer a combined 58 seats across the two premium cabins on eve…",
-      "date": "2026-12-24T03:45:25.000Z",
-      "source": "Moneycontrol",
-      "sourceUrl": "https://www.moneycontrol.com/news/business/thank-you-for-buying-boeing-donald-trump-cheers-air-india-s-dreamliner-push-on-mumbai-new-york-routes-14110520.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "fleet",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-76-1d2y9nn",
-      "headline": "All 10 accused arrested in Chinakuri mine blast case; mining firm director, GM held",
-      "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee, both named as accused in the FIR, were arrested on Wednesday",
-      "date": "2026-12-24T03:23:24.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/news/all-10-accused-arrested-in-chinakuri-mine-blast-case-mining-firm-director-gm-held/article71851334.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-77-vmet33",
-      "headline": "Bengal mine blast: All 10 accused arrested; mining firm director, GM held",
-      "summary": "West Bengal Police has arrested all 10 accused in connection with the December 13 Chinakuri coal mine blast, with the mining firm's director and general manager being the latest to be apprehended, the chief minister's office said late Wednesday. Alok Agarwal,…",
-      "date": "2026-12-24T02:46:02.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/bengal-mine-blast-all-10-accused-arrested-mining-firm-director-gm-held-126122400018_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-78-jrl9e7",
-      "headline": "Trump hails Air India for Boeing buy as Mumbai-NY route gets new aircraft",
-      "summary": "Air India will shift all 10 weekly Mumbai-New York flights to its new Boeing 787-9 Dreamliners from January 9, replacing Boeing 777-300ER aircraft on the routes",
-      "date": "2026-12-24T02:35:48.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/aviation/trump-hails-air-india-for-boeing-buy-as-mumbai-ny-route-gets-new-aircraft-126122400075_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "fleet",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-79-3vonn5",
-      "headline": "Stocks to watch, Dec 24: NHPC, Horizon Industrial, Nephrocare, Binny, Keystone Realtors, TVS Supply Chain, Eicher Motors, Xtranet, Central Mine Planning, Fujiyama, Gujarat Alkalies, Clean Max",
-      "summary": "A roundup of portfolio expansions, strategic stakes, and new manufacturing and alliance ventures across energy, real estate, logistics, and mobility as markets digest a flurry of deal activity and capacity additions ahead of year-end.",
-      "date": "2026-12-24T01:28:35.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-24-nhpc-horizon-industrialnephrocarebinny-keystone-realtors-tvs-supply-chain-eicher-motors-xtranet-central-mine-planning-fujiyama-gujarat-alkalies-clean-max/article71851285.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "business"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-80-1ezn7qh",
-      "headline": "Big opportunity in engine maintenance, repair work in India: GE Aerospace",
-      "summary": "The next opportunity is to establish India as a leading global aerospace hub, and we are committed to supporting that journey, says Vikram Rai, CEO, South Asia, GE Aerospace",
-      "date": "2026-12-23T17:54:18.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/people/big-opportunity-in-engine-maintenance-repair-work-in-india-ge-aerospace-126122301258_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-81-sey6wp",
-      "headline": "Delhi HC allows SpiceJet lessor to inspect leased aircraft assets",
-      "summary": "Delhi HC has allowed Irish lessor Sky High Leasing to inspect engines, aircraft parts and technical records after the company alleged that SpiceJet failed to return the assets following lease termination.",
-      "date": "2026-12-23T17:06:32.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/delhi-hc-allows-spicejet-lessor-to-inspect-leased-aircraft-assets-11798043475797.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-82-15phgww",
-      "headline": "Dense fog disrupts flight operations at Delhi airport; over 150 flights delayed",
-      "summary": "Dense fog at Delhi airport disrupts flights: 150+ delays, 20+ cancellations, low visibility Advisory issued, impacting IGIA operations.",
-      "date": "2026-12-23T16:22:48.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/dense-fog-disrupts-flight-operations-at-delhi-airport-over-150-flights-delayed/article71849497.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-83-1h86fyb",
-      "headline": "Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business",
-      "summary": "The investment adds to the momentum the Essar Group is building, as it rebuilds after a brush with bankruptcy in the late 2010s, when it lost its key steel and refinery businesses in India.",
-      "date": "2026-12-23T16:07:21.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/abu-dhabi-s-irh-to-invest-1-25-billion-in-essar-groups-energy-business-11798039030079.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-84-1m06gud",
-      "headline": "Abu Dhabi's IRH Global Trading to invest $1.25 bn in Essar Energy",
-      "summary": "The investment through preference shares aims to strengthen long-term crude oil supply arrangements and expand business opportunities across energy sectors and global markets",
-      "date": "2026-12-23T15:10:18.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/industry/news/abu-dhabi-s-irh-global-trading-to-invest-1-25-bn-in-essar-energy-126122301287_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-86-mv79rm",
-      "headline": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch",
-      "summary": "The reported halt follows working capital constraints and alleged vehicle EMI defaults after investor caution deepened around airport mobility startups in the wake of BluSmart’s April 2025 shutdown",
-      "date": "2026-12-23T14:53:52.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/cabs-seized-refunds-stuck-ev-startup-shoffr-reportedly-halts-bengaluru-delhi-rides-amid-fund-crunch-11798035140612.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-13-cvuxwa",
-      "headline": "A world of change and instability is the new normal: N Chandrasekaran",
-      "summary": "Tata Sons Chairman N Chandrasekaran calls for businesses to anticipate risks, build globally competitive capabilities and identify growth opportunities amid rising volatility",
-      "date": "2026-12-23T14:44:39.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/companies/news/a-world-of-change-and-instability-is-the-new-normal-n-chandrasekaran-126122301235_1.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "safety"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-87-3d6mf6",
-      "headline": "Abu Dhabi’s IRH to invest $1.25 billion in Essar’s energy business",
-      "summary": "Abu Dhabi’s IRH Global Trading to invest $1.25 billion in Essar Energy Platform to boost refining, storage, retail, and low-carbon fuels.",
-      "date": "2026-12-23T14:35:46.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/companies/abu-dhabis-irh-to-invest-125-billion-in-essars-energy-business/article71849503.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-14-b82vad",
-      "headline": "Tata Sons chair Chandra strikes caution, offers little vision for future in annual employee letter",
-      "summary": "In his annual letter to over 1.1 million employees, Chandrasekaran highlighted record financial performance and subsidiary milestones but offered little strategic direction, even as a battle over his reappointment puts the group's future under scrutiny.",
-      "date": "2026-12-23T13:51:07.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/tata-chair-chandra-strikes-caution-skips-projection-in-annual-employee-letter-11798028503024.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-88-mz75zy",
-      "headline": "Delhi to Varanasi in 4 hours? Sarai Kale Khan proposed as first bullet train station; check all 13 stops on 865-km route",
-      "summary": "Delhi’s proposed 865-km bullet train corridor to Varanasi could cut travel time to 3 hours 50 minutes, with 13 stations, including Jewar Airport, Agra, Lucknow and Ayodhya. Sarai Kale Khan is proposed as Delhi’s station, offering multi-modal connectivity.",
-      "date": "2026-12-23T13:42:15.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/industry/infrastructure/delhi-to-varanasi-in-4-hours-sarai-kale-khan-proposed-as-first-bullet-train-station-check-all-13-stops-on-865-km-route-11798030797319.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "airports",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-89-19vj3hw",
-      "headline": "Apple iPad Mini review: The right fit",
-      "summary": "The smallest iPad finally gets the screen it deserves, but asks you to pay rather a lot for the privilege of holding it in one hand",
-      "date": "2026-12-23T11:51:30.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/specials/technophile/apple-ipad-mini-review-the-right-fit/article71848375.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-air-india-0-15-uiupoe",
-      "headline": "Instability is new normal, N Chandrasekaran says in letter to Tata employees for NY 2027; flags AI-driven cyber threat",
-      "summary": "Tata chairman N Chandrasekaran warns of rising AI-driven cyber threats and says global instability is the new normal in his New Year 2027 letter.",
-      "date": "2026-12-23T11:10:16.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/news/instability-is-new-normal-n-chandrasekaran-says-in-letter-to-tata-employees-for-ny-2027-flags-ai-driven-cyber-threat-11798023164852.html",
-      "scopeHint": "air-india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "industry"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-90-khks7f",
-      "headline": "Traffic restrictions in central Delhi over law and order arrangements",
-      "summary": "Traffic restrictions were imposed on several key roads in central Delhi on Wednesday in view of law and order arrangements, with commuters advised to take alternative routes to avoid congestion in the Lutyens' Delhi area. According to an advisory issued by th…",
-      "date": "2026-12-23T10:26:57.000Z",
-      "source": "Business Standard",
-      "sourceUrl": "https://www.business-standard.com/india-news/traffic-restrictions-in-central-delhi-over-law-and-order-arrangements-126122300688_1.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-91-1vtulsz",
-      "headline": "The SpiceJet Operational and Regulatory Crisis",
-      "summary": "SpiceJet faces existential crisis amid regulatory crackdowns, liquidity crunch, governance failures, and halted operations, jeopardizing a ₹5,500 crore fundraising plan.",
-      "date": "2026-12-23T09:59:07.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/blconnect/caselet/the-spicejet-operational-and-regulatory-crisis/article71848412.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "regulation",
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-92-r324a7",
-      "headline": "Air India Express, IndiGo to resume Saudi Arabia flights from January",
-      "summary": "Air India Express and IndiGo will resume phased flights to Dammam and Riyadh in January as Indian travelers return to Saudi Arabia.",
-      "date": "2026-12-23T07:50:08.000Z",
-      "source": "BusinessLine",
-      "sourceUrl": "https://www.thehindubusinessline.com/economy/logistics/air-india-express-indigo-to-resume-saudiarabia-flights-from-january/article71848072.ece",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india",
-        "air-india"
-      ],
-      "topics": [
-        "operations"
-      ]
-    },
-    {
-      "id": "newsapi-india-0-93-1wi8kno",
-      "headline": "Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline",
-      "summary": "Akasa Air new jet order: Akasa Air is in talks to buy more than 200 Boeing Co. 737 Max jets, according to a Bloomberg report. Meanwhile, Akasa Air is also planning to launch its IPO in the next 2 to 4 years.",
-      "date": "2026-12-23T07:44:38.000Z",
-      "source": "Livemint",
-      "sourceUrl": "https://www.livemint.com/companies/akasa-air-ipo-news-jhunjhunwala-family-backed-airline-eyes-fleet-expansion-before-dalal-street-listing-check-timeline-11798011114945.html",
-      "scopeHint": "india",
-      "scopes": [
-        "world",
-        "india"
-      ],
-      "topics": [
-        "fleet"
       ]
     }
   ]
